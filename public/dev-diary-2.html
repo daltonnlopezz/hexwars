@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WARFORGE Dev Diary #2: The War Room Comes Alive</title>
+    <meta name="description" content="The second WARFORGE dev diary: computer players that plan real sieges, a war room for every faction, a living board, and seasons and weather.">
+    <meta property="og:title" content="WARFORGE Dev Diary #2: The War Room Comes Alive">
+    <meta property="og:description" content="Computer players that plan real sieges, a war room for every faction, and seasons and weather.">
+    <meta property="og:image" content="https://hexwars-battle-calculator.onrender.com/static/images/dev-diary/2/02-crownlands-overview.jpg">
+    <meta property="og:type" content="article">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+.diary{max-width:820px;margin:28px auto 60px;padding:32px clamp(16px,4vw,44px);background:linear-gradient(135deg,#1a1a1a 0%,#232323 100%);border:2px solid #ffd700;border-radius:14px;color:#ddd;line-height:1.7;font-size:17px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.diary h1{color:#ffd700;font-size:clamp(28px,5vw,40px);margin:4px 0 18px;line-height:1.2}
+.diary h2{color:#ffd700;font-size:24px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid #3a3a3a}
+.diary-kicker{color:#aaa;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin:0}
+.diary p{margin:0 0 14px}
+.diary ul{margin:0 0 16px;padding-left:22px}
+.diary li{margin-bottom:6px}
+.diary strong{color:#fff}
+.diary figure{margin:18px 0 22px}
+.diary figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid #333}
+.diary figcaption{color:#999;font-size:14px;margin-top:6px;text-align:center}
+.diary a{color:#ffd700}
+.diary-back{margin-top:34px}
+.diary-card-link{display:block;color:inherit;text-decoration:none}
+.diary-card-link img{width:100%;border-radius:8px;margin-bottom:10px;display:block}
+</style>
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="brand" href="./" aria-label="WARFORGE home">
+                <span class="brand-name">WARFORGE</span>
+            </a>
+            <nav class="topnav-center">
+                <div class="dropdown">
+                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="lore.html">All Lore</a>
+                        <a href="factions.html">Factions</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="factions.html">Factions</a>
+                        <a href="battle-calculator.html">Battle Calculator</a>
+                        <a href="resources.html">Resource Calculator</a>
+                    </div>
+                </div>
+            </nav>
+            <div class="nav-right">
+                <a class="nav-link" href="updates.html">Dev Diary</a>
+                <a class="nav-link" href="shop.html">Shop</a>
+                <div class="dropdown">
+                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="about.html">About WARFORGE</a>
+                        <a href="updates.html">Updates</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<article class="diary">
+  <p class="diary-kicker">Dev Diary #2 &middot; November 2026</p>
+  <h1>The War Room Comes Alive</h1>
+  <p>Welcome back. Last time was all about the board. This update has two parts: CPUs have been reworked to take a castle, and a new map feature adding a war room where you manage your kingdom and plan out your wars and alliances.</p>
+  <h2>Computer players that lay siege</h2>
+  <p>In WARFORGE a castle has 60 defence, so throwing an army at the walls usually ends badly. Before this update, computer players often did exactly that, or gathered near an enemy castle and then wandered off to claim farmland instead.</p>
+  <p>Now, when a computer player decides to take a castle, it plans for it:</p>
+  <ul>
+    <li><strong>It brings enough siege.</strong> It recruits siege engines at the base nearest the target, enough to cut the castle's defence by at least 60%: three Trebuchets, or five Catapults or Siege Towers.</li>
+    <li><strong>The siege units go with the army.</strong> They head for the castle instead of waiting behind the lines.</li>
+    <li><strong>It musters and holds.</strong> The army gathers close to the castle and stays there until it's strong enough to attack, instead of drifting off.</li>
+    <li><strong>The HORDE and the Damned attack too.</strong> The two chaos factions now march on castles once their force is big enough to win. The Damned keep a few Thralls behind and send the rest.</li>
+  </ul>
+  <p>The result: CPUs take castles they used to bounce off, and games end with a winner more often.</p>
+  <figure><img src="static/images/dev-diary/2/03-crownlands-east.jpg" alt="Armies facing each other across the central front" loading="lazy"><figcaption>Armies facing each other across the central front</figcaption></figure>
+  <h2>The war room</h2>
+  <p>The game is played on a board sitting on a table in a war room, and the room now changes with the faction you play:</p>
+  <ul>
+    <li><strong>Vanguard:</strong> a stone castle war room with a big fireplace and blue banners.</li>
+    <li><strong>The Empire:</strong> a marble hall with tall windows and gold trim.</li>
+    <li><strong>Ironborne:</strong> a forge-lit hall under the mountain, with braziers and anvils.</li>
+    <li><strong>Raiders:</strong> a timber longhouse with nets, lanterns and a sea chart.</li>
+    <li><strong>The HORDE:</strong> a war tent of hides, torches and trophies.</li>
+    <li><strong>The Damned:</strong> a crypt with cold candles, bones and violet mist.</li>
+  </ul>
+  <p>Your commander and advisers stand around the table and move while you play. They shift their weight, glance at the map and rest a hand on a sword, each in their own time. They also no longer clip into the table, and the board now sits square on the table instead of at an odd angle.</p>
+  <figure><img src="static/images/dev-diary/2/02-crownlands-overview.jpg" alt="The board sitting on the war table" loading="lazy"><figcaption>The board on the war table</figcaption></figure>
+  <h2>A living board</h2>
+  <p>The playable board itself got small signs of life:</p>
+  <ul>
+    <li><strong>Birds</strong> cross the map now and then, land on rooftops and trees, and scatter when an army marches past.</li>
+    <li><strong>Flags flutter, chimneys smoke, ships bob,</strong> and cloud shadows drift over the land.</li>
+    <li><strong>The table reacts to what you see.</strong> Coins land by your seat when you collect income, a quill marks the map where you watched a battle, and the candles gutter when you lose one.</li>
+  </ul>
+  <p>None of it gives anything away. Birds don't scatter for armies you can't see, and smoke doesn't rise over tiles hidden by the fog of war. If you prefer a still board, the reduced-motion option turns it all off.</p>
+  <figure><img src="static/images/dev-diary/2/01-crownlands.jpg" alt="Armies on the move across the central approach" loading="lazy"><figcaption>The central approach, armies on the move</figcaption></figure>
+  <h2>Seasons and weather</h2>
+  <p>The game now has a calendar. Round 1 is March, and every round moves on a month, so you'll see spring green turn to autumn colours and winter snow over a long campaign. A few rounds each season bring rain, mist, storms or snow. The month shows next to the round number in the top bar.</p>
+  <p>The weather comes from the game's own seed, so reloading a save gives you the same weather, and once online play arrives every player will see the same sky.</p>
+  <figure><img src="static/images/dev-diary/2/04-crownlands-reverse.jpg" alt="The same game seen from the other side of the board" loading="lazy"><figcaption>The same game from the other side of the board</figcaption></figure>
+  <h2>Smaller fixes</h2>
+  <ul>
+    <li><strong>Zoom no longer jumps.</strong> Zooming in after panning could throw the camera to a random spot. It now zooms toward whatever is under your cursor and stays on the map.</li>
+    <li><strong>Smoke effects.</strong> Chimney smoke and the smoke after a battle now come from a free effects pack (Cartoon FX Remaster Free).</li>
+  </ul>
+  <h2>Behind the scenes</h2>
+  <p>Every update is tested the same way before it goes in. The game plays 72 complete games between computer players, with every faction, and every game has to finish, play only legal moves and replay exactly from its save.</p>
+  <p>This time the test also measured the siege work. Against the last update:</p>
+  <ul>
+    <li>games that ran out the clock with no winner went from 52 to 48 out of 72;</li>
+    <li>more games were won by holding castles.</li>
+  </ul>
+  <p>Getting most games to a clear winner is the main goal of the next update.</p>
+  <h2>About the art you're seeing</h2>
+  <p>The game currently uses free 3D asset packs from KayKit, Quaternius and Kenney, credited in the game. A few reference images made with AI during prototyping are still placeholders; every one of them will be replaced by work from real artists before release.</p>
+  <h2>We're looking for artists</h2>
+  <p>We're commissioning artists now and will keep doing so as new factions arrive. We're looking for:</p>
+  <ul>
+    <li>Concept artists (characters, creatures and factions)</li>
+    <li>3D character artists (modelling and sculpting)</li>
+    <li>Riggers and animators</li>
+    <li>3D environment and prop artists (buildings, terrain, props)</li>
+    <li>UI artists (icons, crests, menus)</li>
+    <li>Illustrators for key art and the store page</li>
+  </ul>
+  <p>Send a DM with your portfolio if you're interested.</p>
+  <h2>What's next</h2>
+  <p>The next update is about how you win:</p>
+  <ul>
+    <li><strong>Reputation you can see.</strong> Five kinds of reputation, a bar showing where every faction stands, and a clear target to beat.</li>
+    <li><strong>Warnings before it's too late.</strong> When a rival is close to winning, you'll know.</li>
+    <li><strong>Battle reports.</strong> Who attacked, who defended, who helped, and what it cost, kept in a ledger for the whole game.</li>
+    <li><strong>An end-of-game summary</strong> worth taking a screenshot of.</li>
+  </ul>
+  <p>Thanks for reading. Questions, ideas and feedback are all welcome on <a href="https://discord.gg/VMuTMactck" target="_blank" rel="noopener">Discord</a>.</p>
+  <p class="diary-back"><a href="dev-diary-1.html">&larr; Dev Diary #1</a> &nbsp;&middot;&nbsp; <a href="updates.html">All updates</a></p>
+</article>
+
+    <script>
+        (function(){
+            const accountBtn = document.getElementById('accountBtn');
+            const accountMenu = document.getElementById('accountMenu');
+            const accountLabel = document.getElementById('accountLabel');
+            const accountAction = document.getElementById('accountAction');
+            const logoutBtn = document.getElementById('logoutBtn');
+
+            function isLoggedIn() {
+                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
+            }
+
+            function syncAccountUI() {
+                if (!accountLabel || !accountAction || !logoutBtn) return;
+                if (isLoggedIn()) {
+                    accountLabel.textContent = 'Account';
+                    accountAction.style.display = 'block';
+                    logoutBtn.style.display = 'block';
+                } else {
+                    accountLabel.textContent = 'Account';
+                    accountAction.style.display = 'none';
+                    logoutBtn.style.display = 'none';
+                }
+            }
+
+            if (accountBtn) accountBtn.addEventListener('click', () => {
+                const open = accountMenu.classList.toggle('show');
+                accountMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
+            });
+            document.addEventListener('click', (e) => {
+                if (accountMenu && !accountMenu.contains(e.target) && e.target !== accountBtn) {
+                    accountMenu.classList.remove('show');
+                    accountMenu.setAttribute('aria-hidden', 'true');
+                }
+            });
+            if (logoutBtn) logoutBtn.addEventListener('click', () => {
+                localStorage.removeItem('currentUser');
+                accountMenu.classList.remove('show');
+                syncAccountUI();
+                window.location.href = './';
+            });
+            syncAccountUI();
+        })();
+    </script>
+</body>
+</html>
