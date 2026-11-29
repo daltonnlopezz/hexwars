@@ -1,0 +1,265 @@
+/* WARFORGE site styles (redesign, Nov 2026)
+   Colors: Iron and Ember. Fonts: Cormorant Garamond headings, Libre Franklin body.
+   Fonts are served from static/fonts (no third-party requests).
+   Used by the new pages only. Older pages still use styles.css. */
+
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:normal;font-display:swap;src:url(static/fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:700;font-style:normal;font-display:swap;src:url(static/fonts/cormorant-garamond-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Libre Franklin";font-weight:400;font-style:normal;font-display:swap;src:url(static/fonts/libre-franklin-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Libre Franklin";font-weight:400;font-style:italic;font-display:swap;src:url(static/fonts/libre-franklin-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Libre Franklin";font-weight:500;font-style:normal;font-display:swap;src:url(static/fonts/libre-franklin-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Libre Franklin";font-weight:600;font-style:normal;font-display:swap;src:url(static/fonts/libre-franklin-latin-600-normal.woff2) format("woff2")}
+
+:root{
+  --soot:#0f0e0d;      /* page background */
+  --iron:#1b1917;      /* panels and cards */
+  --iron-2:#24211e;    /* raised panels */
+  --line:#2e2a26;      /* hairlines */
+  --ash:#a39b8f;       /* secondary text */
+  --bone:#ebe4d8;      /* main text */
+  --ember:#b8401a;     /* main buttons */
+  --ember-hi:#cf4c22;
+  --ember-text:#d9622f;/* links on dark */
+  --blood:#5c1610;     /* borders and dividers */
+  --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --body:"Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1200px;
+  --header:72px;
+  /* faction colors, from the current site */
+  --vanguard:#4169e1;--empire:#6b8e23;--ironborne:#cd7f32;--raiders:#ff4d4d;--horde:#33cc33;--damned:#cc66ff;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--header) + 16px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--soot);color:var(--bone);font:400 17px/1.6 var(--body);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ember-text);text-underline-offset:3px}
+a:hover{color:#ee7a47}
+:focus-visible{outline:2px solid var(--ember-text);outline-offset:3px}
+p{margin:0 0 1em}
+h1,h2,h3{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.12em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,8vw,88px);font-weight:600}
+h2{font-size:clamp(30px,4.4vw,44px)}
+h3{font-size:clamp(22px,2.6vw,28px);letter-spacing:.1em}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--bone);color:var(--soot);padding:10px 14px}
+.skip:focus{left:8px}
+
+.wrap{width:min(var(--wrap),100% - 2*max(5vw,16px));margin-inline:auto}
+.band{padding-block:clamp(56px,8vw,104px)}
+.band-iron{background:var(--iron);border-block:1px solid var(--line)}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ember-text);margin:0 0 14px}
+.lede{font-size:clamp(18px,2vw,20px);color:var(--bone);max-width:62ch}
+.muted{color:var(--ash)}
+.section-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 32px;margin-bottom:clamp(28px,4vw,44px)}
+.section-head p{margin:0;max-width:52ch;color:var(--ash)}
+
+/* Buttons */
+.btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;padding:6px 24px;border-radius:3px;border:1px solid var(--bone);color:var(--bone);background:transparent;font:600 16px/1.2 var(--body);text-decoration:none;text-align:center;cursor:pointer;white-space:nowrap}
+.btn:hover{background:rgba(235,228,216,.08);color:var(--bone)}
+.btn-ember{background:var(--ember);border-color:var(--ember);color:#fff}
+.btn-ember:hover{background:var(--ember-hi);border-color:var(--ember-hi);color:#fff}
+.btn small{display:block;font-size:12px;font-weight:500;opacity:.9;margin-top:2px}
+.btn.is-soon{cursor:default}
+.btn.is-soon:hover{background:var(--ember)}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* Menu bar */
+.site-header{position:sticky;top:0;z-index:50;height:var(--header);background:rgba(11,10,9,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .wrap{height:100%;display:flex;align-items:center;gap:24px}
+.logo{font-family:var(--display);font-weight:700;font-size:24px;letter-spacing:.16em;color:var(--bone);text-decoration:none;text-transform:uppercase;margin-right:auto;white-space:nowrap}
+.logo:hover{color:var(--bone)}
+.main-nav{display:flex;gap:32px}
+.main-nav a{color:var(--bone);text-decoration:none;font-size:15px;font-weight:500;padding:8px 0;border-bottom:2px solid transparent}
+.main-nav a:hover{color:var(--bone);border-color:var(--ash)}
+.main-nav a[aria-current="page"]{border-color:var(--ember)}
+.header-actions{display:flex;gap:10px;align-items:center}
+.header-actions .btn{min-height:44px;padding:4px 18px;font-size:15px}
+.header-actions .btn small{font-size:11px}
+.menu-toggle{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:3px;background:transparent;color:var(--bone);cursor:pointer;align-items:center;justify-content:center}
+.menu-toggle svg{width:22px;height:22px}
+.mobile-menu{display:none}
+
+@media (max-width:900px){
+  .main-nav,.header-actions .btn-discord{display:none}
+  .site-header .wrap{gap:10px}
+  .logo{font-size:20px;letter-spacing:.12em}
+  .header-actions .btn{padding:3px 12px;font-size:14px}
+  .menu-toggle{display:inline-flex}
+  .mobile-menu{position:fixed;inset:var(--header) 0 auto 0;background:#0b0a09;border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 24px}
+  .mobile-menu.open{display:block}
+  .mobile-menu a:not(.btn){display:block;padding:14px 0;border-bottom:1px solid var(--line);color:var(--bone);text-decoration:none;font-size:18px}
+  .mobile-menu a[aria-current="page"]{color:var(--ember-text)}
+  .mobile-menu .btn{margin-top:20px;width:100%}
+}
+@media (max-width:380px){
+  .logo{font-size:18px;letter-spacing:.08em}
+  .header-actions .btn small{display:none}
+}
+
+/* Footer */
+.site-footer{border-top:1px solid var(--blood);background:#0b0a09;padding:56px 0 32px;font-size:15px;color:var(--ash)}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:32px}
+.footer-grid h2{font-family:var(--body);font-size:13px;font-weight:600;letter-spacing:.14em;color:var(--bone);margin-bottom:12px}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.footer-grid a{color:var(--ash);text-decoration:none}
+.footer-grid a:hover{color:var(--bone);text-decoration:underline}
+.footer-brand .logo{display:inline-block;margin-bottom:10px}
+.footer-base{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
+@media (max-width:760px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-brand{grid-column:1/-1}}
+
+/* Shared pieces */
+.card{background:var(--iron);border:1px solid var(--line);border-radius:4px}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:2px;border:1px solid var(--line);color:var(--ash)}
+.tag-live{border-color:#3d5a3a;color:#a9c9a2}
+.tag-soon{border-color:var(--blood);color:#e09a7f}
+.wip-label{font-size:13px;color:var(--ash)}
+
+/* Home: hero */
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;isolation:isolate;overflow:hidden}
+.hero-media{position:absolute;inset:0;z-index:-1}
+.hero-media img{width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,14,13,.55) 0%,rgba(15,14,13,.45) 45%,rgba(15,14,13,.92) 85%,var(--soot) 100%)}
+.hero .wrap{padding-block:120px 64px}
+.hero p.lede{margin:18px 0 28px}
+.hero .note{display:block;margin-top:14px;font-size:13px;color:var(--ash)}
+
+/* Home: what the game is */
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.pillar{overflow:hidden;display:flex;flex-direction:column}
+.pillar img{aspect-ratio:16/10;width:100%;object-fit:cover;border-bottom:1px solid var(--line)}
+.pillar div{padding:22px 24px 26px}
+.pillar h3{margin-bottom:10px}
+.pillar p{margin:0;color:var(--bone)}
+@media (max-width:860px){.pillars{grid-template-columns:minmax(0,1fr)}.pillar img{aspect-ratio:16/8}}
+
+/* Home: faction picker */
+.crests{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:28px}
+.crest{--c:var(--ash);display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 6px 14px;background:transparent;border:1px solid transparent;border-radius:4px;color:var(--ash);text-decoration:none;font:600 13px/1.2 var(--body);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.crest:hover{color:var(--bone);background:var(--iron)}
+.crest[aria-selected="true"]{color:var(--bone);background:var(--iron);border-color:var(--line);box-shadow:inset 0 -3px 0 var(--c)}
+.crest-mark{width:64px;aspect-ratio:1/1.1547;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--c);display:grid;place-items:center;position:relative}
+.crest-mark::before{content:"";position:absolute;inset:3px;clip-path:inherit;background:var(--iron-2)}
+.crest-mark span{position:relative;font:700 30px/1 var(--display);color:var(--bone)}
+.faction-panel{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);overflow:hidden}
+.faction-panel[hidden]{display:none}
+.faction-panel .art{background:var(--iron-2);min-height:300px;position:relative}
+.faction-panel .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.faction-panel .art .no-art{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;color:var(--ash);font-size:14px}
+.faction-panel .copy{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:14px;border-left:3px solid var(--c)}
+.faction-panel .copy p{margin:0}
+.faction-panel .tagline{font:600 italic 26px/1.25 var(--display);text-transform:none;letter-spacing:0;color:var(--bone)}
+@media (max-width:760px){
+  .crests{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .faction-panel{grid-template-columns:minmax(0,1fr)}
+  .faction-panel .art{min-height:200px}
+  .faction-panel .copy{border-left:0;border-top:3px solid var(--c)}
+}
+
+/* Home: diaries */
+.diaries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.diary{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);overflow:hidden;color:var(--bone);text-decoration:none}
+.diary:hover{border-color:#4a433c;color:var(--bone)}
+.diary img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}
+.diary div{padding:20px 22px}
+.diary .meta{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ash);margin-bottom:8px}
+.diary h3{font-size:24px;margin-bottom:10px}
+.diary p{margin:0 0 12px;font-size:16px}
+.diary .more{color:var(--ember-text);font-weight:600;font-size:15px;text-decoration:underline}
+@media (max-width:980px){.diaries{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.diary{grid-template-columns:minmax(0,1fr)}}
+
+/* Home: in development */
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-color:var(--line) transparent}
+.shots figure{flex:0 0 min(78%,560px);margin:0;scroll-snap-align:start}
+.shots img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:3px}
+.shots figcaption{font-size:14px;color:var(--ash);margin-top:8px}
+.shots-nav{display:flex;gap:8px}
+.shots-nav button{width:44px;height:44px;border:1px solid var(--line);border-radius:3px;background:transparent;color:var(--bone);cursor:pointer;font-size:20px}
+.shots-nav button:hover{border-color:var(--ash)}
+
+/* Home: join */
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.join ul{margin:0 0 16px;padding-left:20px}
+.join li{margin-bottom:6px}
+@media (max-width:860px){.join{grid-template-columns:minmax(0,1fr)}}
+
+/* Faction page: banner */
+.f-banner{position:relative;isolation:isolate;overflow:hidden;min-height:min(70vh,600px);display:flex;align-items:flex-end;border-bottom:4px solid var(--c)}
+.f-banner .hero-media{position:absolute;inset:0;z-index:-1}
+.f-banner .hero-media img{width:100%;height:100%;object-fit:cover}
+.f-banner::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,14,13,.5) 0%,rgba(15,14,13,.55) 50%,rgba(15,14,13,.95) 100%)}
+.f-banner .wrap{padding-block:120px 56px}
+.f-banner .tagline{font:600 italic clamp(22px,3vw,30px)/1.3 var(--display);color:var(--bone);margin:16px 0 0;text-transform:none;letter-spacing:0}
+.f-banner .crest-mark{width:56px;margin-bottom:18px}
+.crumbs{font-size:14px;margin-bottom:12px}
+.crumbs a{color:var(--ash)}
+
+/* Faction page: letter */
+.letter{max-width:760px;margin-inline:auto;padding:clamp(28px,5vw,56px);background:var(--iron);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:3px}
+.letter .salute{font:600 italic 28px/1.2 var(--display);margin:0 0 18px;text-transform:none;letter-spacing:0}
+.letter p{font-size:18px;line-height:1.75}
+.letter .sign{margin:0;font-family:var(--display);font-weight:600;font-size:22px;letter-spacing:.08em;text-transform:uppercase;color:var(--ash)}
+
+/* Faction page: at a glance */
+.glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:24px}
+.glance .card{padding:22px 24px}
+.glance dt{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ash);margin-bottom:6px}
+.glance dd{margin:0;font:700 24px/1.2 var(--display);letter-spacing:.04em}
+@media (max-width:760px){.glance{grid-template-columns:minmax(0,1fr)}}
+.wins{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.wins .card{padding:24px 26px}
+.wins h3{font-size:22px;margin-bottom:12px}
+.wins ol,.wins ul{margin:0;padding-left:20px}
+.wins li{margin-bottom:8px}
+.wins .pts{font-weight:600;color:var(--bone);white-space:nowrap}
+@media (max-width:860px){.wins{grid-template-columns:minmax(0,1fr)}}
+
+/* Faction page: mechanics */
+.mechanics{display:grid;gap:16px}
+.mech{padding:24px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px}
+.mech h3{font-size:24px}
+.mech .tag{align-self:start}
+.mech p,.mech ul{grid-column:1/-1;margin:0}
+.mech ul{padding-left:20px}
+.mech li{margin-bottom:6px}
+.mech-soon{background:transparent;border-style:dashed}
+@media (max-width:600px){.mech{grid-template-columns:minmax(0,1fr)}.mech .tag{grid-row:1;justify-self:start}}
+
+/* Faction page: leaders and units */
+.leaders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.leader{padding:26px 28px;display:flex;flex-direction:column;gap:14px}
+.leader .title{font:600 italic 22px/1.2 var(--display);color:var(--ash);margin:-6px 0 0;text-transform:none;letter-spacing:0}
+.leader h4{margin:0;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ash)}
+.leader ul{margin:0;padding-left:20px}
+.leader li{margin-bottom:6px}
+.leader p{margin:0}
+@media (max-width:860px){.leaders{grid-template-columns:minmax(0,1fr)}}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid var(--line);border-radius:3px;margin:0}
+.stats div{padding:10px 6px;text-align:center;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0}
+.stats dt{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ash)}
+.stats dd{margin:2px 0 0;font:700 26px/1 var(--display);font-variant-numeric:lining-nums}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:20px}
+.unit{padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.unit .type{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ash);margin:0}
+.unit h3{font-size:26px}
+.unit p{margin:0;font-size:16px}
+.unit .facts{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:15px}
+.unit .facts dt{color:var(--ash)}
+.unit .facts dd{margin:0;white-space:nowrap}
+.unit-alt{border-style:dashed;background:transparent}
+.legend{font-size:15px;color:var(--ash);max-width:76ch;margin:0 0 28px}
+
+/* Faction page: bottom */
+.f-nav{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-bottom:48px}
+.f-nav a{padding:20px 24px;color:var(--bone);text-decoration:none;display:flex;flex-direction:column;gap:4px}
+.f-nav a:hover{border-color:#4a433c;color:var(--bone)}
+.f-nav span{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ash)}
+.f-nav strong{font:700 26px/1.1 var(--display);letter-spacing:.1em;text-transform:uppercase}
+.f-nav .next{text-align:right;align-items:flex-end}
+.cta{text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px}
+.cta .btn-row{justify-content:center}
+
+@media (prefers-reduced-motion:no-preference){
+  .crest,.btn,.diary,.f-nav a{transition:background-color .15s,border-color .15s,color .15s}
+}

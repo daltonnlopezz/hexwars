@@ -1,584 +1,299 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vanguard - WARFORGE Faction Guide</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Vanguard | WARFORGE: Realms at War</title>
+<meta name="description" content="The Vanguard in WARFORGE: Realms at War. Knights that cut down a beaten army, trade roads that pay, and two leaders to choose from.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
-
-<body>
-    <!-- Top Navigation Bar -->
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <h1>VANGUARD FACTION GUIDE</h1>
-
-    <!-- Faction Overview -->
-    <div class="faction-detail-container vanguard">
-        <div class="faction-header vanguard">
-            <div class="faction-title vanguard">THE VANGUARD</div>
-            <div class="faction-subtitle">Honor, Courage, and Balanced Warfare</div>
-        </div>
-
-        <div class="faction-overview">
-            <div class="overview-section">
-                <h3>Faction Description</h3>
-                <p>The Vanguard represents the pinnacle of balanced warfare, combining the best aspects of all military disciplines. As the most versatile faction, they excel in both offense and defense, making them the perfect choice for players who want flexibility in their strategies. Their knights charge with honor, their archers rain death from afar, and their leaders inspire their troops to greatness.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Playstyle</h3>
-                <p><strong>Balanced Warfare:</strong> The Vanguard excels at adapting to any situation. They can switch between aggressive and defensive strategies seamlessly, making them unpredictable and versatile on the battlefield.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Difficulty</h3>
-                <p><strong>Beginner-Friendly:</strong> Their balanced nature makes them forgiving for new players while still offering depth for experienced commanders who want tactical flexibility.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Faction Passives & Buffs</h3>
-                <ul class="passive-list">
-                    <li><strong>Adaptive Tactics:</strong> Units gain +1 to their lowest stat each turn</li>
-                    <li><strong>Honor Bound:</strong> Cannot retreat but gain +2 Defense when outnumbered</li>
-                    <li><strong>Versatile Training:</strong> All units cost 5% less resources</li>
-                    <li><strong>Inspiring Presence:</strong> Adjacent friendly units gain +1 Attack</li>
-                </ul>
-            </div>
-
-            <div class="overview-section">
-                <h3>Strategy Suggestions</h3>
-                <ul class="strategy-list">
-                    <li><strong>Early Game:</strong> Build a balanced army with both ranged and melee units</li>
-                    <li><strong>Mid Game:</strong> Adapt your strategy based on enemy weaknesses</li>
-                    <li><strong>Late Game:</strong> Use your versatility to counter enemy strategies</li>
-                    <li><strong>Key Units:</strong> Knights for heavy combat, Archers for ranged support, Dukes for leadership</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Unit Details -->
-        <div class="units-section">
-            <h2>Vanguard Units</h2>
-            
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Swordsman</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="swordsman">
-                            <img src="static/images/sprites/vanguard/swordsman.gif" alt="Swordsman" />
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Balanced Fighter:</strong> No penalties in any terrain</p>
-                    <p><strong>Formation Fighting:</strong> +1 Defense when adjacent to other Swordsmen</p>
-                </div>
-                <div class="unit-description">
-                    <p>The backbone of the Vanguard army, Swordsmen are reliable and versatile. Their balanced stats make them effective in any situation, embodying the Vanguard's philosophy of adaptability.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Knight</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">10</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">4</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">4</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="knight">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Charge:</strong> +2 Attack on the first turn of combat</p>
-                    <p><strong>Heavy Armor:</strong> +1 Defense against ranged attacks</p>
-                    <p><strong>Honor Guard:</strong> Can protect adjacent units from attacks</p>
-                </div>
-                <div class="unit-description">
-                    <p>The elite heavy cavalry of the Vanguard, Knights combine mobility with heavy armor. Their charge ability makes them devastating on the attack while their armor protects them from counterattacks.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Catapult</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">10</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="catapult">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Siege Weapon:</strong> Deals double damage to structures</p>
-                    <p><strong>Area Attack:</strong> Can damage multiple adjacent enemies</p>
-                    <p><strong>Long Range:</strong> Can attack from 3 hexes away</p>
-                </div>
-                <div class="unit-description">
-                    <p>The Vanguard's siege weapon of choice, Catapults provide devastating ranged support. Their area attack capability makes them effective against grouped enemies and fortifications.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Destroyer</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">15</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">7</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">7</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">5</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="destroyer">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Naval Superiority:</strong> +2 Attack when fighting on water</p>
-                    <p><strong>Transport:</strong> Can carry 2 land units across water</p>
-                    <p><strong>Broadside:</strong> Can attack multiple enemies in a line</p>
-                </div>
-                <div class="unit-description">
-                    <p>The Vanguard's premier naval unit, Destroyers dominate the seas with their firepower and transport capabilities. Their broadside ability makes them effective against multiple targets.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Frigate</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">10</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="frigate">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Transport:</strong> Can carry 1 land unit across water</p>
-                    <p><strong>Fast Sailing:</strong> +1 Movement on open water</p>
-                    <p><strong>Ranged Combat:</strong> Can attack from 2 hexes away</p>
-                </div>
-                <div class="unit-description">
-                    <p>A versatile naval vessel, Frigates provide reliable transport and combat support. Their speed and ranged capabilities make them perfect for reconnaissance and hit-and-run tactics.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Duke</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">50</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="duke">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Inspiring Leadership:</strong> All adjacent friendly units gain +1 Attack and Defense</p>
-                    <p><strong>Noble Bearing:</strong> Cannot be intimidated or routed</p>
-                    <p><strong>Strategic Mind:</strong> Can see enemy movement one turn ahead</p>
-                </div>
-                <div class="unit-description">
-                    <p>A noble leader of the Vanguard, the Duke inspires troops and provides strategic insight. Their presence on the battlefield boosts the effectiveness of all nearby units.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Archer</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">50</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="archer">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Ranged Attack:</strong> Can attack from 3 hexes away</p>
-                    <p><strong>Volley Fire:</strong> Can attack multiple enemies in a line</p>
-                    <p><strong>Precise Shot:</strong> Ignores cover and defensive bonuses</p>
-                </div>
-                <div class="unit-description">
-                    <p>Elite archers of the Vanguard, these units provide devastating ranged support. Their precision and range make them essential for controlling the battlefield and supporting other units.</p>
-                </div>
-            </div>
-        </div>
+<body style="--c:var(--vanguard)">
+<!-- layout:header active=factions -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html" aria-current="page">Factions</a>
+      <a href="updates.html">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html" aria-current="page">Factions</a>
+    <a href="updates.html">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <script>
-        // Add any interactive functionality here if needed
-        
-        // Account menu functionality
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
+<main id="main">
 
-            function isLoggedIn() {
-                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
-            }
+<!-- 1. Banner -->
+<section class="f-banner">
+  <div class="hero-media">
+    <img src="static/images/dev-diary/1/03-roads.jpg" alt="" width="1600" height="900" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <p class="crumbs"><a href="factions.html">Factions</a> / Vanguard</p>
+    <span class="crest-mark" aria-hidden="true"><span>V</span></span>
+    <p class="kicker">Lawful faction</p>
+    <h1>The Vanguard</h1>
+    <p class="tagline">Honor, Courage, and Balanced Warfare</p>
+  </div>
+</section>
 
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
+<!-- 2. The call to arms -->
+<section class="band" aria-label="The call to arms">
+  <div class="wrap">
+    <article class="letter">
+      <p class="salute">To the esteemed General,</p>
+      <p>The time has come to answer the call of duty and lead the Vanguard to new heights of glory. As the shield and sword of our Kingdom, the Vanguard stands as the bastion of order and strength in a world rife with chaos. We seek a leader of unparalleled courage and tactical brilliance, one who will command our forces with the honor and valor befitting our noble cause.</p>
+      <p>Our Kingdom's armies are second to none, with units that strike the perfect balance between might and resilience. As a General of the Vanguard, you will command our elite Knights, whose devastating charges can shatter enemy lines and turn the tide of battle. Whether you are flanking an enemy or pursuing a routed army, the Knights are your spearhead. Our Catapults, unmatched in their destructive power, are essential for taking down fortified positions, offering a significant boost in power with a 10% bonus against defensive structures. The Vanguard is a perfect well-rounded and formidable force.</p>
+      <p style="margin:0">Join us, General, and let the legacy of the Vanguard be written in the annals of history.</p>
+    </article>
+  </div>
+</section>
 
-            if (accountBtn) accountBtn.addEventListener('click', () => {
-                const open = accountMenu.classList.toggle('show');
-                accountMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
-            });
-            document.addEventListener('click', (e) => {
-                if (accountMenu && !accountMenu.contains(e.target) && e.target !== accountBtn) {
-                    accountMenu.classList.remove('show');
-                    accountMenu.setAttribute('aria-hidden', 'true');
-                }
-            });
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                accountMenu.classList.remove('show');
-                syncAccountUI();
-                window.location.href = './';
-            });
-            syncAccountUI();
-        })();
-    </script>
+<!-- 3. At a glance -->
+<section class="band band-iron" aria-labelledby="glance-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="glance-h">At a glance</h2></div>
+    <dl class="glance">
+      <div class="card"><dt>Playstyle</dt><dd>Knights and trade roads</dd></div>
+      <div class="card"><dt>Difficulty</dt><dd>Beginner-friendly</dd></div>
+      <div class="card"><dt>Wins by</dt><dd>Reputation, castles or conquest</dd></div>
+    </dl>
+    <div class="wins">
+      <div class="card">
+        <h3>How the Vanguard win</h3>
+        <ol>
+          <li><strong>Reputation.</strong> Reach the reputation target first. The target depends on the number of players and the length of the game, and it goes up for every castle the HORDE or the Damned hold.</li>
+          <li><strong>Castle domination.</strong> Hold a set share of the castles, when the host turns this victory on.</li>
+          <li><strong>Last faction standing.</strong> Every rival has no units and no buildings left.</li>
+          <li><strong>Round limit.</strong> When the last round ends (30 by default), the most castles wins, then the most reputation, then the most land.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Vanguard reputation goals</h3>
+        <p class="muted">Reputation comes from achievements in war, diplomacy and stewardship, from your Secret Deeds, and from goals only the Vanguard have:</p>
+        <ul>
+          <li>Trade with both the Empire and the Ironborne <span class="pts">+3</span></li>
+          <li>Conquer an Empire outpost <span class="pts">+3</span></li>
+          <li>Hold off five Raider attacks in a row <span class="pts">+5</span></li>
+          <li>Hold off five HORDE attacks in a row <span class="pts">+5</span></li>
+          <li>Destroy a Harvestor <span class="pts">+3</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
+<!-- 4. Faction mechanics -->
+<section class="band" aria-labelledby="mech-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="mech-h">Faction mechanics</h2>
+      <p>What sets the Vanguard apart, as it works in the game today, and what's coming.</p>
+    </div>
+    <div class="mechanics">
+      <article class="card mech">
+        <h3>Knight charge</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>When the Vanguard win a battle, attacking or defending, and at least one Knight survives, the losing side loses extra units after the normal losses.</p>
+        <ul>
+          <li>The charge removes 20% (rounded) of each surviving enemy group of basic, special and siege units.</li>
+          <li>Ships aren't hit, and very small groups can round down to none.</li>
+        </ul>
+      </article>
+      <article class="card mech">
+        <h3>Trade roads</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>Each Kingdom season, the Vanguard earn +2 gold and +2 iron for every other faction whose castle their road network connects to, up to three factions (+6 gold and +6 iron).</p>
+      </article>
+      <article class="card mech mech-soon">
+        <h3>A charge that grows with your Knights</h3>
+        <span class="tag tag-soon">Coming</span>
+        <p>The charge will scale with the number of surviving Knights against the losing side's surviving units.</p>
+      </article>
+      <article class="card mech mech-soon">
+        <h3>Raider Hunters stop the charge</h3>
+        <span class="tag tag-soon">Coming</span>
+        <p>Raider Hunters in the losing army will be able to block the Knight charge.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Leaders -->
+<section class="band band-iron" aria-labelledby="leaders-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="leaders-h">Leaders</h2>
+      <p>Choose one of two leaders at setup. Your leader starts in play, can claim land and build like a Swordsman, and can't be recruited or replaced.</p>
+    </div>
+    <div class="leaders">
+      <article class="card leader">
+        <h3>Duke</h3>
+        <p class="title">"The Old Bear"</p>
+        <dl class="stats">
+          <div><dt>Atk</dt><dd>2</dd></div>
+          <div><dt>Def</dt><dd>3</dd></div>
+          <div><dt>Sup</dt><dd>0</dd></div>
+          <div><dt>Siege</dt><dd>0</dd></div>
+          <div><dt>Move</dt><dd>1</dd></div>
+        </dl>
+        <h4>Ability <span class="tag tag-soon">Coming</span></h4>
+        <p>The Duke's ability arrives with the Heroes update.</p>
+      </article>
+      <article class="card leader">
+        <h3>Miso</h3>
+        <p class="title">"Eagle Eye"</p>
+        <dl class="stats">
+          <div><dt>Atk</dt><dd>2</dd></div>
+          <div><dt>Def</dt><dd>1</dd></div>
+          <div><dt>Sup</dt><dd>2</dd></div>
+          <div><dt>Siege</dt><dd>0</dd></div>
+          <div><dt>Move</dt><dd>2</dd></div>
+        </dl>
+        <h4>Marksman Training <span class="tag tag-live">In the game</span></h4>
+        <ul>
+          <li>Every Vanguard Swordsman on Miso's tile fights as an Archer: attack 2, defense 1, support 2, move 2.</li>
+          <li>It works in every battle, attacking or defending. Archers give up the Swordsman's defense of 3.</li>
+          <li>A Swordsman that leaves Miso's tile, or loses Miso, fights as a Swordsman again. Movement already spent isn't given back.</li>
+          <li>It doesn't work aboard ships.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Units -->
+<section class="band" aria-labelledby="units-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="units-h">Units</h2></div>
+    <p class="legend">Attack counts when attacking, defense when defending, and support when helping a battle on a touching tile. Siege is cut from a building's defense (castle 60, outpost 30, harbor 30). The siege of every attacking unit adds up, to a maximum of 100%. Costs are food / gold / iron.</p>
+    <div class="units">
+      <article class="card unit">
+        <p class="type">Basic unit</p>
+        <h3>Swordsman</h3>
+        <dl class="stats">
+          <div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div>
+        </dl>
+        <p>The backbone of the army. Only basic units can claim land and construct buildings.</p>
+        <dl class="facts"><dt>Cost</dt><dd>5 / 2 / 3</dd><dt>Space aboard</dt><dd>1</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Special unit</p>
+        <h3>Knight</h3>
+        <dl class="stats">
+          <div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div>
+        </dl>
+        <p>Heavy cavalry. When a Knight survives a battle the Vanguard win, the Knight charge cuts down part of the losing army.</p>
+        <dl class="facts"><dt>Cost</dt><dd>10 / 4 / 4</dd><dt>Space aboard</dt><dd>2</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Siege unit</p>
+        <h3>Catapult</h3>
+        <dl class="stats">
+          <div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>2</dd></div><div><dt>Siege</dt><dd>10%</dd></div><div><dt>Move</dt><dd>1</dd></div>
+        </dl>
+        <p>Cuts 10% off a building's defense when it attacks, and supports battles on touching tiles.</p>
+        <dl class="facts"><dt>Cost</dt><dd>2 / 5 / 10</dd><dt>Space aboard</dt><dd>3</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Warship</p>
+        <h3>Destroyer</h3>
+        <dl class="stats">
+          <div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div>
+        </dl>
+        <p>The Vanguard's fighting ship. It carries no troops.</p>
+        <dl class="facts"><dt>Cost</dt><dd>15 / 7 / 7</dd><dt>Sails</dt><dd>Sea only</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Transport ship</p>
+        <h3>Frigate</h3>
+        <dl class="stats">
+          <div><dt>Atk</dt><dd>1</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>2</dd></div><div><dt>Siege</dt><dd>8%</dd></div><div><dt>Move</dt><dd>2</dd></div>
+        </dl>
+        <p>Carries up to 10 spaces of land units across the sea.</p>
+        <dl class="facts"><dt>Cost</dt><dd>10 / 3 / 3</dd><dt>Carries</dt><dd>10 spaces</dd></dl>
+      </article>
+      <article class="card unit unit-alt">
+        <p class="type">With Miso only</p>
+        <h3>Archer</h3>
+        <dl class="stats">
+          <div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>2</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div>
+        </dl>
+        <p>Archers aren't recruited. A Swordsman on Miso's tile fights as an Archer.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Bottom -->
+<section class="band band-iron" aria-label="More factions">
+  <div class="wrap">
+    <nav class="f-nav" aria-label="Other factions">
+      <a class="card" href="faction-damned.html"><span>Previous faction</span><strong>The Damned</strong></a>
+      <a class="card next" href="faction-empire.html"><span>Next faction</span><strong>The Empire</strong></a>
+    </nav>
+    <div class="cta">
+      <h2>Lead the Vanguard</h2>
+      <p class="lede" style="margin:0">Playtests run through our Discord. Join to take part.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+        <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 </body>
-
 </html>

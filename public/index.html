@@ -1,299 +1,291 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WARFORGE: Realms at War</title>
-    <meta name="description" content="WARFORGE: Realms at War is a hex-based strategy game for up to six players. It started as a board game and is now being built as a digital game.">
-    <link rel="stylesheet" href="styles.css">
-    <style>
-.home-hero{text-align:center;margin:36px 0 8px}
-.home-hero h1{font-size:clamp(44px,9vw,88px);letter-spacing:.12em;margin:0}
-.home-tagline{color:#ccc;font-size:clamp(16px,2.5vw,22px);letter-spacing:.3em;text-transform:uppercase;margin:6px 0 0}
-.home-link{color:#ffd700;text-decoration:none}
-.home-diary{display:flex;gap:18px;align-items:center;color:inherit;text-decoration:none;flex-wrap:wrap}
-.home-diary img{width:min(320px,100%);border-radius:8px;border:1px solid #333}
-.home-diary div{flex:1;min-width:220px}
-.home-diary h3{color:#ffd700;margin:0 0 8px}
-.home-diary p{color:#ccc;margin:0 0 10px}
-.home-more{color:#ffd700;font-weight:bold}
-.home-social{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.home-social a{color:#ffd700;font-weight:bold;text-decoration:none}
-.home-footer{text-align:center;color:#888;font-size:14px;margin:24px 0 40px}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WARFORGE: Realms at War</title>
+<meta name="description" content="WARFORGE: Realms at War is a hex strategy game for up to six players. Lead one of six factions, claim land, make and break alliances, and go to war.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <!-- Top Navigation Bar -->
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
+<!-- layout:header active=home -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html">Factions</a>
+      <a href="updates.html">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html">Factions</a>
+    <a href="updates.html">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <!-- Hero -->
-    <div class="home-hero">
-        <h1>WARFORGE</h1>
-        <p class="home-tagline">Realms at War</p>
+<main id="main">
+
+<!-- 1. Intro. The gameplay video replaces this still once it is recorded:
+     muted, looping, with this image as its poster. -->
+<section class="hero">
+  <div class="hero-media">
+    <img src="static/images/homepage-photos/warforge-field-battle.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <p class="kicker">Realms at War</p>
+    <h1>WARFORGE</h1>
+    <p class="lede">A hex strategy game for up to six players. Lead one of six factions, claim land, make and break alliances, and go to war.</p>
+    <div class="btn-row">
+      <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+    </div>
+  </div>
+</section>
+
+<!-- 2. What the game is -->
+<section class="band" aria-labelledby="game-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="game-h">The game</h2>
+    </div>
+    <div class="pillars">
+      <article class="card pillar">
+        <img src="static/images/site/faction-buildings.jpg" alt="Six faction castles side by side on the board" width="1600" height="740" loading="lazy">
+        <div>
+          <h3>Six factions</h3>
+          <p>Lead the Vanguard, the Empire, the Ironborne, the Raiders, the HORDE or the Damned. Every faction plays differently. Some win through reputation, trade and diplomacy. The HORDE and the Damned win only through conquest.</p>
+        </div>
+      </article>
+      <article class="card pillar">
+        <img src="static/images/dev-diary/2/02-crownlands-overview.jpg" alt="The board sitting on the war table" width="1600" height="900" loading="lazy">
+        <div>
+          <h3>One board, many wars</h3>
+          <p>Claim land, build, trade, make and break alliances, and go to war. Computer players plan their own campaigns, sieges included.</p>
+        </div>
+      </article>
+      <article class="card pillar">
+        <img src="static/images/site/tabletop-board.jpg" alt="The physical WARFORGE board during a tabletop game" width="1600" height="1200" loading="lazy">
+        <div>
+          <h3>Born on the table</h3>
+          <p>WARFORGE started as a physical board game: a hex grid drawn on graph paper, tiles modelled and 3D printed, and rules tested over many games on the table. The digital game is built on those same rules.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Choose your faction -->
+<section class="band band-iron" aria-labelledby="factions-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="factions-h">Choose your faction</h2>
+      <p>Four lawful factions and two of chaos. Pick one to see what it fights for.</p>
     </div>
 
-    <!-- Overview Card -->
-    <div class="faction-card intro" style="border-color:#ffd700;">
-        <div class="faction-title" style="color:#ffd700;">Welcome to WARFORGE</div>
-        <div class="faction-desc">
-            WARFORGE: Realms at War is a hex-based strategy game for up to six players. It started as a physical board game and is now being built as a digital game. Lead one of six factions, the Vanguard, the Empire, the Ironborne, the Raiders, the HORDE or the Damned, and claim land, build, trade, make and break alliances, and go to war.
+    <div class="crests">
+      <a class="crest" href="faction-vanguard.html" data-panel="fp-vanguard" style="--c:var(--vanguard)"><span class="crest-mark" aria-hidden="true"><span>V</span></span>Vanguard</a>
+      <a class="crest" href="faction-empire.html" data-panel="fp-empire" style="--c:var(--empire)"><span class="crest-mark" aria-hidden="true"><span>E</span></span>Empire</a>
+      <a class="crest" href="faction-ironborne.html" data-panel="fp-ironborne" style="--c:var(--ironborne)"><span class="crest-mark" aria-hidden="true"><span>I</span></span>Ironborne</a>
+      <a class="crest" href="faction-raiders.html" data-panel="fp-raiders" style="--c:var(--raiders)"><span class="crest-mark" aria-hidden="true"><span>R</span></span>Raiders</a>
+      <a class="crest" href="faction-horde.html" data-panel="fp-horde" style="--c:var(--horde)"><span class="crest-mark" aria-hidden="true"><span>H</span></span>HORDE</a>
+      <a class="crest" href="faction-damned.html" data-panel="fp-damned" style="--c:var(--damned)"><span class="crest-mark" aria-hidden="true"><span>D</span></span>Damned</a>
+    </div>
+
+    <div class="card faction-panel" id="fp-vanguard" role="tabpanel" style="--c:var(--vanguard)">
+      <div class="art"><img src="static/images/dev-diary/1/03-roads.jpg" alt="A Vanguard castle with worn roads leading to it" loading="lazy"></div>
+      <div class="copy">
+        <p class="kicker">Lawful faction</p>
+        <h3>The Vanguard</h3>
+        <p class="tagline">The shield and sword of our Kingdom.</p>
+        <p>Knights that cut down a beaten army, and trade roads that pay in gold and iron.</p>
+        <p><a class="btn btn-ember" href="faction-vanguard.html">Meet the Vanguard</a></p>
+      </div>
+    </div>
+    <div class="card faction-panel" id="fp-empire" role="tabpanel" style="--c:var(--empire)" hidden>
+      <div class="art"><p class="no-art">Empire art is on the way.</p></div>
+      <div class="copy">
+        <p class="kicker">Lawful faction</p>
+        <h3>The Empire</h3>
+        <p class="tagline">The legacy of the Empire stands eternal.</p>
+        <p>Masters of the forest. Enemies lose their forest bonus when they fight the Empire, and Empire units see into any forest they stand next to.</p>
+        <p><a class="btn btn-ember" href="faction-empire.html">Meet the Empire</a></p>
+      </div>
+    </div>
+    <div class="card faction-panel" id="fp-ironborne" role="tabpanel" style="--c:var(--ironborne)" hidden>
+      <div class="art"><img src="static/images/homepage-photos/warforge-siege-ironborne.jpg" alt="An Ironborne army laying siege" loading="lazy"></div>
+      <div class="copy">
+        <p class="kicker">Lawful faction</p>
+        <h3>The Ironborne</h3>
+        <p class="tagline">Your unbreakable hammer.</p>
+        <p>Every Ironborne castle yields extra iron, and their armies cross whole mountain ranges through tunnels between their castles and outposts.</p>
+        <p><a class="btn btn-ember" href="faction-ironborne.html">Meet the Ironborne</a></p>
+      </div>
+    </div>
+    <div class="card faction-panel" id="fp-raiders" role="tabpanel" style="--c:var(--raiders)" hidden>
+      <div class="art"><p class="no-art">Raiders art is on the way.</p></div>
+      <div class="copy">
+        <p class="kicker">Lawful faction</p>
+        <h3>The Raiders</h3>
+        <p class="tagline">The sea is calling.</p>
+        <p>Raiders take double loot when they pillage a rival's trade road, and their Hunters fight harder against the HORDE.</p>
+        <p><a class="btn btn-ember" href="faction-raiders.html">Meet the Raiders</a></p>
+      </div>
+    </div>
+    <div class="card faction-panel" id="fp-horde" role="tabpanel" style="--c:var(--horde)" hidden>
+      <div class="art"><img src="static/images/homepage-photos/warforge-siege-horde.jpg" alt="A HORDE army besieging a castle" loading="lazy"></div>
+      <div class="copy">
+        <p class="kicker">Chaos faction</p>
+        <h3>The HORDE</h3>
+        <p class="tagline">The weak will be crushed, the strong will kneel.</p>
+        <p>The HORDE wins only through conquest, and only the HORDE can build the Breeding Den. Other factions can only raze it.</p>
+        <p><a class="btn btn-ember" href="faction-horde.html">Meet the HORDE</a></p>
+      </div>
+    </div>
+    <div class="card faction-panel" id="fp-damned" role="tabpanel" style="--c:var(--damned)" hidden>
+      <div class="art"><img src="static/images/homepage-photos/warforge-damned-host.jpg" alt="A host of the Damned on the march" loading="lazy"></div>
+      <div class="copy">
+        <p class="kicker">Chaos faction</p>
+        <h3>The Damned</h3>
+        <p class="tagline">The cold grip of death is no end, but a beginning.</p>
+        <p>The Damned win only through conquest. Their land and their army grow through Harvestors.</p>
+        <p><a class="btn btn-ember" href="faction-damned.html">Meet the Damned</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. From the war room: latest dev diaries -->
+<section class="band" aria-labelledby="diary-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="diary-h">From the war room</h2>
+      <p><a href="updates.html">All dev diaries</a></p>
+    </div>
+    <div class="diaries">
+      <a class="card diary" href="dev-diary-2.html">
+        <img src="static/images/dev-diary/2/thumb.jpg" alt="" width="640" height="360" loading="lazy">
+        <div>
+          <p class="meta">Dev Diary #2 &middot; November 2026</p>
+          <h3>The War Room Comes Alive</h3>
+          <p>Computer players that plan real sieges, a war room for every faction, a living board, and seasons and weather.</p>
+          <span class="more">Read the diary</span>
         </div>
-        <div class="faction-section-title" style="color:#ffd700;">Explore</div>
-        <ul class="passive-list">
-            <li><a class="home-link" href="updates.html"><strong>Dev Diary</strong></a> — Follow development with every update.</li>
-            <li><a class="home-link" href="lore.html"><strong>Lore</strong></a> — Coming soon.</li>
-            <li><a class="home-link" href="tools.html"><strong>Game Tools</strong></a> — Battle and resource calculators for the tabletop game.</li>
+      </a>
+      <a class="card diary" href="dev-diary-1.html">
+        <img src="static/images/dev-diary/1/thumb.jpg" alt="" width="640" height="360" loading="lazy">
+        <div>
+          <p class="meta">Dev Diary #1 &middot; November 2026</p>
+          <h3>Building the Board</h3>
+          <p>New terrain, every faction's buildings, a new title screen, splitting armies, music, and how every update is tested.</p>
+          <span class="more">Read the diary</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 5. In development -->
+<section class="band band-iron" aria-labelledby="dev-h">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Work in progress</p>
+        <h2 id="dev-h">In development</h2>
+      </div>
+      <div class="shots-nav">
+        <button type="button" data-dir="prev" aria-label="Previous screenshots">&#8249;</button>
+        <button type="button" data-dir="next" aria-label="Next screenshots">&#8250;</button>
+      </div>
+    </div>
+    <p class="legend">Screenshots from the current build. The game uses free placeholder art for now. The final art, models and music will be made by artists.</p>
+    <div class="shots" tabindex="0" aria-label="Screenshots from the current build">
+      <figure><img src="static/images/dev-diary/2/03-crownlands-east.jpg" alt="Armies facing each other across the central front" width="1600" height="900" loading="lazy"><figcaption>Armies facing each other across the central front</figcaption></figure>
+      <figure><img src="static/images/homepage-photos/warforge-siege-ironborne.jpg" alt="An Ironborne siege" width="1920" height="1080" loading="lazy"><figcaption>An Ironborne siege</figcaption></figure>
+      <figure><img src="static/images/homepage-photos/warforge-naval-battle.jpg" alt="A naval battle" width="1920" height="1080" loading="lazy"><figcaption>A naval battle</figcaption></figure>
+      <figure><img src="static/images/homepage-photos/warforge-battle-close-up.jpg" alt="A battle seen up close" width="1920" height="1080" loading="lazy"><figcaption>A battle up close</figcaption></figure>
+      <figure><img src="static/images/homepage-photos/warforge-siege-horde.jpg" alt="A HORDE siege" width="1920" height="1080" loading="lazy"><figcaption>A HORDE siege</figcaption></figure>
+      <figure><img src="static/images/homepage-photos/warforge-damned-host.jpg" alt="A host of the Damned" width="1920" height="1080" loading="lazy"><figcaption>A host of the Damned</figcaption></figure>
+      <figure><img src="static/images/homepage-photos/warforge-board-overview-1.jpg" alt="The whole board from above the war table" width="1920" height="1080" loading="lazy"><figcaption>The whole board from above the war table</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Join the war -->
+<section class="band" aria-labelledby="join-h">
+  <div class="wrap join">
+    <div>
+      <h2 id="join-h">Join the war</h2>
+      <p class="lede" style="margin-top:18px">Playtests run through our Discord. Join to take part, follow every update, and tell us what you think.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+        <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      </div>
+    </div>
+    <div class="card" style="padding:clamp(24px,3vw,36px)">
+      <h3 style="margin-bottom:14px">We're looking for artists</h3>
+      <p>We're commissioning artists now and will keep doing so as new factions arrive. We're looking for:</p>
+      <ul>
+        <li>Concept artists (characters, creatures and factions)</li>
+        <li>3D character artists (modelling and sculpting)</li>
+        <li>Riggers and animators</li>
+        <li>3D environment and prop artists (buildings, terrain, props)</li>
+        <li>UI artists (icons, crests, menus)</li>
+        <li>Illustrators for key art and the store page</li>
+      </ul>
+      <p style="margin:0">Send a DM with your portfolio on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a> if you're interested.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
         </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+      </div>
     </div>
-
-    <!-- Photo Gallery Section -->
-    <div class="photo-gallery-section">
-        <div class="faction-card" style="border-color:#ffd700;">
-            <div class="card-header resources-header">
-                <h2>Gallery</h2>
-            </div>
-            <div class="card-content">
-                <div class="photo-gallery-container">
-                    <div class="photo-gallery-wrapper">
-                        <div class="photo-gallery-track" id="photoGallery">
-                            <!-- Images will be loaded dynamically from static/images/homepage-photos/ -->
-                        </div>
-                    </div>
-                    <div class="photo-gallery-controls">
-                        <button class="gallery-btn prev-btn" id="prevPhoto" aria-label="Previous photo">‹</button>
-                        <button class="gallery-btn next-btn" id="nextPhoto" aria-label="Next photo">›</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Latest Dev Diary -->
-    <div class="faction-card" style="border-color:#ffd700;">
-        <div class="card-header resources-header">
-            <h2>Latest Dev Diary</h2>
-        </div>
-        <div class="card-content">
-            <a class="home-diary" href="dev-diary-2.html">
-                <img src="static/images/dev-diary/2/thumb.jpg" alt="The board on the war table">
-                <div>
-                    <h3>Dev Diary #2: The War Room Comes Alive</h3>
-                    <p>Computer players that plan real sieges, a war room for every faction, a living board, and seasons and weather.</p>
-                    <span class="home-more">Read the diary</span>
-                </div>
-            </a>
-        </div>
-    </div>
-
-    <!-- In development -->
-    <div class="faction-card" style="border-color:#444;">
-        <div class="card-header" style="border-bottom-color:#333;">
-            <h2>In Development</h2>
-        </div>
-        <div class="card-content">
-            <ul class="strategy-list">
-                <li><strong>Computer players that lay siege:</strong> they plan attacks on castles and bring siege engines.</li>
-                <li><strong>A war room that comes alive:</strong> commanders and advisers around the table, life on the board, and seasons that change as the months go by.</li>
-                <li><strong>Playtests:</strong> run through our Discord. Join to take part.</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- Social Connections -->
-    <div class="faction-card" style="border-color:#444;">
-        <div class="card-header" style="border-bottom-color:#333;">
-            <h2>Connect</h2>
-        </div>
-        <div class="card-content">
-            <ul class="strategy-list home-social">
-                <li><a href="https://discord.gg/VMuTMactck" target="_blank" rel="noopener">Discord</a> — Join discussions and playtests</li>
-                <li><a href="https://www.instagram.com/heirsofthewolf/" target="_blank" rel="noopener">Instagram</a> — Art and progress</li>
-                <li><a href="https://x.com/HeirsoftheWolf" target="_blank" rel="noopener">X</a> — Development notes</li>
-            </ul>
-        </div>
-    </div>
-
-    <p class="home-footer">WARFORGE is developed by Heirs of the Wolf.</p>
-
-    <script>
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
-
-            function isLoggedIn() {
-                try {
-                    const user = JSON.parse(localStorage.getItem('currentUser') || 'null');
-                    return !!user;
-                } catch { return false; }
-            }
-
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
-
-            // Account dropdown now works with hover like other dropdowns
-            // No need for click handlers since it uses CSS hover
-
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                syncAccountUI();
-                window.location.href = './';
-            });
-
-            syncAccountUI();
-
-            // Photo Gallery Functionality
-            const photoGallery = document.getElementById('photoGallery');
-            const prevBtn = document.getElementById('prevPhoto');
-            const nextBtn = document.getElementById('nextPhoto');
-            let currentIndex = 0;
-            let photos = [];
-            let autoScrollInterval = null;
-
-            // Load images from homepage-photos folder
-            function loadGalleryImages() {
-                // List of image filenames - add your images to static/images/homepage-photos/
-                const imageFiles = [
-                    // Add your image filenames here, e.g.:
-                    // WARFORGE Unity build (Nov 2026)
-                    'warforge-siege-ironborne.jpg',
-                    'warforge-field-battle.jpg',
-                    'warforge-naval-battle.jpg',
-                    'warforge-siege-horde.jpg',
-                    'warforge-battle-close-up.jpg',
-                    'warforge-damned-host.jpg',
-                    'warforge-board-overview-1.jpg',
-                    'warforge-board-overview-2.jpg',
-                    // Board game playtests
-                    '3152928022977333376.JPG',
-                    'IMG_6757.jpeg',
-                    'IMG_6761.jpeg',
-                    'IMG_6764.jpeg',
-                    'IMG_7824.jpeg',
-                    'IMG_7848.jpeg',
-                    'IMG_7850.jpeg',
-                    'IMG_7863.jpeg',
-                    'IMG_5987.jpeg',
-                    'IMG_5984.jpeg',
-                    'IMG_2116.jpeg',
-                    'IMG_0544.jpeg',
-                ];
-
-                // If no images specified, try to load common image formats
-                if (imageFiles.length === 0) {
-                    // For now, we'll create placeholder divs that can be replaced with actual images
-                    // Users can add images to the folder and update this list
-                    return;
-                }
-
-                photos = imageFiles.map((file, index) => {
-                    const img = document.createElement('div');
-                    img.className = 'gallery-photo';
-                    img.style.backgroundImage = `url('static/images/homepage-photos/${file}')`;
-                    img.setAttribute('data-index', index);
-                    return img;
-                });
-
-                photos.forEach(photo => photoGallery.appendChild(photo));
-                
-                if (photos.length > 0) {
-                    updateGallery();
-                    startAutoScroll();
-                } else {
-                    // Show placeholder message if no images
-                    photoGallery.innerHTML = '<div class="gallery-placeholder"><p>Add images to <code>static/images/homepage-photos/</code> to see the gallery</p></div>';
-                }
-            }
-
-            function updateGallery() {
-                if (photos.length === 0) return;
-                
-                photos.forEach((photo, index) => {
-                    photo.style.transform = `translateX(${(index - currentIndex) * 100}%)`;
-                    photo.classList.toggle('active', index === currentIndex);
-                });
-            }
-
-            function nextPhoto() {
-                if (photos.length === 0) return;
-                currentIndex = (currentIndex + 1) % photos.length;
-                updateGallery();
-                resetAutoScroll();
-            }
-
-            function prevPhoto() {
-                if (photos.length === 0) return;
-                currentIndex = (currentIndex - 1 + photos.length) % photos.length;
-                updateGallery();
-                resetAutoScroll();
-            }
-
-            function startAutoScroll() {
-                if (photos.length <= 1) return;
-                autoScrollInterval = setInterval(nextPhoto, 5000); // Change photo every 5 seconds
-            }
-
-            function resetAutoScroll() {
-                if (autoScrollInterval) {
-                    clearInterval(autoScrollInterval);
-                }
-                startAutoScroll();
-            }
-
-            if (prevBtn && nextBtn) {
-                prevBtn.addEventListener('click', prevPhoto);
-                nextBtn.addEventListener('click', nextPhoto);
-            }
-
-            // Load gallery on page load
-            loadGalleryImages();
-        })();
-    </script>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 </body>
 </html>
