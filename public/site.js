@@ -10,7 +10,16 @@
       toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     };
     toggle.addEventListener('click', () => setOpen(!menu.classList.contains('open')));
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+    // Escape closes the menu and puts focus back on the menu button.
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !menu.classList.contains('open')) return;
+      setOpen(false);
+      toggle.focus();
+    });
+    // Tabbing past the last menu link closes the menu.
+    menu.addEventListener('focusout', (e) => {
+      if (e.relatedTarget && !menu.contains(e.relatedTarget) && e.relatedTarget !== toggle) setOpen(false);
+    });
     window.addEventListener('resize', () => { if (window.innerWidth > 900) setOpen(false); });
   }
 
