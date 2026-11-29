@@ -5,10 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WARFORGE Dev Diary #2: The War Room Comes Alive</title>
 <meta name="description" content="The second WARFORGE dev diary: computer players that plan real sieges, a war room for every faction, a living board, and seasons and weather.">
-<meta property="og:title" content="WARFORGE Dev Diary #2: The War Room Comes Alive">
-<meta property="og:description" content="Computer players that plan real sieges, a war room for every faction, and seasons and weather.">
-<meta property="og:image" content="https://warforge.onrender.com/static/images/dev-diary/2/02-crownlands-overview.jpg">
+<!-- meta -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f0e0d">
+<link rel="canonical" href="https://warforge.onrender.com/dev-diary-2.html">
+<meta property="og:site_name" content="WARFORGE: Realms at War">
 <meta property="og:type" content="article">
+<meta property="og:title" content="WARFORGE Dev Diary #2: The War Room Comes Alive">
+<meta property="og:description" content="The second WARFORGE dev diary: computer players that plan real sieges, a war room for every faction, a living board, and seasons and weather.">
+<meta property="og:url" content="https://warforge.onrender.com/dev-diary-2.html">
+<meta property="og:image" content="https://warforge.onrender.com/static/images/og/dev-diary-2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The WARFORGE board on the war table">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HeirsoftheWolf">
+<meta name="twitter:title" content="WARFORGE Dev Diary #2: The War Room Comes Alive">
+<meta name="twitter:description" content="The second WARFORGE dev diary: computer players that plan real sieges, a war room for every faction, a living board, and seasons and weather.">
+<meta name="twitter:image" content="https://warforge.onrender.com/static/images/og/dev-diary-2.jpg">
+<meta name="twitter:image:alt" content="The WARFORGE board on the war table">
+<!-- /meta -->
 <link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 </head>
@@ -54,16 +72,16 @@
   <article class="wrap prose">
       <p>Welcome back. Last time was all about the board. This update has two parts: CPUs have been reworked to take a castle, and a new map feature adding a war room where you manage your kingdom and plan out your wars and alliances.</p>
       <h2>Computer players that lay siege</h2>
-      <p>In WARFORGE a castle has 60 defence, so throwing an army at the walls usually ends badly. Before this update, computer players often did exactly that, or gathered near an enemy castle and then wandered off to claim farmland instead.</p>
+      <p>In WARFORGE a castle has 60 defense, so throwing an army at the walls usually ends badly. Before this update, computer players often did exactly that, or gathered near an enemy castle and then wandered off to claim farmland instead.</p>
       <p>Now, when a computer player decides to take a castle, it plans for it:</p>
       <ul>
-        <li><strong>It brings enough siege.</strong> It recruits siege engines at the base nearest the target, enough to cut the castle's defence by at least 60%: three Trebuchets, or five Catapults or Siege Towers.</li>
+        <li><strong>It brings enough siege.</strong> It recruits siege engines at the base nearest the target, aiming to cut the castle's defense by 60%: three Trebuchets, four Battering Rams or five Siege Towers. It brings at most five, so five Catapults cut it by 50%.</li>
         <li><strong>The siege units go with the army.</strong> They head for the castle instead of waiting behind the lines.</li>
         <li><strong>It musters and holds.</strong> The army gathers close to the castle and stays there until it's strong enough to attack, instead of drifting off.</li>
         <li><strong>The HORDE and the Damned attack too.</strong> The two chaos factions now march on castles once their force is big enough to win. The Damned keep a few Thralls behind and send the rest.</li>
       </ul>
       <p>The result: CPUs take castles they used to bounce off, and games end with a winner more often.</p>
-      <figure><img src="static/images/dev-diary/2/03-crownlands-east.jpg" alt="Armies facing each other across the central front" loading="lazy"><figcaption>Armies facing each other across the central front</figcaption></figure>
+      <figure><img src="static/images/dev-diary/2/03-crownlands-east.jpg" srcset="static/images/dev-diary/2/03-crownlands-east-800.jpg 800w, static/images/dev-diary/2/03-crownlands-east-1280.jpg 1280w, static/images/dev-diary/2/03-crownlands-east.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="Armies facing each other across the central front" loading="lazy"><figcaption>Armies facing each other across the central front</figcaption></figure>
       <h2>The war room</h2>
       <p>The game is played on a board sitting on a table in a war room, and the room now changes with the faction you play:</p>
       <ul>
@@ -75,7 +93,7 @@
         <li><strong>The Damned:</strong> a crypt with cold candles, bones and violet mist.</li>
       </ul>
       <p>Your commander and advisers stand around the table and move while you play. They shift their weight, glance at the map and rest a hand on a sword, each in their own time. They also no longer clip into the table, and the board now sits square on the table instead of at an odd angle.</p>
-      <figure><img src="static/images/dev-diary/2/02-crownlands-overview.jpg" alt="The board sitting on the war table" loading="lazy"><figcaption>The board on the war table</figcaption></figure>
+      <figure><img src="static/images/dev-diary/2/02-crownlands-overview.jpg" srcset="static/images/dev-diary/2/02-crownlands-overview-800.jpg 800w, static/images/dev-diary/2/02-crownlands-overview-1280.jpg 1280w, static/images/dev-diary/2/02-crownlands-overview.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="The board sitting on the war table" loading="lazy"><figcaption>The board on the war table</figcaption></figure>
       <h2>A living board</h2>
       <p>The playable board itself got small signs of life:</p>
       <ul>
@@ -84,11 +102,11 @@
         <li><strong>The table reacts to what you see.</strong> Coins land by your seat when you collect income, a quill marks the map where you watched a battle, and the candles gutter when you lose one.</li>
       </ul>
       <p>None of it gives anything away. Birds don't scatter for armies you can't see, and smoke doesn't rise over tiles hidden by the fog of war. If you prefer a still board, the reduced-motion option turns it all off.</p>
-      <figure><img src="static/images/dev-diary/2/01-crownlands.jpg" alt="Armies on the move across the central approach" loading="lazy"><figcaption>The central approach, armies on the move</figcaption></figure>
+      <figure><img src="static/images/dev-diary/2/01-crownlands.jpg" srcset="static/images/dev-diary/2/01-crownlands-800.jpg 800w, static/images/dev-diary/2/01-crownlands-1280.jpg 1280w, static/images/dev-diary/2/01-crownlands.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="Armies on the move across the central approach" loading="lazy"><figcaption>The central approach, armies on the move</figcaption></figure>
       <h2>Seasons and weather</h2>
       <p>The game now has a calendar. Round 1 is March, and every round moves on a month, so you'll see spring green turn to autumn colours and winter snow over a long campaign. A few rounds each season bring rain, mist, storms or snow. The month shows next to the round number in the top bar.</p>
       <p>The weather comes from the game's own seed, so reloading a save gives you the same weather, and once online play arrives every player will see the same sky.</p>
-      <figure><img src="static/images/dev-diary/2/04-crownlands-reverse.jpg" alt="The same game seen from the other side of the board" loading="lazy"><figcaption>The same game from the other side of the board</figcaption></figure>
+      <figure><img src="static/images/dev-diary/2/04-crownlands-reverse.jpg" srcset="static/images/dev-diary/2/04-crownlands-reverse-800.jpg 800w, static/images/dev-diary/2/04-crownlands-reverse-1280.jpg 1280w, static/images/dev-diary/2/04-crownlands-reverse.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="The same game seen from the other side of the board" loading="lazy"><figcaption>The same game from the other side of the board</figcaption></figure>
       <h2>Smaller fixes</h2>
       <ul>
         <li><strong>Zoom no longer jumps.</strong> Zooming in after panning could throw the camera to a random spot. It now zooms toward whatever is under your cursor and stays on the map.</li>
