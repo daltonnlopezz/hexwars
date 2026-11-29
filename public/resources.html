@@ -6,6 +6,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resource calculator | WARFORGE: Realms at War</title>
 <meta name="description" content="Track a WARFORGE tabletop kingdom: income, upkeep, recruitment and buildings, round by round.">
+<!-- meta -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f0e0d">
+<link rel="canonical" href="https://warforge.onrender.com/resources.html">
+<meta property="og:site_name" content="WARFORGE: Realms at War">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Resource calculator | WARFORGE: Realms at War">
+<meta property="og:description" content="Track a WARFORGE tabletop kingdom: income, upkeep, recruitment and buildings, round by round.">
+<meta property="og:url" content="https://warforge.onrender.com/resources.html">
+<meta property="og:image" content="https://warforge.onrender.com/static/images/og/tabletop.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The WARFORGE board game on the table">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HeirsoftheWolf">
+<meta name="twitter:title" content="Resource calculator | WARFORGE: Realms at War">
+<meta name="twitter:description" content="Track a WARFORGE tabletop kingdom: income, upkeep, recruitment and buildings, round by round.">
+<meta name="twitter:image" content="https://warforge.onrender.com/static/images/og/tabletop.jpg">
+<meta name="twitter:image:alt" content="The WARFORGE board game on the table">
+<!-- /meta -->
 <link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="calculators.css">
@@ -75,7 +97,7 @@
                     <span>−</span>
                 </button>
                 <div class="round-display">
-                    <input type="number" id="currentRound" min="1" value="1" onchange="updateRound()">
+                    <input type="number" id="currentRound" aria-label="Current round" min="1" value="1" onchange="updateRound()">
                     <span class="round-label">Round</span>
                 </div>
                 <button class="round-btn" onclick="increaseRound()" title="Next Round">

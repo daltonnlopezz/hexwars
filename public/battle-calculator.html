@@ -6,6 +6,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Battle calculator | WARFORGE: Realms at War</title>
 <meta name="description" content="Work out the result of a WARFORGE tabletop battle: both armies, leaders, supporters, terrain and buildings.">
+<!-- meta -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f0e0d">
+<link rel="canonical" href="https://warforge.onrender.com/battle-calculator.html">
+<meta property="og:site_name" content="WARFORGE: Realms at War">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Battle calculator | WARFORGE: Realms at War">
+<meta property="og:description" content="Work out the result of a WARFORGE tabletop battle: both armies, leaders, supporters, terrain and buildings.">
+<meta property="og:url" content="https://warforge.onrender.com/battle-calculator.html">
+<meta property="og:image" content="https://warforge.onrender.com/static/images/og/tabletop.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The WARFORGE board game on the table">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HeirsoftheWolf">
+<meta name="twitter:title" content="Battle calculator | WARFORGE: Realms at War">
+<meta name="twitter:description" content="Work out the result of a WARFORGE tabletop battle: both armies, leaders, supporters, terrain and buildings.">
+<meta name="twitter:image" content="https://warforge.onrender.com/static/images/og/tabletop.jpg">
+<meta name="twitter:image:alt" content="The WARFORGE board game on the table">
+<!-- /meta -->
 <link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="calculators.css">
@@ -80,7 +102,7 @@
                 <div class="leader-section">
                     <h3>Leader</h3>
                     <div class="leader-controls">
-                        <select id="attackerLeader" onchange="toggleLeaderCheckbox('attacker')">
+                        <select id="attackerLeader" aria-label="Attacker leader" onchange="toggleLeaderCheckbox('attacker')">
                             <option value="">None</option>
                         </select>
                         <div id="attackerLeaderCheckboxContainer" class="leader-checkbox">
@@ -117,7 +139,7 @@
                 <div class="leader-section">
                     <h3>Leader</h3>
                     <div class="leader-controls">
-                        <select id="defenderLeader" onchange="toggleLeaderCheckbox('defender')">
+                        <select id="defenderLeader" aria-label="Defender leader" onchange="toggleLeaderCheckbox('defender')">
                             <option value="">None</option>
                         </select>
                         <div id="defenderLeaderCheckboxContainer" class="leader-checkbox">
@@ -154,7 +176,7 @@
             <div class="card-content">
                 <div class="conditions-grid">
                     <div class="condition-group">
-                        <label>Attacking From:</label>
+                        <label for="attackingFrom">Attacking From:</label>
                         <select id="attackingFrom">
                             <option value="Plains">Plains</option>
                             <option value="Plains Harvestor Adjacent">Plains Harvestor Adjacent</option>
@@ -167,7 +189,7 @@
                     </div>
 
                     <div class="condition-group">
-                        <label>Battle Tile:</label>
+                        <label for="battleTile">Battle Tile:</label>
                         <select id="battleTile">
                             <option value="Plains">Plains</option>
                             <option value="Plains Harvestor Adjacent">Plains Harvestor Adjacent</option>
@@ -180,7 +202,7 @@
                     </div>
 
                     <div class="condition-group">
-                        <label>Attacker Building:</label>
+                        <label for="attackerBuilding">Attacker Building:</label>
                         <select id="attackerBuilding">
                             <option value="None">None</option>
                             <option value="Castle Garrison">Castle Garrison</option>
@@ -195,7 +217,7 @@
                     </div>
 
                     <div class="condition-group">
-                        <label>Defender Building:</label>
+                        <label for="defenderBuilding">Defender Building:</label>
                         <select id="defenderBuilding">
                             <option value="None">None</option>
                             <option value="Castle Garrison">Castle Garrison</option>
@@ -433,13 +455,13 @@
                     <div class="supporter-row">
                         <div class="supporter-field">
                             <label>Faction:</label>
-                            <select class="supporter-faction" onchange="updateSupporterUnits(this, ${supporterId})">
+                            <select class="supporter-faction" aria-label="Supporter faction" onchange="updateSupporterUnits(this, ${supporterId})">
                                 ${Object.keys(unitMap).map(f => `<option value="${f}">${f}</option>`).join("")}
                             </select>
                         </div>
                         <div class="supporter-field">
                             <label>Supports:</label>
-                            <select class="supporting-side">
+                            <select class="supporting-side" aria-label="Side supported">
                                 <option value="attackers">Attackers</option>
                                 <option value="defenders">Defenders</option>
                             </select>
@@ -448,7 +470,7 @@
                     <div class="supporter-row">
                         <div class="supporter-field">
                             <label>Origin Tile:</label>
-                            <select class="supporter-origin">
+                            <select class="supporter-origin" aria-label="Supporter origin tile">
                                 <option value="Plains">Plains</option>
                                 <option value="Forest">Forest</option>
                                 <option value="Hills">Hills</option>
@@ -457,7 +479,7 @@
                         </div>
                         <div class="supporter-field">
                             <label>Building:</label>
-                            <select class="supporter-building">
+                            <select class="supporter-building" aria-label="Supporter building">
                                 <option value="None">None</option>
                                 <option value="Castle Garrison">Castle Garrison</option>
                                 <option value="Outpost Garrison">Outpost Garrison</option>

@@ -5,10 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WARFORGE Dev Diary #1: Building the Board</title>
 <meta name="description" content="The first WARFORGE dev diary: new terrain, every faction's buildings, a new title screen, splitting armies, music, and how every update is tested.">
-<meta property="og:title" content="WARFORGE Dev Diary #1: Building the Board">
-<meta property="og:description" content="New terrain, every faction's buildings, a new title screen and how every update is tested.">
-<meta property="og:image" content="https://warforge.onrender.com/static/images/dev-diary/1/01-title-battle.jpg">
+<!-- meta -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f0e0d">
+<link rel="canonical" href="https://warforge.onrender.com/dev-diary-1.html">
+<meta property="og:site_name" content="WARFORGE: Realms at War">
 <meta property="og:type" content="article">
+<meta property="og:title" content="WARFORGE Dev Diary #1: Building the Board">
+<meta property="og:description" content="The first WARFORGE dev diary: new terrain, every faction&#x27;s buildings, a new title screen, splitting armies, music, and how every update is tested.">
+<meta property="og:url" content="https://warforge.onrender.com/dev-diary-1.html">
+<meta property="og:image" content="https://warforge.onrender.com/static/images/og/dev-diary-1.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The WARFORGE title screen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HeirsoftheWolf">
+<meta name="twitter:title" content="WARFORGE Dev Diary #1: Building the Board">
+<meta name="twitter:description" content="The first WARFORGE dev diary: new terrain, every faction&#x27;s buildings, a new title screen, splitting armies, music, and how every update is tested.">
+<meta name="twitter:image" content="https://warforge.onrender.com/static/images/og/dev-diary-1.jpg">
+<meta name="twitter:image:alt" content="The WARFORGE title screen">
+<!-- /meta -->
 <link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 </head>
@@ -59,7 +77,7 @@
 
       <h2>The title screen</h2>
       <p>The game now opens on the aftermath of a battle. Fallen soldiers, scattered weapons, smoke and fires, with the WARFORGE sword across the top.</p>
-      <figure><img src="static/images/dev-diary/1/01-title-battle.jpg" alt="The WARFORGE title screen: the aftermath of a battle" loading="lazy"><figcaption>The new title screen</figcaption></figure>
+      <figure><img src="static/images/dev-diary/1/01-title-battle.jpg" srcset="static/images/dev-diary/1/01-title-battle-800.jpg 800w, static/images/dev-diary/1/01-title-battle-1280.jpg 1280w, static/images/dev-diary/1/01-title-battle.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="The WARFORGE title screen: the aftermath of a battle" loading="lazy"><figcaption>The new title screen</figcaption></figure>
 
       <h2>Hills, mountains and roads</h2>
       <p>The terrain got a full pass.</p>
@@ -68,17 +86,17 @@
         <li><strong>Hills</strong> are rounded and have cliff edges.</li>
         <li><strong>Roads</strong> follow the edges between tiles and look like worn dirt and stone paths leading up to your castle.</li>
       </ul>
-      <figure><img src="static/images/dev-diary/1/03-roads.jpg" alt="A Vanguard castle with worn roads leading to it" loading="lazy"><figcaption>Roads leading up to a castle</figcaption></figure>
+      <figure><img src="static/images/dev-diary/1/03-roads.jpg" srcset="static/images/dev-diary/1/03-roads-800.jpg 800w, static/images/dev-diary/1/03-roads-1280.jpg 1280w, static/images/dev-diary/1/03-roads.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="A Vanguard castle with worn roads leading to it" loading="lazy"><figcaption>Roads leading up to a castle</figcaption></figure>
 
       <h2>Every faction has its own buildings</h2>
       <p>Each of the six factions now has its own version of every building: castle, outpost, mine, harbor, fishery and claim marker. 42 pieces in total, each in the faction's colours and style, so you can tell who holds what without hovering over anything.</p>
       <p>The HORDE also gets the <strong>Breeding Den</strong>, a building only they can construct. Other factions can only raze it.</p>
       <p>When you capture a building, it changes to show your faction's banner, so a captured outpost deep in enemy land is easy to spot.</p>
-      <figure><img src="static/images/dev-diary/1/04-faction-buildings.jpg" alt="Six faction castles side by side on the board" loading="lazy"><figcaption>All six factions' castles</figcaption></figure>
+      <figure><img src="static/images/dev-diary/1/04-faction-buildings.jpg" srcset="static/images/dev-diary/1/04-faction-buildings-800.jpg 800w, static/images/dev-diary/1/04-faction-buildings-1280.jpg 1280w, static/images/dev-diary/1/04-faction-buildings.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="825" alt="Six faction castles side by side on the board" loading="lazy"><figcaption>All six factions' castles</figcaption></figure>
 
       <h2>Splitting armies</h2>
       <p>Splitting an army used to take too many clicks. The new panel lets you pull units out by type with sliders, or in one click take all land units, all ships, everything, or only the units that can still move this turn.</p>
-      <figure><img src="static/images/dev-diary/1/05-split-army.jpg" alt="The split army panel with sliders for each unit type" loading="lazy"><figcaption>The new split army panel</figcaption></figure>
+      <figure><img src="static/images/dev-diary/1/05-split-army.jpg" srcset="static/images/dev-diary/1/05-split-army-800.jpg 800w, static/images/dev-diary/1/05-split-army-1280.jpg 1280w, static/images/dev-diary/1/05-split-army.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="430" alt="The split army panel with sliders for each unit type" loading="lazy"><figcaption>The new split army panel</figcaption></figure>
 
       <h2>Music and an optional gore setting</h2>
       <p>Music is in and the game is no longer silent. There's also an optional gore setting for battles, for players who want them messier.</p>
