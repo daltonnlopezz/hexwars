@@ -1,132 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WARFORGE — Updates</title>
-    <link rel="stylesheet" href="styles.css">
-    <style>.diary-card-link{display:block;color:inherit;text-decoration:none}.diary-card-link img{width:100%;border-radius:8px;margin-bottom:10px;display:block}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dev Diary | WARFORGE: Realms at War</title>
+<meta name="description" content="Every WARFORGE update gets a dev diary: what changed, why, and what's coming next.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <div class="faction-card" style="border-color:#ffd700; margin-top:20px;">
-        <div class="card-header resources-header">
-            <h2>Project Updates</h2>
-        </div>
-        <div class="card-content">
-            <p>Read the latest updates, dev notes, and announcements.</p>
-            <div class="stories-grid">
-                <div class="story-card">
-                    <a class="diary-card-link" href="dev-diary-2.html">
-                        <img src="static/images/dev-diary/2/thumb.jpg" alt="The board on the war table">
-                        <div class="story-header">
-                            <h3>WARFORGE Dev Diary #2: The War Room Comes Alive</h3>
-                            <div class="story-faction">Dev Diary &middot; November 2026</div>
-                        </div>
-                        <div class="story-preview"><p>Computer players that plan real sieges, a war room for every faction, a living board, and seasons and weather. Read the full diary.</p></div>
-                    </a>
-                </div>
-                <div class="story-card">
-                    <a class="diary-card-link" href="dev-diary-1.html">
-                        <img src="static/images/dev-diary/1/thumb.jpg" alt="WARFORGE title screen">
-                        <div class="story-header">
-                            <h3>WARFORGE Dev Diary #1: Building the Board</h3>
-                            <div class="story-faction">Dev Diary &middot; November 2026</div>
-                        </div>
-                        <div class="story-preview"><p>New terrain, every faction's buildings, a new title screen, splitting armies, music, and how every update is tested. Read the full diary.</p></div>
-                    </a>
-                </div>
-                                <div class="story-card">
-                    <div class="story-header">
-                        <h3>New Navigation & Tools Hub</h3>
-                        <div class="story-faction">Site Update</div>
-                    </div>
-                    <div class="story-preview"><p>New top navigation with dropdown menus, plus a central Game Tools page.</p></div>
-                </div>
-            </div>
-        </div>
+<!-- layout:header active=diary -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html">Factions</a>
+      <a href="updates.html" aria-current="page">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html">Factions</a>
+    <a href="updates.html" aria-current="page">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <script>
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
+<main id="main">
 
-            function isLoggedIn() {
-                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
-            }
+<section class="page-head has-img">
+  <div class="hero-media">
+    <img src="static/images/dev-diary/2/02-crownlands-overview.jpg" alt="" width="1600" height="900" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <p class="kicker">From the war room</p>
+    <h1>Dev Diary</h1>
+    <p class="lede">Every update gets a dev diary: what changed, why, and what's coming next. Newest first.</p>
+  </div>
+</section>
 
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
+<section class="band" aria-label="All dev diaries">
+  <div class="wrap">
+    <div class="diaries diary-list">
+      <a class="card diary" href="dev-diary-2.html">
+        <img src="static/images/dev-diary/2/thumb.jpg" alt="" width="640" height="360" loading="lazy">
+        <div>
+          <p class="meta">Dev Diary #2 &middot; November 2026</p>
+          <h3>The War Room Comes Alive</h3>
+          <p>Computer players that plan real sieges, a war room for every faction, a living board, and seasons and weather.</p>
+          <span class="more">Read the diary</span>
+        </div>
+      </a>
+      <a class="card diary" href="dev-diary-1.html">
+        <img src="static/images/dev-diary/1/thumb.jpg" alt="" width="640" height="360" loading="lazy">
+        <div>
+          <p class="meta">Dev Diary #1 &middot; November 2026</p>
+          <h3>Building the Board</h3>
+          <p>New terrain, every faction's buildings, a new title screen, splitting armies, music, and how every update is tested.</p>
+          <span class="more">Read the diary</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
 
-            if (accountBtn) accountBtn.addEventListener('click', () => {
-                const open = accountMenu.classList.toggle('show');
-                accountMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
-            });
-            document.addEventListener('click', (e) => {
-                if (accountMenu && !accountMenu.contains(e.target) && e.target !== accountBtn) {
-                    accountMenu.classList.remove('show');
-                    accountMenu.setAttribute('aria-hidden', 'true');
-                }
-            });
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                accountMenu.classList.remove('show');
-                syncAccountUI();
-                window.location.href = './';
-            });
-            syncAccountUI();
-        })();
-    </script>
+<section class="band band-iron" aria-label="Join">
+  <div class="wrap cta">
+    <h2>Never miss an update</h2>
+    <p class="lede" style="margin:0">Each new diary is announced on Discord.</p>
+    <div class="btn-row">
+      <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+        <p><a href="press.html">Media and press</a></p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 </body>
 </html>
-
-

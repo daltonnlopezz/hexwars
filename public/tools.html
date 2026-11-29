@@ -1,147 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WARFORGE — Game Tools</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabletop tools | WARFORGE: Realms at War</title>
+<meta name="description" content="Calculators for playing WARFORGE on the table: a battle calculator and a resource calculator.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <div class="faction-card resources-card" style="margin-top:20px;">
-        <div class="card-header resources-header">
-            <h2>Game Tools Overview</h2>
-        </div>
-        <div class="card-content">
-            <p>Explore WARFORGE tools for planning battles, managing kingdoms, and researching factions. Each tool below includes a quick overview and how-to.</p>
-        </div>
+<!-- layout:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html">Factions</a>
+      <a href="updates.html">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html">Factions</a>
+    <a href="updates.html">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <div class="calculator-container" style="grid-template-columns: 1fr 1fr;">
-        <div class="army-card attacker-card">
-            <div class="card-header attacker-header">
-                <h2>Battle Calculator</h2>
-            </div>
-            <div class="card-content">
-                <p>Simulate battles between factions with configurable units, leaders, terrain, and buildings. View winner, power breakdowns, losses, and special results.</p>
-                <div class="faction-section-title">How to Use</div>
-                <ul class="strategy-list">
-                    <li>Select factions and populate unit counts.</li>
-                    <li>Choose origin tile, battle tile, and buildings.</li>
-                    <li>Optional: add supporters and leaders.</li>
-                    <li>Click Calculate to view detailed results.</li>
-                </ul>
-                <a class="story-link" href="battle-calculator.html">Open Battle Calculator</a>
-            </div>
-        </div>
+<main id="main">
 
-        <div class="army-card defender-card">
-            <div class="card-header defender-header">
-                <h2>Resource Calculator</h2>
-            </div>
-            <div class="card-content">
-                <p>Plan income, expenses, buildings, and terrain benefits to keep your kingdom thriving.</p>
-                <div class="faction-section-title">How to Use</div>
-                <ul class="strategy-list">
-                    <li>Enter resource pools and terrain/building counts.</li>
-                    <li>Adjust unit recruitment and upkeep.</li>
-                    <li>Use Calculate to see per-round breakdowns.</li>
-                </ul>
-                <a class="story-link" href="resources.html">Open Resource Calculator</a>
-            </div>
-        </div>
+<section class="page-head has-img">
+  <div class="hero-media">
+    <img src="static/images/site/tabletop-board.jpg" alt="" width="1600" height="1200" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <p class="kicker">For the board game</p>
+    <h1>Tabletop tools</h1>
+    <p class="lede">WARFORGE started on the table. These calculators help with the bookkeeping when you play the physical game.</p>
+  </div>
+</section>
 
-        <div class="army-card terrain-card" style="grid-column: 1 / -1;">
-            <div class="card-header terrain-header">
-                <h2>Factions Reference</h2>
-            </div>
-            <div class="card-content">
-                <p>Browse units, leaders, and playstyle summaries for every faction.</p>
-                <a class="story-link" href="factions.html">Open Factions</a>
-            </div>
-        </div>
+<section class="band" aria-label="Calculators">
+  <div class="wrap">
+    <div class="tools">
+      <article class="card tool">
+        <h2>Battle calculator</h2>
+        <p>Simulate battles between factions with configurable units, leaders, terrain and buildings. See the winner, the power breakdown, losses and special results.</p>
+        <ol>
+          <li>Select factions and enter unit counts.</li>
+          <li>Choose the origin tile, battle tile and buildings.</li>
+          <li>Optional: add supporters and leaders.</li>
+          <li>Click Calculate to see the detailed results.</li>
+        </ol>
+        <a class="btn btn-ember" href="battle-calculator.html">Open the battle calculator</a>
+      </article>
+      <article class="card tool">
+        <h2>Resource calculator</h2>
+        <p>Plan income, expenses, buildings and terrain to keep your kingdom running.</p>
+        <ol>
+          <li>Enter resource pools and terrain and building counts.</li>
+          <li>Adjust unit recruitment and upkeep.</li>
+          <li>Click Calculate to see the breakdown for each round.</li>
+        </ol>
+        <a class="btn btn-ember" href="resources.html">Open the resource calculator</a>
+      </article>
     </div>
+  </div>
+</section>
 
-    <script>
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
+<section class="band band-iron" aria-labelledby="factions-ref-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="factions-ref-h">Faction reference</h2>
+      <p>Units, leaders and mechanics for every faction, as they work in the digital game.</p>
+    </div>
+    <a class="btn" href="factions.html">Browse the factions</a>
+  </div>
+</section>
 
-            function isLoggedIn() {
-                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
-            }
+</main>
 
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
-
-            if (accountBtn) accountBtn.addEventListener('click', () => {
-                const open = accountMenu.classList.toggle('show');
-                accountMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
-            });
-            document.addEventListener('click', (e) => {
-                if (accountMenu && !accountMenu.contains(e.target) && e.target !== accountBtn) {
-                    accountMenu.classList.remove('show');
-                    accountMenu.setAttribute('aria-hidden', 'true');
-                }
-            });
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                accountMenu.classList.remove('show');
-                syncAccountUI();
-                window.location.href = './';
-            });
-            syncAccountUI();
-        })();
-    </script>
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+        <p><a href="press.html">Media and press</a></p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 </body>
 </html>
-
-

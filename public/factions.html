@@ -1,297 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <title>WARFORGE - Factions</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factions | WARFORGE: Realms at War</title>
+<meta name="description" content="The six factions of WARFORGE: Realms at War. Four lawful factions and two of chaos, each with its own mechanics, leaders and units.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
-
 <body>
-    <!-- Top Navigation Bar -->
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Title -->
-    <h1 style="text-align: center;">FACTIONS OF WARFORGE</h1>
-
-    <div class="faction-card intro">
-        <div class="faction-title" style="color:#ffd700;">Introduction to WARFORGE</div>
-        <div class="faction-desc">
-            Welcome to the battlefield, where each faction offers a unique experience and challenges for those who seek to lead them to victory. As a new player, you'll have the opportunity to command armies, master strategies, and forge your path to dominance.<br><br>
-            Whether you prefer the balanced might of the <span class="vanguard">Vanguard</span>, the swift and deadly tactics of the <span class="raiders">Raiders</span>, or the relentless assault of the <span class="horde">HORDE</span>, there is a faction perfectly suited to your playstyle.<br><br>
-            Below you will find each page dedicated to a new faction to dominate the landscape. Each Faction will have differing playstyles and units to command. You will also find abilities unique to the WARFORGE Lore. Choose your faction wisely, for your decisions will shape the course of history.
-        </div>
+<!-- layout:header active=factions -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html" aria-current="page">Factions</a>
+      <a href="updates.html">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html" aria-current="page">Factions</a>
+    <a href="updates.html">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <div class="faction-card vanguard">
-        <div class="faction-title vanguard"><a href="faction-vanguard.html" class="faction-link">Vanguard</a></div>
-        <div class="faction-desc">
-            To the esteemed General,<br>
-            The time has come to answer the call of duty and lead the Vanguard to new heights of glory. As the shield
-            and sword of our Kingdom, the Vanguard stands as the bastion of order and strength in a world rife with
-            chaos. We seek a leader of unparalleled courage and tactical brilliance—one who will command our forces with
-            the honor and valor befitting our noble cause. Our Kingdom's armies are second to none, with units that
-            strike the perfect balance between might and resilience. As a General of the Vanguard, you will command our
-            elite Knights, whose devastating charges can shatter enemy lines and turn the tide of battle. Whether you
-            are flanking an enemy or pursuing a routed army, the Knights are your spearhead. Our Catapults, unmatched in
-            their destructive power, are essential for taking down fortified positions, offering a significant boost in
-            power with its splash damage and a 10% bonus against defensive structures. With commanders who provide buffs
-            based on army composition, the Vanguard is a perfect well-rounded and formidable force. Join us, General,
-            and let the legacy of the Vanguard be written in the annals of history.
-        </div>
-        <div class="faction-glance"><b>Faction at a Glance:</b> Playstyle: Balanced | Defense: High | Mobility: Medium</div>
-        <div class="faction-section-title vanguard">Vanguard Units</div>
-        <table class="unit-table">
-            <thead>
-                <tr>
-                    <th>Unit Name</th>
-                    <th>Ability</th>
-                    <th>Attack</th>
-                    <th>Defense</th>
-                    <th>Support</th>
-                    <th>Siege</th>
-                    <th>Movement</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td>Swordsman</td><td>Can claim land and buildings</td><td>2</td><td>2</td><td>0</td><td>0%</td><td>1</td></tr>
-                <tr><td>Knight</td><td>Cavalry charge after winning battles</td><td>3</td><td>2</td><td>0</td><td>0%</td><td>2</td></tr>
-                <tr><td>Catapult</td><td>Reduces defensive buildings bonus by 10%</td><td>3</td><td>1</td><td>2</td><td>10%</td><td>1</td></tr>
-                <tr><td>Destroyer</td><td>None</td><td>3</td><td>3</td><td>0</td><td>0%</td><td>2</td></tr>
-                <tr><td>Frigate</td><td>Reduces defensive buildings bonus by 8%</td><td>1</td><td>1</td><td>2</td><td>8%</td><td>2</td></tr>
-                <tr><td>Duke</td><td>+15% attack, +10% defense with all ground units</td><td>2</td><td>3</td><td>0</td><td>0%</td><td>1</td></tr>
-                <tr><td>Scout</td><td>Converts all swordsmen into archers</td><td>2</td><td>1</td><td>2</td><td>0%</td><td>2</td></tr>
-            </tbody>
-        </table>
+<main id="main">
+
+<section class="page-head has-img">
+  <div class="hero-media">
+    <img src="static/images/site/faction-buildings.jpg" alt="" width="1600" height="740" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <p class="kicker">Six factions</p>
+    <h1>Factions</h1>
+    <p class="lede">Four lawful factions and two of chaos. Every faction plays differently. Some win through reputation, trade and diplomacy. The HORDE and the Damned win only through conquest.</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="pick-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="pick-h">Choose your faction</h2>
+      <p>Each faction has its own page with its mechanics, both leaders and every unit.</p>
     </div>
+    <nav class="crests fx-jump" aria-label="Jump to a faction">
+      <a class="crest" href="#vanguard" style="--c:var(--vanguard)"><span class="crest-mark" aria-hidden="true"><span>V</span></span>Vanguard</a>
+      <a class="crest" href="#empire" style="--c:var(--empire)"><span class="crest-mark" aria-hidden="true"><span>E</span></span>Empire</a>
+      <a class="crest" href="#ironborne" style="--c:var(--ironborne)"><span class="crest-mark" aria-hidden="true"><span>I</span></span>Ironborne</a>
+      <a class="crest" href="#raiders" style="--c:var(--raiders)"><span class="crest-mark" aria-hidden="true"><span>R</span></span>Raiders</a>
+      <a class="crest" href="#horde" style="--c:var(--horde)"><span class="crest-mark" aria-hidden="true"><span>H</span></span>HORDE</a>
+      <a class="crest" href="#damned" style="--c:var(--damned)"><span class="crest-mark" aria-hidden="true"><span>D</span></span>Damned</a>
+    </nav>
+  </div>
+</section>
 
-    <div class="faction-card raiders" id="raiders" data-watermark="">
-        <div class="faction-title raiders"><a href="faction-raiders.html" class="faction-link">Raiders</a></div>
-        <div class="faction-desc">
-            Brothers and sisters of the storm, the sea gods have spoken, and our warlord has been chosen. The time has come for you to rise above all, chosen by the very gods who command the waves. You stand here, surrounded by the fiercest warriors this world has ever known, ready to lead the Great Invasion!<br><br>
-            The Raiders are a faction forged for those who command the battlefield with unmatched speed and relentless cunning. Only the sharpest minds and the boldest warriors are fit to lead this ferocious tide. As masters of the sea, the Raiders leverage their enhanced mobility to outmaneuver enemies and execute deadly hit-and-run tactics. The Hunter, our most feared unit, will be your spear, renown for hunting Orcs as ancient tradition. They have exceptional attack and defense capabilities against all but are buffed 15% when facing the HORDE.<br><br>
-            On land, their leader allows armies to cross rivers effortlessly, while their sea-based leader increases the attack damage of all participating ships, including allied ones. If you're looking to dominate through agility and strategic positioning, the Raiders will carry you to victory across the waves. The sea is calling—let us answer with cold steel!
-        </div>
-        <div class="faction-glance"><b>Faction at a Glance:</b> Playstyle: Hit & Run | Defense: Medium | Mobility: Very High</div>
-        <div class="faction-section-title raiders">Raiders Units</div>
-        <table class="unit-table">
-            <thead>
-                <tr>
-                    <th>Unit Name</th>
-                    <th>Ability</th>
-                    <th>Attack</th>
-                    <th>Defense</th>
-                    <th>Support</th>
-                    <th>Siege</th>
-                    <th>Movement</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td>Raider</td><td>Can claim land and buildings</td><td>2</td><td>2</td><td>0</td><td>0%</td><td>2</td></tr>
-                <tr><td>Hunter</td><td>Prevents cavalry charge, +15% vs Saang'vor</td><td>3</td><td>2</td><td>1</td><td>0%</td><td>2</td></tr>
-                <tr><td>Ballista</td><td>Reduces defensive buildings bonus by 8%</td><td>2</td><td>2</td><td>1</td><td>8%</td><td>2</td></tr>
-                <tr><td>Marauder</td><td>None</td><td>2</td><td>2</td><td>0</td><td>0%</td><td>3</td></tr>
-                <tr><td>Bireme</td><td>Reduces defensive buildings bonus by 8%</td><td>1</td><td>1</td><td>2</td><td>8%</td><td>2</td></tr>
-                <tr><td>Lord of the Swamp</td><td>Allows army to cross rivers. & If units are adjacent to a sea tile, their attack & defense values are increased by 10%</td><td>2</td><td>2</td><td>0</td><td>0%</td><td>2</td></tr>
-                <tr><td>Lord of the Tides</td><td>Marauders get +1 attack damage</td><td>3</td><td>2</td><td>0</td><td>0%</td><td>3</td></tr>
-            </tbody>
-        </table>
+<section class="band band-iron" aria-label="The six factions">
+  <div class="wrap fx-grid">
+
+    <article class="card fx" id="vanguard" style="--c:var(--vanguard)">
+      <div class="fx-art"><img src="static/images/dev-diary/1/03-roads.jpg" alt="A Vanguard castle with worn roads leading to it" width="1600" height="900" loading="lazy"></div>
+      <div class="fx-body">
+        <p class="kicker">Lawful faction</p>
+        <h2>The Vanguard</h2>
+        <p class="tagline">Honor, Courage, and Balanced Warfare</p>
+        <p>Knights that cut down a beaten army, and trade roads that pay in gold and iron.</p>
+        <dl class="fx-facts">
+          <dt>Playstyle</dt><dd>Knights and trade roads</dd>
+          <dt>Difficulty</dt><dd>Beginner-friendly</dd>
+          <dt>Wins by</dt><dd>Reputation, castles or conquest</dd>
+          <dt>Leaders</dt><dd>Duke "The Old Bear" or Miso "Eagle Eye"</dd>
+          <dt>Units</dt><dd>Swordsman, Knight, Catapult, Destroyer, Frigate</dd>
+        </dl>
+        <h3>In the game</h3>
+        <ul>
+          <li>Knight charge</li>
+          <li>Trade roads</li>
+          <li>Miso's Marksman Training</li>
+        </ul>
+        <a class="btn btn-ember" href="faction-vanguard.html">Meet the Vanguard</a>
+      </div>
+    </article>
+
+    <article class="card fx" id="empire" style="--c:var(--empire)">
+      <div class="fx-art no-img"><span class="crest-mark" aria-hidden="true"><span>E</span></span></div>
+      <div class="fx-body">
+        <p class="kicker">Lawful faction</p>
+        <h2>The Empire</h2>
+        <p class="tagline">Order, Discipline, and Conquest</p>
+        <p>Masters of the forest. Enemies lose their forest bonus when they fight the Empire, and Empire units see into any forest they stand next to.</p>
+        <dl class="fx-facts">
+          <dt>Playstyle</dt><dd>Forest warfare</dd>
+          <dt>Difficulty</dt><dd>Beginner-friendly</dd>
+          <dt>Wins by</dt><dd>Reputation, castles or conquest</dd>
+          <dt>Leaders</dt><dd>Legionnaire or Imperial Guard</dd>
+          <dt>Units</dt><dd>Ranger, Sentinel, Siege Tower, Corvette, Galley</dd>
+        </dl>
+        <h3>In the game</h3>
+        <ul>
+          <li>Enemies lose their forest bonus</li>
+          <li>Sentinels fight better in forests</li>
+          <li>Forest sight</li>
+          <li>Richer castles</li>
+        </ul>
+        <a class="btn btn-ember" href="faction-empire.html">Meet the Empire</a>
+      </div>
+    </article>
+
+    <article class="card fx" id="ironborne" style="--c:var(--ironborne)">
+      <div class="fx-art"><img src="static/images/homepage-photos/warforge-siege-ironborne.jpg" alt="An Ironborne army laying siege" width="1920" height="1080" loading="lazy"></div>
+      <div class="fx-body">
+        <p class="kicker">Lawful faction</p>
+        <h2>The Ironborne</h2>
+        <p class="tagline">Forged in Fire, Tempered by War</p>
+        <p>Every Ironborne castle yields extra iron, and their armies cross whole mountain ranges through tunnels between their castles and outposts.</p>
+        <dl class="fx-facts">
+          <dt>Playstyle</dt><dd>Hills, mountains and tunnels</dd>
+          <dt>Difficulty</dt><dd>Advanced</dd>
+          <dt>Wins by</dt><dd>Reputation, castles or conquest</dd>
+          <dt>Leaders</dt><dd>Death Knight or Silverbolt</dd>
+          <dt>Units</dt><dd>Guardian, Crossbowmen, Trebuchet, Ironclad, Cruiser</dd>
+        </dl>
+        <h3>In the game</h3>
+        <ul>
+          <li>Richer hills</li>
+          <li>Richer castles</li>
+          <li>Building against mountains</li>
+          <li>Mountain tunnels</li>
+        </ul>
+        <a class="btn btn-ember" href="faction-ironborne.html">Meet the Ironborne</a>
+      </div>
+    </article>
+
+    <article class="card fx" id="raiders" style="--c:var(--raiders)">
+      <div class="fx-art no-img"><span class="crest-mark" aria-hidden="true"><span>R</span></span></div>
+      <div class="fx-body">
+        <p class="kicker">Lawful faction</p>
+        <h2>The Raiders</h2>
+        <p class="tagline">Swift, Deadly, and Unpredictable</p>
+        <p>Raiders take double loot when they pillage a rival's trade road, and their Hunters fight harder against the HORDE.</p>
+        <dl class="fx-facts">
+          <dt>Playstyle</dt><dd>Raids, pillage and rivers</dd>
+          <dt>Difficulty</dt><dd>Intermediate</dd>
+          <dt>Wins by</dt><dd>Reputation, castles or conquest</dd>
+          <dt>Leaders</dt><dd>Lord of the Swamp or Lord of the Tides</dd>
+          <dt>Units</dt><dd>Raider, Hunter, Ballista, Marauder, Bireme</dd>
+        </dl>
+        <h3>In the game</h3>
+        <ul>
+          <li>Hunters against the HORDE</li>
+          <li>Double pillage</li>
+          <li>Lord of the Swamp's Water Walkers</li>
+        </ul>
+        <a class="btn btn-ember" href="faction-raiders.html">Meet the Raiders</a>
+      </div>
+    </article>
+
+    <article class="card fx" id="horde" style="--c:var(--horde)">
+      <div class="fx-art"><img src="static/images/homepage-photos/warforge-siege-horde.jpg" alt="A HORDE army besieging a castle" width="1920" height="1080" loading="lazy"></div>
+      <div class="fx-body">
+        <p class="kicker">Chaos faction</p>
+        <h2>The HORDE</h2>
+        <p class="tagline">Savage, Relentless, and Overwhelming</p>
+        <p>The HORDE wins only through conquest, and only the HORDE can build the Breeding Den. Other factions can only raze it.</p>
+        <dl class="fx-facts">
+          <dt>Playstyle</dt><dd>All-out attack</dd>
+          <dt>Difficulty</dt><dd>Intermediate</dd>
+          <dt>Wins by</dt><dd>Castles or conquest</dd>
+          <dt>Leaders</dt><dd>Shaiyan Battle Born or Throgg Stoneface</dd>
+          <dt>Units</dt><dd>Bearzerker, Yotes, Battering Ram, Warship, Karve</dd>
+        </dl>
+        <h3>In the game</h3>
+        <ul>
+          <li>Breeding Den</li>
+          <li>Yotes come in pairs</li>
+          <li>War frenzy</li>
+        </ul>
+        <a class="btn btn-ember" href="faction-horde.html">Meet the HORDE</a>
+      </div>
+    </article>
+
+    <article class="card fx" id="damned" style="--c:var(--damned)">
+      <div class="fx-art"><img src="static/images/homepage-photos/warforge-damned-host.jpg" alt="A host of the Damned on the march" width="1920" height="1080" loading="lazy"></div>
+      <div class="fx-body">
+        <p class="kicker">Chaos faction</p>
+        <h2>The Damned</h2>
+        <p class="tagline">Death, Decay, and Unholy Power</p>
+        <p>The Damned win only through conquest. Their land and their army grow through Harvestors.</p>
+        <dl class="fx-facts">
+          <dt>Playstyle</dt><dd>Grows from the dead</dd>
+          <dt>Difficulty</dt><dd>Expert</dd>
+          <dt>Wins by</dt><dd>Castles or conquest</dd>
+          <dt>Leaders</dt><dd>Banshee King or Plaguebringer</dd>
+          <dt>Units</dt><dd>Thrall, Lost Soul, Harvestor. No ships.</dd>
+        </dl>
+        <h3>In the game</h3>
+        <ul>
+          <li>No economy</li>
+          <li>Harvestors, Harvest and Death's Tax</li>
+          <li>Banshee King's Feast</li>
+          <li>Plaguebringer's Black Death</li>
+        </ul>
+        <a class="btn btn-ember" href="faction-damned.html">Meet the Damned</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="band" aria-labelledby="sides-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="sides-h">Lawful and chaos</h2>
+      <p>Every faction picks one of its two leaders at setup. The leader starts in play and can't be recruited or replaced.</p>
     </div>
-
-    <div class="faction-card empire" id="empire" data-watermark="">
-        <div class="faction-title empire"><a href="faction-empire.html" class="faction-link">Empire</a></div>
-        <div class="faction-desc">
-            <i>By the unwavering command of the High Council, you have been summoned to lead the Royal Army, a role reserved only for the most exceptional of our kind. This is not a request but a decree from the highest authority—your destiny has been chosen, and it is one of unparalleled honor and responsibility.</i><br><br>
-            Lead our noble legions to glory and let the world tremble before our unparalleled power and grace. Embrace the might of the Empire, a faction that strikes hard and fast, leaving their enemies in ruin. The Empire excels in high-damage attacks, though their units trade defense for speed and power. Central to their strategy is the Siege Tower, a unit with unparalleled defense that protects their more vulnerable forces. Push into enemy territory with these formidable towers, while your high-damage units dismantle the opposition. The Empire's long-standing conflict with the HORDE has made them experts in warfare, granting a 10% attack and defense bonus when fighting against the vile HORDE. Additionally, their ranged units receive a bonus when fighting in forested areas, reflecting their deep connection to the natural world. With leaders who can rain down volleys of arrows to weaken enemy forces or reduce infrastructure costs, the Empire is ideal for players who seek to overwhelm their foes with precision strikes.<br><br>
-            The legacy of the Empire stands eternal—lead us, and ensure our greatness endures for all time!
-        </div>
-        <div class="faction-glance"><b>Faction at a Glance:</b> Playstyle: Choke points & Flanks | Defense: Medium | Mobility: High</div>
-        <div class="faction-section-title empire">Empire Units</div>
-        <table class="unit-table">
-            <thead>
-                <tr>
-                    <th>Unit Name</th>
-                    <th>Ability</th>
-                    <th>Attack</th>
-                    <th>Defense</th>
-                    <th>Support</th>
-                    <th>Siege</th>
-                    <th>Movement</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td>Ranger</td><td>Can claim land and buildings</td><td>2</td><td>2</td><td>0</td><td>0%</td><td>2</td></tr>
-                <tr><td>Sentinel</td><td>None</td><td>3</td><td>1</td><td>2</td><td>0%</td><td>2</td></tr>
-                <tr><td>Siege Tower</td><td>Reduces defensive buildings bonus by 12%</td><td>1</td><td>4</td><td>1</td><td>12%</td><td>1</td></tr>
-                <tr><td>Corvette</td><td>None</td><td>2</td><td>2</td><td>0</td><td>0%</td><td>3</td></tr>
-                <tr><td>Galley</td><td>Reduces defensive buildings bonus by 8%</td><td>1</td><td>1</td><td>2</td><td>8%</td><td>2</td></tr>
-                <tr><td>Legionaire</td><td>Allied support increased by 10%</td><td>2</td><td>2</td><td>0</td><td>0%</td><td>2</td></tr>
-                <tr><td>Imperial Guard</td><td>Ranged volley reduces enemy TCP by 5%</td><td>3</td><td>1</td><td>2</td><td>0%</td><td>2</td></tr>
-            </tbody>
-        </table>
+    <div class="wins">
+      <div class="card">
+        <h3>The lawful factions</h3>
+        <p>The Vanguard, the Empire, the Ironborne and the Raiders earn reputation from achievements in war, diplomacy and stewardship, from their Secret Deeds, and from goals only their own faction has.</p>
+        <ul>
+          <li><strong>Reputation.</strong> Reach the reputation target first. The target depends on the number of players and the length of the game, and it goes up for every castle the HORDE or the Damned hold.</li>
+          <li><strong>Castle domination</strong>, when the host turns this victory on.</li>
+          <li><strong>Last faction standing.</strong></li>
+          <li><strong>Round limit.</strong> The most castles wins, then the most reputation, then the most land.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>The chaos factions</h3>
+        <p>The HORDE and the Damned earn no reputation, draw no Secret Deeds and can't win by reputation. Every castle they hold raises every other faction's reputation target by 10.</p>
+        <ul>
+          <li><strong>Castle domination</strong>, when the host turns this victory on.</li>
+          <li><strong>Last faction standing.</strong></li>
+          <li><strong>Round limit.</strong> The most castles wins, and land decides a tie on castles.</li>
+        </ul>
+      </div>
     </div>
+  </div>
+</section>
 
-    <div class="faction-card horde" id="horde" data-watermark="">
-        <div class="faction-title horde"><a href="faction-horde.html" class="faction-link">HORDE</a></div>
-        <div class="faction-desc">
-            Chieftain, the time has come to unleash your wrath and lead the HORDE to unmatched glory! The blood of conquerors flows through your veins—now is your moment to carve a path of destruction and claim your rightful place as the scourge of our enemies. Command the warbands of the HORDE, harness the rage of our warriors, and drive us to victory on the battlefield. The HORDE is a faction for those who revel in chaos and relentless aggression. As the Saang'vor warriors of the battlefield, they field high-damage units with strong defense at a low cost, though their armies are limited by supply constraints. Instead of massing large forces, the HORDE relies on numerous smaller armies to overwhelm their enemies in waves. Their Battering Ram siege unit provides cover as they storm enemy defenses, making them a terrifying force in close combat. The HORDE's leaders work in unison, with one pillaging resources from defeated foes, while the other unleashes Bearzerkers who gain extra attack damage when enraged. If you seek to crush your enemies under the sheer weight of numbers and ferocity, the HORDE will lead you to glorious conquest. The weak will be crushed, the strong will kneel, and under your leadership, the HORDE will reign supreme! Rise, Chieftain! The drums of war are calling you to greatness!
-        </div>
-        <div class="faction-glance"><b>Faction at a Glance:</b> Playstyle: Aggressive | Defense: High | Mobility: Medium</div>
-        <div class="faction-section-title horde">HORDE Units</div>
-        <table class="unit-table">
-            <thead>
-                <tr>
-                    <th>Unit Name</th>
-                    <th>Ability</th>
-                    <th>Attack</th>
-                    <th>Defense</th>
-                    <th>Support</th>
-                    <th>Siege</th>
-                    <th>Movement</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td>Bearzerker</td><td>Can claim land and buildings</td><td>3</td><td>3</td><td>0</td><td>0%</td><td>1</td></tr>
-                <tr><td>Yotes</td><td>Must recruit two at a time</td><td>2</td><td>1</td><td>0</td><td>0%</td><td>2</td></tr>
-                <tr><td>Battering Ram</td><td>Reduces defensive buildings bonus by 12%</td><td>1</td><td>3</td><td>0</td><td>12%</td><td>1</td></tr>
-                <tr><td>Warship</td><td>None</td><td>2</td><td>2</td><td>0</td><td>0%</td><td>2</td></tr>
-                <tr><td>Karve</td><td>Reduces defensive buildings bonus by 8%</td><td>1</td><td>1</td><td>2</td><td>8%</td><td>2</td></tr>
-                <tr><td>Shaiyan Battle Born</td><td>Bearzerkers get +1 attack for 1 food each</td><td>3</td><td>3</td><td>0</td><td>0%</td><td>1</td></tr>
-                <tr><td>Throgg Stone Face</td><td>50% of enemy losses become resources</td><td>3</td><td>3</td><td>0</td><td>0%</td><td>1</td></tr>
-            </tbody>
-        </table>
+<section class="band band-iron" aria-label="Join">
+  <div class="wrap cta">
+    <h2>Pick your side</h2>
+    <p class="lede" style="margin:0">Playtests run through our Discord. Join to take part.</p>
+    <div class="btn-row">
+      <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
     </div>
+  </div>
+</section>
 
-    <div class="faction-card ironborne" id="ironborne" data-watermark="">
-        <div class="faction-title ironborne"><a href="faction-ironborne.html" class="faction-link">Ironborne</a></div>
-        <div class="faction-desc">
-            For those who seek unyielding resilience and overwhelming power, the Ironborne stand as your unbreakable hammer to dominate your foes. Seize your destiny and forge your legacy with the might of the Terrador elite. As the most defensive faction, the Ironborne Dwarves are slow but nearly unstoppable once they reach the battlefield. Their basic units boast high attack damage and formidable defense, making them a force to be reckoned with. The Ironborne's special unit, the Defender, enhances the defense of their army, while the Trebuchet siege unit is designed to crush enemy fortifications with ease. Though their army is costly and slow, the Ironborne's patience pays off when they breach enemy gates. For the Ironborne, the path to victory is fortified by the strength of their leaders. The Basic Leader brings devastating power with his silver bolts, granting a 10% attack buff against all living races and an overwhelming 15% attack buff against their non-living foes. The Special Leader, a master of defense, fortifies the Ironborne's position with a 10% defensive buff, so long as the army stands on a tile owned by their proud people. With such leaders at your command, the Ironborne becomes an impenetrable force, ready to crush all who dare oppose you.
-        </div>
-        <div class="faction-glance"><b>Faction at a Glance:</b> Playstyle: Defensive | Defense: Very High | Mobility: Low</div>
-        <div class="faction-section-title ironborne">Ironborne Units</div>
-        <table class="unit-table">
-            <thead>
-                <tr>
-                    <th>Unit Name</th>
-                    <th>Ability</th>
-                    <th>Attack</th>
-                    <th>Defense</th>
-                    <th>Support</th>
-                    <th>Siege</th>
-                    <th>Movement</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td>Guardian</td><td>Can claim land and buildings</td><td>3</td><td>3</td><td>0</td><td>0%</td><td>1</td></tr>
-                <tr><td>Crossbowmen</td><td>None</td><td>2</td><td>2</td><td>1</td><td>0%</td><td>1</td></tr>
-                <tr><td>Trebuchet</td><td>Reduces defensive buildings bonus by 16%</td><td>1</td><td>1</td><td>1</td><td>16%</td><td>1</td></tr>
-                <tr><td>Ironclad</td><td>None</td><td>2</td><td>3</td><td>0</td><td>0%</td><td>2</td></tr>
-                <tr><td>Cruiser</td><td>Reduces defensive buildings bonus by 8%</td><td>1</td><td>1</td><td>2</td><td>8%</td><td>2</td></tr>
-                <tr><td>Death Knight</td><td>All basic units get +1 movement</td><td>3</td><td>3</td><td>0</td><td>0%</td><td>2</td></tr>
-                <tr><td>Silverbolt</td><td>Crossbowmen get +10% vs undead, +5% vs living</td><td>2</td><td>2</td><td>1</td><td>0%</td><td>1</td></tr>
-            </tbody>
-        </table>
+</main>
+
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+        <p><a href="press.html">Media and press</a></p>
+      </div>
     </div>
-
-    <div class="faction-card damned" id="damned" data-watermark="">
-        <div class="faction-title damned"><a href="faction-damned.html" class="faction-link">Damned</a></div>
-        <div class="faction-desc">
-            Arise, forsaken one, for death has called upon you to spread his shadow across the lands. No longer bound by the frailties of mortal life, you are reborn as the harbinger of doom, the dark general of the Damned. The cold grip of death is no end, but a beginning—your will is now eternal, your power unyielding. As a servant of the Damned, you are destined to lead our legion of the fallen. The Damned are unlike any other faction, embodying death and decay with a unique playstyle that will challenge even the most experienced commanders. As the only non-living race, the Damned have no supply limits, and their units cost nothing to muster, as they are harvested from the earth itself. The Damned spread their influence by erecting Harvesters to claim surrounding territory and expand their undead legions. The Harvester siege unit is the cornerstone of their strategy. Construct a harvester by consuming basic units which in turn will spawn more undead soldiers. Their special unit, the Lost Soul, emerges from the fallen bodies of the living, no matter where they die across the battlefield. With leaders who spread plague or resurrect fallen enemies, the Damned grow stronger as the world around them dies. Your army awaits your command, hungering for souls to fuel our unholy march of doom.
-        </div>
-        <div class="faction-glance"><b>Faction at a Glance:</b> Playstyle: Scaling | Defense: Low | Mobility: Low</div>
-        <div class="faction-section-title damned">Damned Units</div>
-        <table class="unit-table">
-            <thead>
-                <tr>
-                    <th>Unit Name</th>
-                    <th>Ability</th>
-                    <th>Attack</th>
-                    <th>Defense</th>
-                    <th>Support</th>
-                    <th>Siege</th>
-                    <th>Movement</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td>Thrall</td><td>Basic unit, can be harvested</td><td>2</td><td>1</td><td>0</td><td>0%</td><td>1</td></tr>
-                <tr><td>Lost Soul</td><td>Collects 100% of killed units from battles</td><td>2</td><td>2</td><td>0</td><td>0%</td><td>1</td></tr>
-                <tr><td>Harvestor</td><td>Harvests thralls, reduces enemy combat by 3-5%</td><td>0</td><td>15</td><td>0</td><td>60%</td><td>0</td></tr>
-                <tr><td>Plaguebringer</td><td>Infects enemies with plague, takes 10% more damage</td><td>2</td><td>1</td><td>0</td><td>0%</td><td>1</td></tr>
-                <tr><td>Banshee King</td><td>Reanimates 100% of enemy losses as Lost Souls</td><td>2</td><td>1</td><td>0</td><td>0%</td><td>1</td></tr>
-            </tbody>
-        </table>
-    </div>
-
-    <script>
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
-
-            function isLoggedIn() {
-                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
-            }
-
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
-
-            // Account dropdown now works with hover like other dropdowns
-            // No need for click handlers since it uses CSS hover
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                syncAccountUI();
-                window.location.href = './';
-            });
-            syncAccountUI();
-        })();
-    </script>
-
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 </body>
-
 </html>

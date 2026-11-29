@@ -1,108 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About WARFORGE</title>
-    <link rel="stylesheet" href="styles.css">
-    <style>.about-body{line-height:1.7;color:#ddd;font-size:16px}.about-body h3{color:#ffd700;margin:24px 0 6px}.about-body a{color:#ffd700}.about-small{color:#888;font-size:14px;margin-top:24px}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | WARFORGE: Realms at War</title>
+<meta name="description" content="About WARFORGE: Realms at War, a hex-based strategy game for up to six players that started as a physical board game.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <div class="faction-card" style="border-color:#ffd700; margin-top:20px;">
-        <div class="card-header resources-header">
-            <h2>About WARFORGE</h2>
-        </div>
-        <div class="card-content about-body">
-            <p><strong>WARFORGE: Realms at War</strong> is a hex-based strategy game for up to six players. Each player leads one faction, the Vanguard, the Empire, the Ironborne, the Raiders, the HORDE or the Damned, and fights for the land through conquest, trade, alliances and betrayal.</p>
-
-            <h3>From the table to the screen</h3>
-            <p>WARFORGE started as a physical board game: a hex grid drawn on graph paper, tiles modelled and 3D printed, and rules tested over many games on the table. The digital version is built on those same rules, so the game you play on screen is the game that was played on the table.</p>
-
-            <h3>The factions</h3>
-            <p>Every faction plays differently. Some win through reputation, trade and diplomacy; others, like the HORDE and the Damned, only through conquest. Learn more on the <a href="factions.html">Factions</a> page.</p>
-
-            <h3>Made by people</h3>
-            <p>The game's core rules were designed by hand for the tabletop game. The final art, models, music and sound are made by human artists, and we commission artists directly. If you're an artist interested in working on WARFORGE, send us a message on <a href="https://discord.gg/VMuTMactck" target="_blank" rel="noopener">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/" target="_blank" rel="noopener">Instagram</a>.</p>
-
-            <h3>Follow development</h3>
-            <p>Every update gets a <a href="updates.html">dev diary</a>. Playtests and discussion happen on <a href="https://discord.gg/VMuTMactck" target="_blank" rel="noopener">Discord</a>, and you can follow along on <a href="https://www.instagram.com/heirsofthewolf/" target="_blank" rel="noopener">Instagram</a> and <a href="https://x.com/HeirsoftheWolf" target="_blank" rel="noopener">X</a>.</p>
-
-            <p class="about-small">WARFORGE is developed by Heirs of the Wolf.</p>
-        </div>
+<!-- layout:header active=about -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html">Factions</a>
+      <a href="updates.html">Dev Diary</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html">Factions</a>
+    <a href="updates.html">Dev Diary</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <script>
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
+<main id="main">
 
-            function isLoggedIn() {
-                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
-            }
+<section class="page-head has-img">
+  <div class="hero-media">
+    <img src="static/images/site/tabletop-board.jpg" alt="" width="1600" height="1200" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <p class="kicker">Realms at War</p>
+    <h1>About WARFORGE</h1>
+  </div>
+</section>
 
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
+<section class="band">
+  <div class="wrap prose">
+    <p class="lede"><strong>WARFORGE: Realms at War</strong> is a hex-based strategy game for up to six players. Each player leads one faction, the Vanguard, the Empire, the Ironborne, the Raiders, the HORDE or the Damned, and fights for the land through conquest, trade, alliances and betrayal.</p>
 
-            // Account dropdown now works with hover like other dropdowns
-            // No need for click handlers since it uses CSS hover
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                syncAccountUI();
-                window.location.href = './';
-            });
-            syncAccountUI();
-        })();
-    </script>
+    <h2>From the table to the screen</h2>
+    <p>WARFORGE started as a physical board game: a hex grid drawn on graph paper, tiles modelled and 3D printed, and rules tested over many games on the table. The digital version is built on those same rules, so the game you play on screen is the game that was played on the table.</p>
+
+    <h2>The factions</h2>
+    <p>Every faction plays differently. Some win through reputation, trade and diplomacy; others, like the HORDE and the Damned, only through conquest. Learn more on the <a href="factions.html">Factions</a> page.</p>
+
+    <h2>Made by people</h2>
+    <p>The game's core rules were designed by hand for the tabletop game. The final art, models, music and sound are made by human artists, and we commission artists directly. If you're an artist interested in working on WARFORGE, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+
+    <h2>Follow development</h2>
+    <p>Every update gets a <a href="updates.html">dev diary</a>. Playtests and discussion happen on <a href="https://discord.gg/VMuTMactck">Discord</a>, and you can follow along on <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a> and <a href="https://x.com/HeirsoftheWolf">X</a>.</p>
+
+    <p class="small">WARFORGE is developed by Heirs of the Wolf.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+        <p><a href="press.html">Media and press</a></p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 </body>
 </html>
-
-

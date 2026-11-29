@@ -1,7 +1,7 @@
 /* WARFORGE site styles (redesign, Nov 2026)
    Colors: Iron and Ember. Fonts: Cormorant Garamond headings, Libre Franklin body.
    Fonts are served from static/fonts (no third-party requests).
-   Used by the new pages only. Older pages still use styles.css. */
+   Used by every page. The calculators add calculators.css. */
 
 @font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:normal;font-display:swap;src:url(static/fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-weight:700;font-style:normal;font-display:swap;src:url(static/fonts/cormorant-garamond-latin-700-normal.woff2) format("woff2")}
@@ -267,3 +267,85 @@ h3{font-size:clamp(22px,2.6vw,28px);letter-spacing:.1em}
 /* Faction banner without art yet */
 .f-banner.no-img{background:radial-gradient(ellipse at 75% 30%,color-mix(in srgb,var(--c) 22%,transparent),transparent 62%),var(--iron)}
 .leader .muted{font-size:15px}
+
+/* Inner pages: page header */
+.page-head{position:relative;isolation:isolate;overflow:hidden;background:var(--iron);border-bottom:1px solid var(--line)}
+.page-head .hero-media{position:absolute;inset:0;z-index:-1}
+.page-head .hero-media img{width:100%;height:100%;object-fit:cover}
+.page-head.has-img::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,14,13,.6) 0%,rgba(15,14,13,.7) 50%,rgba(15,14,13,.96) 100%)}
+.page-head .wrap{padding-block:clamp(72px,10vw,128px) clamp(40px,5vw,64px)}
+.page-head h1{font-size:clamp(40px,7vw,76px)}
+.page-head .lede{margin:18px 0 0}
+
+/* Factions overview */
+.fx-jump{margin-bottom:0}
+.fx-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.fx{display:flex;flex-direction:column;overflow:hidden;border-top:3px solid var(--c)}
+.fx-art{position:relative;aspect-ratio:16/8;background:var(--iron-2);border-bottom:1px solid var(--line)}
+.fx-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fx-art.no-img{display:grid;place-items:center;background:radial-gradient(ellipse at 70% 30%,color-mix(in srgb,var(--c) 26%,transparent),transparent 65%),var(--iron-2)}
+.fx-art.no-img .crest-mark{width:72px}
+.fx-body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:14px;flex:1}
+.fx-body .kicker{margin:0}
+.fx-body .tagline{font:600 italic 22px/1.25 var(--display);color:var(--bone);margin:-6px 0 0}
+.fx-body p{margin:0}
+.fx-body h3{font-size:13px;font-family:var(--body);font-weight:600;letter-spacing:.12em;color:var(--ash);margin:4px 0 -6px}
+.fx-body ul{margin:0;padding-left:20px}
+.fx-body li{margin-bottom:4px}
+.fx-facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:0;font-size:15px;padding:14px 0;border-block:1px solid var(--line)}
+.fx-facts dt{color:var(--ash);font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding-top:2px}
+.fx-facts dd{margin:0}
+.fx-body .btn{align-self:flex-start;margin-top:auto}
+@media (max-width:860px){.fx-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:420px){.fx-facts{grid-template-columns:minmax(0,1fr);gap:2px}.fx-facts dd{margin-bottom:8px}}
+
+/* Long-form text: About, dev diaries, press */
+.prose{max-width:720px;margin-inline:auto}
+.prose h2{font-size:clamp(26px,3.4vw,34px);margin:48px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.prose h2:first-child{margin-top:0}
+.prose p,.prose li{font-size:18px;line-height:1.75}
+.prose ul{margin:0 0 1em;padding-left:22px}
+.prose li{margin-bottom:8px}
+.prose figure{margin:28px 0 32px}
+.prose figure img{width:100%;border:1px solid var(--line);border-radius:3px}
+.prose figcaption{font-size:14px;color:var(--ash);margin-top:8px}
+.prose .small{font-size:15px;color:var(--ash);margin-top:40px}
+.diary-head .meta{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ember-text);margin:0 0 14px}
+.diary-head h1{font-size:clamp(36px,6vw,64px)}
+.diary-end{margin-top:56px}
+.diary-end .f-nav{margin-bottom:20px}
+.diary-end .all{text-align:center;margin:0}
+.diary-list{grid-template-columns:minmax(0,1fr);max-width:960px}
+.diary-list .diary div{padding:24px 28px}
+.diary-list .diary h3{font-size:28px}
+
+/* Tabletop tools */
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.tool{padding:28px 30px;display:flex;flex-direction:column;gap:14px}
+.tool p,.tool ol{margin:0}
+.tool ol{padding-left:22px}
+.tool li{margin-bottom:6px}
+.tool .btn{align-self:flex-start;margin-top:auto}
+.note-box{padding:20px 24px;border-left:3px solid var(--ember);font-size:16px}
+.note-box p:last-child{margin:0}
+@media (max-width:860px){.tools{grid-template-columns:minmax(0,1fr)}}
+
+/* Press */
+.press-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.press-facts{margin:0;padding:24px 26px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px}
+.press-facts dt{color:var(--ash);font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding-top:3px}
+.press-facts dd{margin:0}
+.placeholder{display:inline-block;padding:2px 8px;border:1px dashed var(--ember-text);border-radius:2px;color:#e09a7f;font-size:15px;background:rgba(184,64,26,.08)}
+.press-shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.press-shots figure{margin:0}
+.press-shots a{display:block}
+.press-shots img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:3px}
+.press-shots a:hover img{border-color:var(--ash)}
+.press-shots figcaption{font-size:14px;color:var(--ash);margin-top:6px}
+.link-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:860px){.press-grid{grid-template-columns:minmax(0,1fr)}.press-shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.press-shots{grid-template-columns:minmax(0,1fr)}.press-facts{grid-template-columns:minmax(0,1fr);gap:2px}.press-facts dd{margin-bottom:10px}}
+
+/* 404 */
+.lost{min-height:60vh;display:flex;align-items:center}
+.lost .btn-row{margin-top:28px}

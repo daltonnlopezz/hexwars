@@ -2,51 +2,54 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WARFORGE Battle Calculator</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Battle calculator | WARFORGE: Realms at War</title>
+<meta name="description" content="Work out the result of a WARFORGE tabletop battle: both armies, leaders, supporters, terrain and buildings.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="calculators.css">
 </head>
 
 <body>
-    <!-- Top Navigation Bar -->
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
+<!-- layout:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html">Factions</a>
+      <a href="updates.html">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html">Factions</a>
+    <a href="updates.html">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <h1>WARFORGE BATTLE CALCULATOR</h1>
+<main id="main" class="calc">
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="tools.html">Tabletop tools</a> / Battle calculator</p>
+    <h1>Battle calculator</h1>
+  </div>
+</section>
+
+<div class="calc-body">
+
 
     <!-- Main Calculator Container -->
     <div class="calculator-container">
@@ -225,6 +228,46 @@
         <!-- Results Section -->
         <div id="results" class="results-section"></div>
     </div>
+
+</div>
+</main>
+
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+        <p><a href="press.html">Media and press</a></p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 
     <script>
         const leaderMap = {
@@ -799,41 +842,6 @@
         // Initialize the form
         updateUnitLabels('attacker');
         updateUnitLabels('defender');
-
-        // Account menu functionality
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
-
-            function isLoggedIn() {
-                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
-            }
-
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
-
-            // Account dropdown now works with hover like other dropdowns
-            // No need for click handlers since it uses CSS hover
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                syncAccountUI();
-                window.location.href = './';
-            });
-            syncAccountUI();
-        })();
     </script>
 </body>
 
