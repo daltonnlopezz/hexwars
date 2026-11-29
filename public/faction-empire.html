@@ -1,582 +1,254 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Empire - WARFORGE Faction Guide</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Empire | WARFORGE: Realms at War</title>
+<meta name="description" content="The Empire in WARFORGE: Realms at War. Masters of the forest, with richer castles and two leaders to choose from.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
-
-<body>
-    <!-- Top Navigation Bar -->
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <h1>EMPIRE FACTION GUIDE</h1>
-
-    <!-- Faction Overview -->
-    <div class="faction-detail-container empire">
-        <div class="faction-header empire">
-            <div class="faction-title empire">THE EMPIRE</div>
-            <div class="faction-subtitle">Order, Discipline, and Conquest</div>
-        </div>
-
-        <div class="faction-overview">
-            <div class="overview-section">
-                <h3>Faction Description</h3>
-                <p>The Empire stands as the bastion of order and civilization in a world torn by chaos. With their disciplined legions, advanced siege technology, and unwavering determination, the Empire seeks to bring all lands under their banner through superior tactics and overwhelming force. Their armies march with precision, their walls stand unbreakable, and their leaders command with the wisdom of centuries of military tradition.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Playstyle</h3>
-                <p><strong>Defensive Expansion:</strong> The Empire excels at fortifying positions and expanding methodically. Their strong defensive capabilities allow them to hold territory while building up for decisive offensives.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Difficulty</h3>
-                <p><strong>Beginner-Friendly:</strong> The Empire's straightforward mechanics and balanced units make them an excellent choice for new players. Their defensive nature provides a forgiving learning curve.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Faction Passives & Buffs</h3>
-                <ul class="passive-list">
-                    <li><strong>Imperial Discipline:</strong> All units gain +1 Defense when defending</li>
-                    <li><strong>Siege Mastery:</strong> Siege units deal +25% damage to structures</li>
-                    <li><strong>Legion Training:</strong> Units cost 10% less Gold to recruit</li>
-                    <li><strong>Fortress Construction:</strong> Buildings cost 15% less Iron to construct</li>
-                </ul>
-            </div>
-
-            <div class="overview-section">
-                <h3>Strategy Suggestions</h3>
-                <ul class="strategy-list">
-                    <li><strong>Early Game:</strong> Focus on securing defensive positions and building economic infrastructure</li>
-                    <li><strong>Mid Game:</strong> Construct siege weapons and begin methodical expansion</li>
-                    <li><strong>Late Game:</strong> Use overwhelming siege power to crush enemy strongholds</li>
-                    <li><strong>Key Units:</strong> Legionnaires for defense, Siege Towers for offense, Imperial Guard for elite operations</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Unit Details -->
-        <div class="units-section">
-            <h2>Empire Units</h2>
-            
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Ranger</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="ranger">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Scout:</strong> Can move through difficult terrain without penalty</p>
-                    <p><strong>Ranged Attack:</strong> Can attack from 2 hexes away</p>
-                </div>
-                <div class="unit-description">
-                    <p>The Empire's scouts and skirmishers, Rangers excel at reconnaissance and hit-and-run tactics. Their mobility and ranged capabilities make them essential for early game exploration and harassment.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Sentinel</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="sentinel">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Guardian:</strong> +2 Defense when defending adjacent friendly units</p>
-                    <p><strong>Shield Wall:</strong> Can form defensive formations with other Sentinels</p>
-                </div>
-                <div class="unit-description">
-                    <p>The backbone of the Imperial defense, Sentinels are heavily armored infantry designed to hold the line. Their defensive capabilities make them perfect for protecting key positions and supporting other units.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Siege Tower</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">7</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">7</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">5</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="siege-tower">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Siege Weapon:</strong> Deals double damage to structures and fortifications</p>
-                    <p><strong>Ranged Assault:</strong> Can attack from 3 hexes away</p>
-                    <p><strong>Fortress Breaker:</strong> Ignores defensive bonuses from walls</p>
-                </div>
-                <div class="unit-description">
-                    <p>The Empire's ultimate siege weapon, the Siege Tower is designed to bring down even the mightiest fortifications. Its long range and devastating power make it essential for assaulting enemy strongholds.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Corvette</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">15</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="corvette">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Naval Superiority:</strong> +2 Attack when fighting on water hexes</p>
-                    <p><strong>Transport:</strong> Can carry 2 land units across water</p>
-                    <p><strong>Cannon Fire:</strong> Can attack land units from water</p>
-                </div>
-                <div class="unit-description">
-                    <p>The Empire's naval workhorse, Corvettes control the seas and provide crucial transport capabilities. Their versatility makes them essential for any maritime operations or coastal campaigns.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Galley</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">10</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="galley">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Transport:</strong> Can carry 1 land unit across water</p>
-                    <p><strong>Ramming Speed:</strong> +1 Attack on the first turn of combat</p>
-                </div>
-                <div class="unit-description">
-                    <p>A lighter, more economical naval vessel, Galleys provide basic transport and naval support. While less powerful than Corvettes, they're more cost-effective for securing coastal waters.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Legionnaire</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">50</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="legionnaire">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Elite Training:</strong> +1 to all stats when fighting alongside other Legionnaires</p>
-                    <p><strong>Imperial Pride:</strong> Cannot be routed by fear effects</p>
-                    <p><strong>Formation Fighting:</strong> Gains +1 Defense for each adjacent friendly unit</p>
-                </div>
-                <div class="unit-description">
-                    <p>The elite soldiers of the Empire, Legionnaires represent the pinnacle of Imperial military training. Their superior stats and abilities make them the backbone of any serious Imperial army.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Imperial Guard</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">50</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">5</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="imperial-guard">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Royal Protection:</strong> Can protect adjacent leaders from assassination attempts</p>
-                    <p><strong>Shield Mastery:</strong> +2 Defense when defending</p>
-                    <p><strong>Loyalty:</strong> Cannot be converted or mind-controlled</p>
-                </div>
-                <div class="unit-description">
-                    <p>The personal guard of Imperial leaders, the Imperial Guard are the most elite defensive unit in the Empire. Their unwavering loyalty and defensive prowess make them perfect for protecting key figures and critical positions.</p>
-                </div>
-            </div>
-        </div>
+<body style="--c:var(--empire)">
+<!-- layout:header active=factions -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html" aria-current="page">Factions</a>
+      <a href="updates.html">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html" aria-current="page">Factions</a>
+    <a href="updates.html">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <script>
-        // Add any interactive functionality here if needed
+<main id="main">
+
+<!-- 1. Banner -->
+<section class="f-banner no-img">
+
+  <div class="wrap">
+    <p class="crumbs"><a href="factions.html">Factions</a> / Empire</p>
+    <span class="crest-mark" aria-hidden="true"><span>E</span></span>
+    <p class="kicker">Lawful faction</p>
+    <h1>The Empire</h1>
+    <p class="tagline">Order, Discipline, and Conquest</p>
+  </div>
+</section>
+
+<!-- 2. The call to arms -->
+<section class="band" aria-label="The call to arms">
+  <div class="wrap">
+    <article class="letter">
+      <p>By the unwavering command of the High Council, you have been summoned to lead the Royal Army, a role reserved only for the most exceptional of our kind. This is not a request but a decree from the highest authority—your destiny has been chosen, and it is one of unparalleled honor and responsibility.</p>
+      <p>Lead our noble legions to glory and let the world tremble before our unparalleled power and grace. Embrace the might of the Empire, a faction that strikes hard and fast, leaving their enemies in ruin. The Empire excels in high-damage attacks, though their units trade defense for speed and power. Central to their strategy is the Siege Tower, a unit with unparalleled defense that protects their more vulnerable forces.</p>
+      <p>Push into enemy territory with these formidable towers, while your high-damage units dismantle the opposition. Their ranged units receive a bonus when fighting in forested areas, reflecting their deep connection to the natural world. With leaders who can rain down volleys of arrows to weaken enemy forces, the Empire is ideal for players who seek to overwhelm their foes with precision strikes.</p>
+      <p style="margin:0">The legacy of the Empire stands eternal—lead us, and ensure our greatness endures for all time!</p>
+    </article>
+  </div>
+</section>
+
+<!-- 3. At a glance -->
+<section class="band band-iron" aria-labelledby="glance-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="glance-h">At a glance</h2></div>
+    <dl class="glance">
+      <div class="card"><dt>Playstyle</dt><dd>Forest warfare</dd></div>
+      <div class="card"><dt>Difficulty</dt><dd>Beginner-friendly</dd></div>
+      <div class="card"><dt>Wins by</dt><dd>Reputation, castles or conquest</dd></div>
+    </dl>
+    <div class="wins">
+      <div class="card">
+        <h3>How the Empire win</h3>
+        <ol>
+          <li><strong>Reputation.</strong> Reach the reputation target first. The target depends on the number of players and the length of the game, and it goes up for every castle the HORDE or the Damned hold.</li>
+          <li><strong>Castle domination.</strong> Hold a set share of the castles, when the host turns this victory on.</li>
+          <li><strong>Last faction standing.</strong> Every rival has no units and no buildings left.</li>
+          <li><strong>Round limit.</strong> When the last round ends (30 by default), the most castles wins, then the most reputation, then the most land.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Empire reputation goals</h3>
+        <p class="muted">Reputation comes from achievements in war, diplomacy and stewardship, from your Secret Deeds, and from goals only the Empire have:</p>
+        <ul><li>Defeat every other faction in a battle <span class="pts">+5</span></li><li>Defeat 30 HORDE units <span class="pts">+3</span></li><li>Defeat 30 Ironborne units <span class="pts">+3</span></li><li>Conquer an Ironborne castle <span class="pts">+5</span></li><li>Conquer any faction's castle <span class="pts">+3</span></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Faction mechanics -->
+<section class="band" aria-labelledby="mech-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="mech-h">Faction mechanics</h2>
+      <p>What sets the Empire apart, as it works in the game today.</p>
+    </div>
+    <div class="mechanics">
+      <article class="card mech">
+        <h3>Enemies lose their forest bonus</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>Anyone fighting the Empire gets no forest bonus to attack, defense or support.</p>
+      </article>
+      <article class="card mech">
+        <h3>Sentinels fight better in forests</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>Sentinels, and the Imperial Guard, get a further +10% when attacking out of, defending in, or supporting from a forest. This comes on top of the normal forest bonus.</p>
+      </article>
+      <article class="card mech">
+        <h3>Forest sight</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>With fog of war on, other factions see into a forest only from inside it or from a touching forest. Any Empire unit on a tile next to a forest sees inside, whatever it stands on, so forests can't hide an ambush from the Empire. Buildings don't see in.</p>
+      </article>
+      <article class="card mech">
+        <h3>Richer castles</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>Every Empire castle pays 5 gold each Kingdom season instead of 4.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Leaders -->
+<section class="band band-iron" aria-labelledby="leaders-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="leaders-h">Leaders</h2>
+      <p>Choose one of two leaders at setup. Your leader starts in play and can't be recruited or replaced.</p>
+    </div>
+    <div class="leaders">
+      <article class="card leader">
+        <h3>Legionnaire</h3>
         
-        // Account menu functionality
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p class="muted">Fights in the basic unit slot, so he can claim land and build.</p>
+        <h4>Ability <span class="tag tag-soon">Coming</span></h4>
+        <p>The Legionnaire's ability arrives with the Heroes update.</p>
+      </article>
+      <article class="card leader">
+        <h3>Imperial Guard</h3>
+        
+        <dl class="stats"><div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>2</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p class="muted">The Sentinel's leader. He gets the Sentinel forest bonus and, like a Sentinel, can't claim land or build.</p>
+        <h4>Ability <span class="tag tag-soon">Coming</span></h4>
+        <p>The Imperial Guard's ability arrives with the Heroes update.</p>
+      </article>
+    </div>
+  </div>
+</section>
 
-            function isLoggedIn() {
-                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
-            }
+<!-- 6. Units -->
+<section class="band" aria-labelledby="units-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="units-h">Units</h2></div>
+    <p class="legend">Attack counts when attacking, defense when defending, and support when helping a battle on a touching tile. Siege is cut from a building's defense (castle 60, outpost 30, harbor 30). The siege of every attacking unit adds up, to a maximum of 100%. Costs are food / gold / iron.</p>
+    <div class="units">
+      <article class="card unit">
+        <p class="type">Basic unit</p>
+        <h3>Ranger</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>Light and quick. Only basic units can claim land and construct buildings.</p>
+        <dl class="facts"><dt>Cost</dt><dd>5 / 3 / 2</dd><dt>Space aboard</dt><dd>1</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Special unit</p>
+        <h3>Sentinel</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>2</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>Gets a further +10% when fighting from or in a forest.</p>
+        <dl class="facts"><dt>Cost</dt><dd>5 / 5 / 2</dd><dt>Space aboard</dt><dd>1</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Siege unit</p>
+        <h3>Siege Tower</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>1</dd></div><div><dt>Def</dt><dd>4</dd></div><div><dt>Sup</dt><dd>1</dd></div><div><dt>Siege</dt><dd>12%</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p>Cuts 12% off a building's defense when it attacks.</p>
+        <dl class="facts"><dt>Cost</dt><dd>2 / 7 / 7</dd><dt>Space aboard</dt><dd>5</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Warship</p>
+        <h3>Corvette</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>3</dd></div></dl>
+        <p>The Empire's fighting ship. It carries no troops.</p>
+        <dl class="facts"><dt>Cost</dt><dd>15 / 5 / 5</dd><dt>Sails</dt><dd>Sea only</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Transport ship</p>
+        <h3>Galley</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>1</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>2</dd></div><div><dt>Siege</dt><dd>8%</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>Carries up to 10 spaces of land units across the sea.</p>
+        <dl class="facts"><dt>Cost</dt><dd>10 / 3 / 3</dd><dt>Carries</dt><dd>10 spaces</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
 
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
+<!-- 7. Bottom -->
+<section class="band band-iron" aria-label="More factions">
+  <div class="wrap">
+    <nav class="f-nav" aria-label="Other factions">
+      <a class="card" href="faction-vanguard.html"><span>Previous faction</span><strong>The Vanguard</strong></a>
+      <a class="card next" href="faction-ironborne.html"><span>Next faction</span><strong>The Ironborne</strong></a>
+    </nav>
+    <div class="cta">
+      <h2>Lead the Empire</h2>
+      <p class="lede" style="margin:0">Playtests run through our Discord. Join to take part.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+        <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      </div>
+    </div>
+  </div>
+</section>
 
-            if (accountBtn) accountBtn.addEventListener('click', () => {
-                const open = accountMenu.classList.toggle('show');
-                accountMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
-            });
-            document.addEventListener('click', (e) => {
-                if (accountMenu && !accountMenu.contains(e.target) && e.target !== accountBtn) {
-                    accountMenu.classList.remove('show');
-                    accountMenu.setAttribute('aria-hidden', 'true');
-                }
-            });
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                accountMenu.classList.remove('show');
-                syncAccountUI();
-                window.location.href = './';
-            });
-            syncAccountUI();
-        })();
-    </script>
+</main>
 
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 </body>
-
 </html>

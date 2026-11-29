@@ -1,585 +1,254 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ironborne - WARFORGE Faction Guide</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ironborne | WARFORGE: Realms at War</title>
+<meta name="description" content="The Ironborne in WARFORGE: Realms at War. Richer hills and castles, buildings against the mountains, and tunnels through whole ranges.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
-
-<body>
-    <!-- Top Navigation Bar -->
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <h1>IRONBORNE FACTION GUIDE</h1>
-
-    <!-- Faction Overview -->
-    <div class="faction-detail-container ironborne">
-        <div class="faction-header ironborne">
-            <div class="faction-title ironborne">THE IRONBORNE</div>
-            <div class="faction-subtitle">Forged in Fire, Tempered by War</div>
-        </div>
-
-        <div class="faction-overview">
-            <div class="overview-section">
-                <h3>Faction Description</h3>
-                <p>The Ironborne are masters of metal and stone, forged in the depths of the earth and hardened by centuries of warfare. Their connection to the mountains and mines gives them unparalleled access to resources and the knowledge to craft the finest weapons and armor. They are slow but unstoppable, like a mountain avalanche, crushing everything in their path with superior technology and unbreakable determination.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Playstyle</h3>
-                <p><strong>Heavy Industry & Defense:</strong> The Ironborne excel at building powerful defensive positions and overwhelming enemies with superior technology. They are slow to mobilize but devastating when they strike, using their advanced weapons and armor to dominate the battlefield.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Difficulty</h3>
-                <p><strong>Advanced:</strong> Requires strategic planning and resource management. Players need to understand the value of patience and positioning, as the Ironborne's strength comes from their preparation and technology.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Faction Passives & Buffs</h3>
-                <ul class="passive-list">
-                    <li><strong>Mountain Mastery:</strong> +2 Defense when fighting on hills or mountains</li>
-                    <li><strong>Iron Forge:</strong> All units gain +1 Defense and +1 Attack</li>
-                    <li><strong>Resource Efficiency:</strong> Buildings cost 20% less Iron to construct</li>
-                    <li><strong>Siege Mastery:</strong> Siege units deal +50% damage to structures</li>
-                </ul>
-            </div>
-
-            <div class="overview-section">
-                <h3>Strategy Suggestions</h3>
-                <ul class="strategy-list">
-                    <li><strong>Early Game:</strong> Secure mountainous terrain and build resource infrastructure</li>
-                    <li><strong>Mid Game:</strong> Construct advanced siege weapons and heavy armor</li>
-                    <li><strong>Late Game:</strong> Overwhelm enemies with superior technology and unbreakable defenses</li>
-                    <li><strong>Key Units:</strong> Guardians for defense, Trebuchets for siege, Death Knights for elite combat</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Unit Details -->
-        <div class="units-section">
-            <h2>Ironborne Units</h2>
-            
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Guardian</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">8</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">4</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">5</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="guardian">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Heavy Armor:</strong> +2 Defense against all attacks</p>
-                    <p><strong>Shield Wall:</strong> Can form defensive formations with other Guardians</p>
-                    <p><strong>Mountain Born:</strong> +1 Defense when fighting on hills or mountains</p>
-                </div>
-                <div class="unit-description">
-                    <p>The backbone of the Ironborne defense, Guardians are heavily armored infantry designed to hold the line. Their massive shields and iron armor make them nearly impenetrable, perfect for protecting key positions.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Crossbow</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">8</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="crossbow">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Ranged Attack:</strong> Can attack from 3 hexes away</p>
-                    <p><strong>Armor Piercing:</strong> Ignores 2 points of enemy Defense</p>
-                    <p><strong>Heavy Bolts:</strong> +1 Attack against armored units</p>
-                </div>
-                <div class="unit-description">
-                    <p>Elite ranged units equipped with powerful crossbows, these warriors can pierce through the heaviest armor. Their heavy bolts make them particularly effective against heavily armored enemies.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Trebuchet</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">8</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">15</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">6</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="trebuchet">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Siege Weapon:</strong> Deals triple damage to structures</p>
-                    <p><strong>Long Range:</strong> Can attack from 4 hexes away</p>
-                    <p><strong>Siege Mastery:</strong> +50% damage against all structures</p>
-                </div>
-                <div class="unit-description">
-                    <p>The Ironborne's ultimate siege weapon, the Trebuchet represents the pinnacle of their engineering prowess. Its massive range and devastating power can bring down even the mightiest fortifications.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Ironclad</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">15</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">6</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">6</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">5</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="ironclad">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Iron Hull:</strong> +2 Defense against all attacks</p>
-                    <p><strong>Naval Dominance:</strong> +2 Attack when fighting on water</p>
-                    <p><strong>Transport:</strong> Can carry 3 land units across water</p>
-                </div>
-                <div class="unit-description">
-                    <p>The Ironborne's premier naval unit, Ironclads are floating fortresses of iron and steel. Their massive hulls make them nearly unsinkable while their firepower dominates the seas.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Cruiser</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">10</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="cruiser">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Transport:</strong> Can carry 2 land units across water</p>
-                    <p><strong>Iron Hull:</strong> +1 Defense against all attacks</p>
-                    <p><strong>Ranged Combat:</strong> Can attack from 2 hexes away</p>
-                </div>
-                <div class="unit-description">
-                    <p>A versatile naval vessel with iron-reinforced hulls, Cruisers provide reliable transport and combat support. Their iron construction makes them more durable than standard wooden ships.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Death Knight</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">8</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">50</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">4</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">5</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">5</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="death-knight">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Heavy Armor:</strong> +2 Defense against all attacks</p>
-                    <p><strong>Iron Will:</strong> Cannot be intimidated or routed</p>
-                    <p><strong>Mountain Mastery:</strong> +2 Attack and Defense when fighting on hills or mountains</p>
-                </div>
-                <div class="unit-description">
-                    <p>The elite warriors of the Ironborne, Death Knights are clad in the finest iron armor and wielding weapons forged in the deepest mines. Their unbreakable will and superior equipment make them the ultimate heavy infantry.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Silverbolt</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">8</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">50</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="silverbolt">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Ranged Attack:</strong> Can attack from 4 hexes away</p>
-                    <p><strong>Silver Arrows:</strong> +2 Attack against magical units</p>
-                    <p><strong>Precision Shot:</strong> Ignores cover and defensive bonuses</p>
-                </div>
-                <div class="unit-description">
-                    <p>Elite archers equipped with silver-tipped arrows and master-crafted bows, Silverbolts are the Ironborne's answer to magical threats. Their precision and range make them deadly against any enemy.</p>
-                </div>
-            </div>
-        </div>
+<body style="--c:var(--ironborne)">
+<!-- layout:header active=factions -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html" aria-current="page">Factions</a>
+      <a href="updates.html">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html" aria-current="page">Factions</a>
+    <a href="updates.html">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <script>
-        // Add any interactive functionality here if needed
+<main id="main">
+
+<!-- 1. Banner -->
+<section class="f-banner">
+  <div class="hero-media">
+    <img src="static/images/homepage-photos/warforge-siege-ironborne.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <p class="crumbs"><a href="factions.html">Factions</a> / Ironborne</p>
+    <span class="crest-mark" aria-hidden="true"><span>I</span></span>
+    <p class="kicker">Lawful faction</p>
+    <h1>The Ironborne</h1>
+    <p class="tagline">Forged in Fire, Tempered by War</p>
+  </div>
+</section>
+
+<!-- 2. The call to arms -->
+<section class="band" aria-label="The call to arms">
+  <div class="wrap">
+    <article class="letter">
+      <p>For those who seek unyielding resilience and overwhelming power, the Ironborne stand as your unbreakable hammer to dominate your foes. Seize your destiny and forge your legacy with the might of the Terrador elite. As the most defensive faction, the Ironborne Dwarves are slow but nearly unstoppable once they reach the battlefield. Their basic units boast high attack damage and formidable defense, making them a force to be reckoned with. The Trebuchet siege unit is designed to crush enemy fortifications with ease.</p>
+      <p style="margin:0">Though their army is costly and slow, the Ironborne's patience pays off when they breach enemy gates. For the Ironborne, the path to victory is fortified by the strength of their leaders. Silverbolt brings devastating power with his silver bolts. With such leaders at your command, the Ironborne becomes an impenetrable force, ready to crush all who dare oppose you.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 3. At a glance -->
+<section class="band band-iron" aria-labelledby="glance-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="glance-h">At a glance</h2></div>
+    <dl class="glance">
+      <div class="card"><dt>Playstyle</dt><dd>Hills, mountains and tunnels</dd></div>
+      <div class="card"><dt>Difficulty</dt><dd>Advanced</dd></div>
+      <div class="card"><dt>Wins by</dt><dd>Reputation, castles or conquest</dd></div>
+    </dl>
+    <div class="wins">
+      <div class="card">
+        <h3>How the Ironborne win</h3>
+        <ol>
+          <li><strong>Reputation.</strong> Reach the reputation target first. The target depends on the number of players and the length of the game, and it goes up for every castle the HORDE or the Damned hold.</li>
+          <li><strong>Castle domination.</strong> Hold a set share of the castles, when the host turns this victory on.</li>
+          <li><strong>Last faction standing.</strong> Every rival has no units and no buildings left.</li>
+          <li><strong>Round limit.</strong> When the last round ends (30 by default), the most castles wins, then the most reputation, then the most land.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Ironborne reputation goals</h3>
+        <p class="muted">Reputation comes from achievements in war, diplomacy and stewardship, from your Secret Deeds, and from goals only the Ironborne have:</p>
+        <ul><li>Defeat the Empire in seven battles <span class="pts">+3</span></li><li>Defeat the HORDE in seven battles <span class="pts">+3</span></li><li>Hold a castle against the Empire <span class="pts">+5</span></li><li>Defeat 30 HORDE units <span class="pts">+3</span></li><li>Defeat 30 Empire units <span class="pts">+3</span></li><li>Defeat a Damned leader <span class="pts">+7</span></li><li>Take a castle at full siege <span class="pts">+5</span></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Faction mechanics -->
+<section class="band" aria-labelledby="mech-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="mech-h">Faction mechanics</h2>
+      <p>What sets the Ironborne apart, as it works in the game today.</p>
+    </div>
+    <div class="mechanics">
+      <article class="card mech">
+        <h3>Richer hills</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>Ironborne hills pay 4 gold and 4 iron each Kingdom season instead of 3 and 3.</p>
+      </article>
+      <article class="card mech">
+        <h3>Richer castles</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>Every Ironborne castle pays 5 iron each Kingdom season instead of 4.</p>
+      </article>
+      <article class="card mech">
+        <h3>Building against mountains</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>Only the Ironborne may build with mountain tiles in a building's footprint. The builder's own tile must still be an owned plains tile with no battle on it.</p>
+      </article>
+      <article class="card mech">
+        <h3>Mountain tunnels</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>A tunnel opens when one player owns two castles or outposts whose footprints each include a mountain from the same range. A range is a group of touching mountains.</p><ul><li>A land unit on one entrance, with a move left, can step to an entrance at the far end. That step uses 1 move and ends its movement.</li><li>The tunnel closes while an entrance is held by another faction or has a battle on it, or while either building is besieged.</li><li>Only the Ironborne can build the entrances, but whoever owns both buildings can use the tunnel, including a rival who captures them.</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Leaders -->
+<section class="band band-iron" aria-labelledby="leaders-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="leaders-h">Leaders</h2>
+      <p>Choose one of two leaders at setup. Your leader starts in play and can't be recruited or replaced.</p>
+    </div>
+    <div class="leaders">
+      <article class="card leader">
+        <h3>Death Knight</h3>
         
-        // Account menu functionality
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
+        <dl class="stats"><div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p class="muted">Fights in the basic unit slot, so he can claim land and build.</p>
+        <h4>Ability <span class="tag tag-soon">Coming</span></h4>
+        <p>The Death Knight's ability arrives with the Heroes update.</p>
+      </article>
+      <article class="card leader">
+        <h3>Silverbolt</h3>
+        
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>1</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p class="muted">The Crossbowmen's leader. Like the Crossbowmen, he can't claim land or build.</p>
+        <h4>Ability <span class="tag tag-soon">Coming</span></h4>
+        <p>Silverbolt's ability arrives with the Heroes update.</p>
+      </article>
+    </div>
+  </div>
+</section>
 
-            function isLoggedIn() {
-                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
-            }
+<!-- 6. Units -->
+<section class="band" aria-labelledby="units-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="units-h">Units</h2></div>
+    <p class="legend">Attack counts when attacking, defense when defending, and support when helping a battle on a touching tile. Siege is cut from a building's defense (castle 60, outpost 30, harbor 30). The siege of every attacking unit adds up, to a maximum of 100%. Costs are food / gold / iron.</p>
+    <div class="units">
+      <article class="card unit">
+        <p class="type">Basic unit</p>
+        <h3>Guardian</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p>Slow and hard to break. Only basic units can claim land and construct buildings.</p>
+        <dl class="facts"><dt>Cost</dt><dd>8 / 2 / 4</dd><dt>Space aboard</dt><dd>1</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Special unit</p>
+        <h3>Crossbowmen</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>1</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p>Holds the line and supports battles on touching tiles.</p>
+        <dl class="facts"><dt>Cost</dt><dd>8 / 3 / 2</dd><dt>Space aboard</dt><dd>1</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Siege unit</p>
+        <h3>Trebuchet</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>1</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>1</dd></div><div><dt>Siege</dt><dd>20%</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p>Cuts 20% off a building's defense when it attacks.</p>
+        <dl class="facts"><dt>Cost</dt><dd>2 / 8 / 15</dd><dt>Space aboard</dt><dd>5</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Warship</p>
+        <h3>Ironclad</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>The Ironborne's fighting ship. It carries no troops.</p>
+        <dl class="facts"><dt>Cost</dt><dd>15 / 6 / 6</dd><dt>Sails</dt><dd>Sea only</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Transport ship</p>
+        <h3>Cruiser</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>1</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>2</dd></div><div><dt>Siege</dt><dd>8%</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>Carries up to 10 spaces of land units across the sea.</p>
+        <dl class="facts"><dt>Cost</dt><dd>10 / 3 / 3</dd><dt>Carries</dt><dd>10 spaces</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
 
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
+<!-- 7. Bottom -->
+<section class="band band-iron" aria-label="More factions">
+  <div class="wrap">
+    <nav class="f-nav" aria-label="Other factions">
+      <a class="card" href="faction-empire.html"><span>Previous faction</span><strong>The Empire</strong></a>
+      <a class="card next" href="faction-raiders.html"><span>Next faction</span><strong>The Raiders</strong></a>
+    </nav>
+    <div class="cta">
+      <h2>Lead the Ironborne</h2>
+      <p class="lede" style="margin:0">Playtests run through our Discord. Join to take part.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+        <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      </div>
+    </div>
+  </div>
+</section>
 
-            if (accountBtn) accountBtn.addEventListener('click', () => {
-                const open = accountMenu.classList.toggle('show');
-                accountMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
-            });
-            document.addEventListener('click', (e) => {
-                if (accountMenu && !accountMenu.contains(e.target) && e.target !== accountBtn) {
-                    accountMenu.classList.remove('show');
-                    accountMenu.setAttribute('aria-hidden', 'true');
-                }
-            });
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                accountMenu.classList.remove('show');
-                syncAccountUI();
-                window.location.href = './';
-            });
-            syncAccountUI();
-        })();
-    </script>
+</main>
 
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 </body>
-
 </html>

@@ -1,462 +1,265 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Damned - WARFORGE Faction Guide</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Damned | WARFORGE: Realms at War</title>
+<meta name="description" content="The Damned in WARFORGE: Realms at War. A chaos faction with no economy, whose land and army grow through Harvestors and the dead of every battle.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
-
-<body>
-    <!-- Top Navigation Bar -->
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <h1>DAMNED FACTION GUIDE</h1>
-
-    <!-- Faction Overview -->
-    <div class="faction-detail-container damned">
-        <div class="faction-header damned">
-            <div class="faction-title damned">THE DAMNED</div>
-            <div class="faction-subtitle">Death, Decay, and Unholy Power</div>
-        </div>
-
-        <div class="faction-overview">
-            <div class="overview-section">
-                <h3>Faction Description</h3>
-                <p>The Damned are the masters of death and decay, risen from the grave to spread their unholy influence across the land. As the only non-living faction, they have no supply limits and their units cost nothing to muster, as they are harvested from the earth itself. Their power grows as the world around them dies, making them stronger with each battle fought and each life extinguished.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Playstyle</h3>
-                <p><strong>Scaling & Resource-Free:</strong> The Damned excel at growing stronger over time and overwhelming enemies with free units. They spread their influence by erecting Harvesters and converting the fallen into their undead legions.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Difficulty</h3>
-                <p><strong>Expert:</strong> Requires deep understanding of the game's mechanics and timing. Players need to manage their unique resource system and understand when to strike for maximum impact.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Faction Passives & Buffs</h3>
-                <ul class="passive-list">
-                    <li><strong>Undead Nature:</strong> All units cost 0 Food, Gold, and Iron</li>
-                    <li><strong>Harvest Power:</strong> Gain 1 Other resource per turn per Harvester</li>
-                    <li><strong>Death Growth:</strong> +1 Other resource for each enemy unit killed</li>
-                    <li><strong>Unholy Resilience:</strong> Units cannot be routed or intimidated</li>
-                </ul>
-            </div>
-
-            <div class="overview-section">
-                <h3>Strategy Suggestions</h3>
-                <ul class="strategy-list">
-                    <li><strong>Early Game:</strong> Build Harvesters to generate Other resources</li>
-                    <li><strong>Mid Game:</strong> Use free units to overwhelm enemy positions</li>
-                    <li><strong>Late Game:</strong> Deploy elite units powered by accumulated Other resources</li>
-                    <li><strong>Key Units:</strong> Harvesters for resource generation, Lost Souls for unit conversion, Plaguebringers for area control</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Unit Details -->
-        <div class="units-section">
-            <h2>Damned Units</h2>
-            
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Thrall</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="thrall">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Free Unit:</strong> Costs no resources to recruit</p>
-                    <p><strong>Harvestable:</strong> Can be consumed by Harvesters to generate Other resources</p>
-                    <p><strong>Undead:</strong> Cannot be routed or intimidated</p>
-                </div>
-                <div class="unit-description">
-                    <p>The basic undead unit of the Damned, Thralls are mindless servants raised from the grave. While weak individually, their free cost and harvestable nature make them the foundation of the Damned's economy.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Lost Soul</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="lost-soul">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Free Unit:</strong> Costs no resources to recruit</p>
-                    <p><strong>Soul Harvest:</strong> Collects 100% of killed units from battles as Other resources</p>
-                    <p><strong>Ethereal:</strong> Can move through walls and obstacles</p>
-                </div>
-                <div class="unit-description">
-                    <p>More powerful than Thralls, Lost Souls are the spirits of the fallen that have been bound to serve the Damned. Their ability to harvest souls from fallen enemies makes them crucial for resource generation.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Harvester</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">15</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="harvester">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Resource Generation:</strong> Produces 1 Other resource per turn</p>
-                    <p><strong>Thrall Consumption:</strong> Can consume adjacent Thralls for 2 Other resources</p>
-                    <p><strong>Siege Weapon:</strong> Deals 60% damage to structures</p>
-                    <p><strong>Combat Debuff:</strong> Reduces enemy combat effectiveness by 3-5%</p>
-                </div>
-                <div class="unit-description">
-                    <p>The cornerstone of the Damned's strategy, Harvesters are massive structures that generate Other resources and can consume Thralls for additional power. Their presence weakens nearby enemies while providing crucial resources.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Plaguebringer</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">25</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="plaguebringer">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Plague Spreader:</strong> Infects enemies with plague, causing 10% more damage</p>
-                    <p><strong>Area Effect:</strong> Plague spreads to adjacent enemies</p>
-                    <p><strong>Disease Mastery:</strong> Immune to all disease and poison effects</p>
-                </div>
-                <div class="unit-description">
-                    <p>Elite units that spread disease and decay, Plaguebringers are the Damned's area control specialists. Their plague abilities weaken entire enemy formations, making them easier to destroy.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Banshee King</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">50</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="banshee-king">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Reanimation:</strong> Reanimates 100% of enemy losses as Lost Souls</p>
-                    <p><strong>Ethereal Form:</strong> Can move through walls and obstacles</p>
-                    <p><strong>Fear Aura:</strong> Adjacent enemies lose -2 Attack and Defense</p>
-                </div>
-                <div class="unit-description">
-                    <p>A powerful undead leader, the Banshee King can reanimate fallen enemies as Lost Souls, turning the Damned's losses into victories. Their ethereal nature and fear aura make them devastating on the battlefield.</p>
-                </div>
-            </div>
-        </div>
+<body style="--c:var(--damned)">
+<!-- layout:header active=factions -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html" aria-current="page">Factions</a>
+      <a href="updates.html">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html" aria-current="page">Factions</a>
+    <a href="updates.html">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <script>
-        // Add any interactive functionality here if needed
+<main id="main">
+
+<!-- 1. Banner -->
+<section class="f-banner">
+  <div class="hero-media">
+    <img src="static/images/homepage-photos/warforge-damned-host.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <p class="crumbs"><a href="factions.html">Factions</a> / Damned</p>
+    <span class="crest-mark" aria-hidden="true"><span>D</span></span>
+    <p class="kicker">Chaos faction</p>
+    <h1>The Damned</h1>
+    <p class="tagline">Death, Decay, and Unholy Power</p>
+  </div>
+</section>
+
+<!-- 2. The call to arms -->
+<section class="band" aria-label="The call to arms">
+  <div class="wrap">
+    <article class="letter">
+      <p>Arise, forsaken one, for death has called upon you to spread his shadow across the lands. No longer bound by the frailties of mortal life, you are reborn as the harbinger of doom, the dark general of the Damned. The cold grip of death is no end, but a beginning—your will is now eternal, your power unyielding. As a servant of the Damned, you are destined to lead our legion of the fallen. The Damned are unlike any other faction, embodying death and decay with a unique playstyle that will challenge even the most experienced commanders. As the only non-living race, the Damned's units cost nothing to muster, as they are harvested from the earth itself.</p>
+      <p style="margin:0">The Damned spread their influence by erecting Harvestors to claim surrounding territory and expand their undead legions. The Harvestor siege unit is the cornerstone of their strategy. Construct a Harvestor by consuming basic units which in turn will spawn more undead soldiers. Their special unit, the Lost Soul, emerges from the fallen bodies of the living, no matter where they die across the battlefield. With leaders who spread plague or resurrect fallen enemies, the Damned grow stronger as the world around them dies. Your army awaits your command, hungering for souls to fuel our unholy march of doom.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 3. At a glance -->
+<section class="band band-iron" aria-labelledby="glance-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="glance-h">At a glance</h2></div>
+    <dl class="glance">
+      <div class="card"><dt>Playstyle</dt><dd>Grows from the dead</dd></div>
+      <div class="card"><dt>Difficulty</dt><dd>Expert</dd></div>
+      <div class="card"><dt>Wins by</dt><dd>Castles or conquest</dd></div>
+    </dl>
+    <div class="wins">
+      <div class="card">
+        <h3>How the Damned win</h3>
+        <ol>
+          <li><strong>Castle domination.</strong> Hold a set share of the castles, when the host turns this victory on.</li>
+          <li><strong>Last faction standing.</strong> Every rival has no units and no buildings left.</li>
+          <li><strong>Round limit.</strong> When the last round ends (30 by default), the most castles wins. The Damned have no reputation, so land decides a tie on castles.</li>
+        </ol>
+        <p class="muted" style="margin:14px 0 0">Castle domination is off by default. In a default game, the Damned win by wiping out every rival or by leading on castles at the round limit.</p>
+        <p style="margin:12px 0 0"><span class="tag tag-soon">Coming</span> A Doom victory: the Damned win when three living factions are Doomed by their Marks.</p>
+      </div>
+      <div class="card">
+        <h3>A chaos faction</h3>
+        <p>The Damned earn no reputation, draw no Secret Deeds and can't win by reputation.</p><p style="margin:0">Every castle the Damned hold raises every other faction's reputation target by 10.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Faction mechanics -->
+<section class="band" aria-labelledby="mech-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="mech-h">Faction mechanics</h2>
+      <p>What sets the Damned apart, as it works in the game today, and what's coming.</p>
+    </div>
+    <div class="mechanics">
+      <article class="card mech">
+        <h3>No economy</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>The Damned have no food, gold or iron, no income, no trade and no roads, and they can't construct buildings or ships. They start with nothing in stock, and get nothing from razing or pillaging.</p>
+      </article>
+      <article class="card mech">
+        <h3>Starting force</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>The Damned start with 9 Thralls and their leader, plus a Harvestor on some prepared maps. They choose their home first.</p>
+      </article>
+      <article class="card mech">
+        <h3>Summon a Harvestor</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>During the Damned claim step, 5 Thralls standing on a plains tile with no battle on it become a Harvestor. A Harvestor can't be next to another Damned Harvestor.</p>
+      </article>
+      <article class="card mech">
+        <h3>Land grows through Harvestors</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>Thralls can't claim land. Instead, in the claim step, each Harvestor claims its own tile and every touching plains or hills tile that is unowned and empty.</p>
+      </article>
+      <article class="card mech">
+        <h3>Harvest</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>At the start of the Damned recruit step, each Harvestor raises one Thrall for every touching plains tile the Damned own with no other faction on it. Each owned plains tile around a Damned castle also raises one Thrall. A tile only counts once.</p>
+      </article>
+      <article class="card mech">
+        <h3>Death's Tax</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>Every living unit that dies anywhere on the board banks one Lost Soul for each Damned player still in the game. The Damned place them on a Harvestor or around their castle during the recruit step.</p>
+      </article>
+      <article class="card mech">
+        <h3>Harvestors weaken enemies</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>In a battle on Damned land, every living unit fights at -5% if a Harvestor stands on that tile, or -3% if one is next to it.</p>
+      </article>
+      <article class="card mech">
+        <h3>Harvestors never retreat</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>A Harvestor on the losing side of a battle is destroyed.</p>
+      </article>
+      <article class="card mech mech-soon">
+        <h3>Damned diplomacy</h3>
+        <span class="tag tag-soon">Coming</span>
+        <p>Living factions will be able to deal with the Damned: swear a Vassal Oath, strike Bargains that leave a public Mark, or pay for Whispers that stop a rival supporting a battle.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Leaders -->
+<section class="band band-iron" aria-labelledby="leaders-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="leaders-h">Leaders</h2>
+      <p>Choose one of two leaders at setup. Your leader starts in play and can't be recruited or replaced.</p>
+    </div>
+    <div class="leaders">
+      <article class="card leader">
+        <h3>Banshee King</h3>
         
-        // Account menu functionality
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p class="muted">Fights in the basic unit slot.</p>
+        <h4>Feast <span class="tag tag-live">In the game</span></h4>
+        <ul><li>When the side the Banshee King fights on wins, every living enemy unit that died in that battle rises on the battle tile as a Lost Soul for the Damned.</li><li>That includes units destroyed because they had nowhere to retreat.</li><li>He must fight in the battle himself, not just support it.</li><li>Units raised this way don't also count for Death's Tax.</li></ul>
+      </article>
+      <article class="card leader">
+        <h3>Plaguebringer</h3>
+        
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p class="muted">Fights in the basic unit slot.</p>
+        <h4>Black Death <span class="tag tag-live">In the game</span></h4>
+        <ul><li>Once per round, before he moves and while he isn't aboard a ship, he sacrifices one Thrall on his tile to infect a visible army next to him that holds living enemy units.</li><li>At the start of that army owner's next turn, each infected unit costs 1 food. When the food runs out, the rest die, and they count for Death's Tax.</li><li>The cost: when his army is attacked, the attacker fights at +10%.</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
 
-            function isLoggedIn() {
-                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
-            }
+<!-- 6. Units -->
+<section class="band" aria-labelledby="units-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="units-h">Units</h2></div>
+    <p class="legend">Attack counts when attacking, defense when defending, and support when helping a battle on a touching tile. Siege is cut from a building's defense (castle 60, outpost 30, harbor 30). Damned units are never bought, and the Damned have no ships.</p>
+    <div class="units">
+      <article class="card unit">
+        <p class="type">Basic unit</p>
+        <h3>Thrall</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p>Raised by Harvestors and Damned castles each season. Thralls can't claim land; five of them make a Harvestor.</p>
+        <dl class="facts"><dt>Cost</dt><dd>Free, raised</dd><dt>Space aboard</dt><dd>1</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Special unit</p>
+        <h3>Lost Soul</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p>Comes from Death's Tax and the Banshee King's Feast.</p>
+        <dl class="facts"><dt>Cost</dt><dd>Free, raised</dd><dt>Space aboard</dt><dd>1</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Spawner</p>
+        <h3>Harvestor</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>0</dd></div><div><dt>Def</dt><dd>15</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>60%</dd></div><div><dt>Move</dt><dd>0</dd></div></dl>
+        <p>Claims land, raises Thralls and weakens enemies around it. It can't move, and it is destroyed if its side loses a battle.</p>
+        <dl class="facts"><dt>Cost</dt><dd>5 Thralls</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
 
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
+<!-- 7. Bottom -->
+<section class="band band-iron" aria-label="More factions">
+  <div class="wrap">
+    <nav class="f-nav" aria-label="Other factions">
+      <a class="card" href="faction-horde.html"><span>Previous faction</span><strong>The HORDE</strong></a>
+      <a class="card next" href="faction-vanguard.html"><span>Next faction</span><strong>The Vanguard</strong></a>
+    </nav>
+    <div class="cta">
+      <h2>Lead the Damned</h2>
+      <p class="lede" style="margin:0">Playtests run through our Discord. Join to take part.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+        <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      </div>
+    </div>
+  </div>
+</section>
 
-            if (accountBtn) accountBtn.addEventListener('click', () => {
-                const open = accountMenu.classList.toggle('show');
-                accountMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
-            });
-            document.addEventListener('click', (e) => {
-                if (accountMenu && !accountMenu.contains(e.target) && e.target !== accountBtn) {
-                    accountMenu.classList.remove('show');
-                    accountMenu.setAttribute('aria-hidden', 'true');
-                }
-            });
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                accountMenu.classList.remove('show');
-                syncAccountUI();
-                window.location.href = './';
-            });
-            syncAccountUI();
-        })();
-    </script>
+</main>
 
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 </body>
-
 </html>

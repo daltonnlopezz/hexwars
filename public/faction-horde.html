@@ -1,585 +1,253 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HORDE - WARFORGE Faction Guide</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The HORDE | WARFORGE: Realms at War</title>
+<meta name="description" content="The HORDE in WARFORGE: Realms at War. A chaos faction that wins only through conquest, with the Breeding Den and the war frenzy.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
-
-<body>
-    <!-- Top Navigation Bar -->
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <h1>HORDE FACTION GUIDE</h1>
-
-    <!-- Faction Overview -->
-    <div class="faction-detail-container horde">
-        <div class="faction-header horde">
-            <div class="faction-title horde">THE HORDE</div>
-            <div class="faction-subtitle">Savage, Relentless, and Overwhelming</div>
-        </div>
-
-        <div class="faction-overview">
-            <div class="overview-section">
-                <h3>Faction Description</h3>
-                <p>The HORDE represents the raw power of nature and the unbridled fury of the wild. These savage warriors fight with animalistic ferocity, overwhelming their enemies through sheer numbers and relentless aggression. Their connection to the primal forces of the world makes them unpredictable and devastating in combat, striking fear into the hearts of their enemies.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Playstyle</h3>
-                <p><strong>Overwhelming Aggression:</strong> The HORDE excels at rushing enemies with superior numbers and raw power. They sacrifice defense for overwhelming offense, crushing enemies through sheer force and intimidation.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Difficulty</h3>
-                <p><strong>Intermediate:</strong> Requires aggressive playstyle and good timing. Players need to understand when to strike and how to manage their high-damage, low-defense units effectively.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Faction Passives & Buffs</h3>
-                <ul class="passive-list">
-                    <li><strong>Berserker Rage:</strong> +2 Attack when below 50% health</li>
-                    <li><strong>Pack Tactics:</strong> +1 Attack for each adjacent friendly unit</li>
-                    <li><strong>Intimidation:</strong> Enemy units lose -1 Defense when adjacent</li>
-                    <li><strong>Wild Fury:</strong> Cannot be routed or intimidated</li>
-                </ul>
-            </div>
-
-            <div class="overview-section">
-                <h3>Strategy Suggestions</h3>
-                <ul class="strategy-list">
-                    <li><strong>Early Game:</strong> Rush enemy positions with overwhelming numbers</li>
-                    <li><strong>Mid Game:</strong> Use pack tactics to maximize damage output</li>
-                    <li><strong>Late Game:</strong> Overwhelm with elite units and berserker rage</li>
-                    <li><strong>Key Units:</strong> Bearzerkers for raw power, Yotes for numbers, Warships for naval dominance</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Unit Details -->
-        <div class="units-section">
-            <h2>HORDE Units</h2>
-            
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Bearzerker</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">8</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">5</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="bearzerker">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Berserker Rage:</strong> +2 Attack when below 50% health</p>
-                    <p><strong>Intimidating Presence:</strong> Adjacent enemies lose -1 Defense</p>
-                    <p><strong>Wild Charge:</strong> Can move and attack in the same turn</p>
-                </div>
-                <div class="unit-description">
-                    <p>The embodiment of HORDE fury, Bearzerkers are devastating melee fighters who grow stronger as they take damage. Their intimidating presence weakens nearby enemies while their rage makes them unstoppable in combat.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Yotes</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">1</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">1</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="yotes">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Pack Tactics:</strong> +1 Attack for each adjacent Yote</p>
-                    <p><strong>Swarm:</strong> Can move through enemy units</p>
-                    <p><strong>Overwhelm:</strong> +1 Attack when outnumbering enemy 2:1</p>
-                </div>
-                <div class="unit-description">
-                    <p>Fast and numerous, Yotes embody the HORDE's philosophy of overwhelming numbers. Their pack tactics make them devastating when grouped together, while their speed allows them to outmaneuver slower enemies.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Battering Ram</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">4</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">8</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">6</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="battering-ram">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Siege Weapon:</strong> Deals triple damage to structures</p>
-                    <p><strong>Intimidating Size:</strong> Adjacent enemies lose -2 Defense</p>
-                    <p><strong>Unstoppable:</strong> Cannot be stopped by terrain or obstacles</p>
-                </div>
-                <div class="unit-description">
-                    <p>The HORDE's ultimate siege weapon, the Battering Ram embodies raw destructive power. Its intimidating presence weakens nearby enemies while its massive size makes it unstoppable against fortifications.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Warship</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">15</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">5</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="warship">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Naval Dominance:</strong> +2 Attack when fighting on water</p>
-                    <p><strong>Transport:</strong> Can carry 3 land units across water</p>
-                    <p><strong>Ramming Attack:</strong> +3 Attack on the first turn of combat</p>
-                </div>
-                <div class="unit-description">
-                    <p>The HORDE's premier naval unit, Warships dominate the seas with their firepower and transport capacity. Their ramming attacks make them devastating in naval combat while their size allows them to carry large numbers of troops.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Karve</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">10</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="karve">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Transport:</strong> Can carry 2 land units across water</p>
-                    <p><strong>Fast Sailing:</strong> +1 Movement on open water</p>
-                    <p><strong>Boarding Action:</strong> Can attack land units from water</p>
-                </div>
-                <div class="unit-description">
-                    <p>A lighter, faster naval vessel, Karves provide quick transport and hit-and-run naval tactics. Their speed and boarding capabilities make them perfect for raiding coastal settlements.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Shaiyan Battle Born</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">8</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">50</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">6</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="shaiyan-battle-born">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Battle Frenzy:</strong> +1 Attack for each enemy killed this turn</p>
-                    <p><strong>Unstoppable:</strong> Cannot be slowed or stopped by terrain</p>
-                    <p><strong>Pack Leader:</strong> Adjacent friendly units gain +1 Attack</p>
-                </div>
-                <div class="unit-description">
-                    <p>A legendary warrior born for battle, Shaiyan Battle Born embodies the HORDE's most savage instincts. Their battle frenzy makes them grow stronger with each kill, while their presence inspires nearby allies.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Throgg Stone Face</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">8</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">50</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">5</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="throgg-stone-face">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Stone Skin:</strong> +2 Defense against all attacks</p>
-                    <p><strong>Intimidating Presence:</strong> Adjacent enemies lose -2 Attack</p>
-                    <p><strong>Unbreakable:</strong> Cannot be stunned, slowed, or intimidated</p>
-                </div>
-                <div class="unit-description">
-                    <p>A massive warrior with skin like stone, Throgg Stone Face is the HORDE's ultimate tank. His intimidating presence weakens enemies while his stone skin makes him nearly unkillable in combat.</p>
-                </div>
-            </div>
-        </div>
+<body style="--c:var(--horde)">
+<!-- layout:header active=factions -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html" aria-current="page">Factions</a>
+      <a href="updates.html">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html" aria-current="page">Factions</a>
+    <a href="updates.html">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <script>
-        // Add any interactive functionality here if needed
+<main id="main">
+
+<!-- 1. Banner -->
+<section class="f-banner">
+  <div class="hero-media">
+    <img src="static/images/homepage-photos/warforge-siege-horde.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <p class="crumbs"><a href="factions.html">Factions</a> / HORDE</p>
+    <span class="crest-mark" aria-hidden="true"><span>H</span></span>
+    <p class="kicker">Chaos faction</p>
+    <h1>The HORDE</h1>
+    <p class="tagline">Savage, Relentless, and Overwhelming</p>
+  </div>
+</section>
+
+<!-- 2. The call to arms -->
+<section class="band" aria-label="The call to arms">
+  <div class="wrap">
+    <article class="letter">
+      <p>Chieftain, the time has come to unleash your wrath and lead the HORDE to unmatched glory! The blood of conquerors flows through your veins—now is your moment to carve a path of destruction and claim your rightful place as the scourge of our enemies. Command the warbands of the HORDE, harness the rage of our warriors, and drive us to victory on the battlefield. The HORDE is a faction for those who revel in chaos and relentless aggression. As the Saang'vor warriors of the battlefield, they field high-damage units with strong defense at a low cost. Instead of massing large forces, the HORDE relies on numerous smaller armies to overwhelm their enemies in waves.</p>
+      <p style="margin:0">Their Battering Ram siege unit provides cover as they storm enemy defenses, making them a terrifying force in close combat. The HORDE's leaders work in unison, with one pillaging resources from defeated foes, while the other unleashes Bearzerkers who gain extra attack damage when enraged. If you seek to crush your enemies under the sheer weight of numbers and ferocity, the HORDE will lead you to glorious conquest. The weak will be crushed, the strong will kneel, and under your leadership, the HORDE will reign supreme! Rise, Chieftain! The drums of war are calling you to greatness!</p>
+    </article>
+  </div>
+</section>
+
+<!-- 3. At a glance -->
+<section class="band band-iron" aria-labelledby="glance-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="glance-h">At a glance</h2></div>
+    <dl class="glance">
+      <div class="card"><dt>Playstyle</dt><dd>All-out attack</dd></div>
+      <div class="card"><dt>Difficulty</dt><dd>Intermediate</dd></div>
+      <div class="card"><dt>Wins by</dt><dd>Castles or conquest</dd></div>
+    </dl>
+    <div class="wins">
+      <div class="card">
+        <h3>How the HORDE win</h3>
+        <ol>
+          <li><strong>Castle domination.</strong> Hold a set share of the castles, when the host turns this victory on.</li>
+          <li><strong>Last faction standing.</strong> Every rival has no units and no buildings left.</li>
+          <li><strong>Round limit.</strong> When the last round ends (30 by default), the most castles wins. The HORDE have no reputation, so land decides a tie on castles.</li>
+        </ol>
+        <p class="muted" style="margin:14px 0 0">Castle domination is off by default. In a default game, the HORDE win by wiping out every rival or by leading on castles at the round limit.</p>
+      </div>
+      <div class="card">
+        <h3>A chaos faction</h3>
+        <p>The HORDE earn no reputation, draw no Secret Deeds and can't win by reputation.</p><p style="margin:0">Every castle the HORDE hold raises every other faction's reputation target by 10, so holding castles also slows their rivals down.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Faction mechanics -->
+<section class="band" aria-labelledby="mech-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="mech-h">Faction mechanics</h2>
+      <p>What sets the HORDE apart, as it works in the game today, and what's coming.</p>
+    </div>
+    <div class="mechanics">
+      <article class="card mech">
+        <h3>Breeding Den</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>A building only the HORDE can build, or keep after capturing one. Any other faction can only raze it.</p><ul><li>A Den recruits Bearzerkers and Yotes only, and gives two units for each one paid for.</li><li>It costs the same as any other building.</li><li>Castles can also recruit Bearzerkers and Yotes, at the normal rate.</li></ul>
+      </article>
+      <article class="card mech">
+        <h3>Yotes come in pairs</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>Yotes must be recruited in even numbers.</p>
+      </article>
+      <article class="card mech">
+        <h3>War frenzy</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>The HORDE earn Ravage points: 3 for razing an enemy castle, 1 for any other enemy building, and 1 for pillaging a road.</p><ul><li>At 6 points they go into a war frenzy for 3 rounds, counting the round it starts in. Their units attack at +15%. Defense and support don't change.</li><li>Points reset when it starts, and none are earned during it.</li><li>Every player is told when it starts. The frenzy is a battle bonus, not a way to win.</li></ul>
+      </article>
+      <article class="card mech mech-soon">
+        <h3>HORDE clans</h3>
+        <span class="tag tag-soon">Coming</span>
+        <p>The HORDE will split into clans with a unity meter, a third leader, and challenges, duels and spoils disputes between the clans.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Leaders -->
+<section class="band band-iron" aria-labelledby="leaders-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="leaders-h">Leaders</h2>
+      <p>Choose one of two leaders at setup. Your leader starts in play and can't be recruited or replaced.</p>
+    </div>
+    <div class="leaders">
+      <article class="card leader">
+        <h3>Shaiyan Battle Born</h3>
         
-        // Account menu functionality
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
+        <dl class="stats"><div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p class="muted">Fights in the basic unit slot, so he can claim land and build.</p>
+        <h4>Shaiyan's Rage <span class="tag tag-soon">Coming</span></h4>
+        <p>Shaiyan's Rage arrives with the Heroes update.</p>
+      </article>
+      <article class="card leader">
+        <h3>Throgg Stoneface</h3>
+        
+        <dl class="stats"><div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p class="muted">Fights in the basic unit slot, so he can claim land and build.</p>
+        <h4>Feast <span class="tag tag-soon">Coming</span></h4>
+        <p>Throgg's Feast arrives with the Heroes update. When he wins, the slain enemies' cost comes back to the HORDE as resources.</p>
+      </article>
+    </div>
+  </div>
+</section>
 
-            function isLoggedIn() {
-                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
-            }
+<!-- 6. Units -->
+<section class="band" aria-labelledby="units-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="units-h">Units</h2></div>
+    <p class="legend">Attack counts when attacking, defense when defending, and support when helping a battle on a touching tile. Siege is cut from a building's defense (castle 60, outpost 30, harbor 30). The siege of every attacking unit adds up, to a maximum of 100%. Costs are food / gold / iron.</p>
+    <div class="units">
+      <article class="card unit">
+        <p class="type">Basic unit</p>
+        <h3>Bearzerker</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p>Hits hard and holds. Recruited two for one at a Breeding Den. Only basic units can claim land and construct buildings.</p>
+        <dl class="facts"><dt>Cost</dt><dd>8 / 2 / 2</dd><dt>Space aboard</dt><dd>1</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Special unit</p>
+        <h3>Yotes</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>Cheap and quick. Always recruited in pairs, and two for one at a Breeding Den.</p>
+        <dl class="facts"><dt>Cost</dt><dd>5 / 1 / 1</dd><dt>Space aboard</dt><dd>1</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Siege unit</p>
+        <h3>Battering Ram</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>1</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>15%</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p>Cuts 15% off a building's defense when it attacks.</p>
+        <dl class="facts"><dt>Cost</dt><dd>2 / 4 / 8</dd><dt>Space aboard</dt><dd>3</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Warship</p>
+        <h3>Warship</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>The HORDE's fighting ship. It carries no troops.</p>
+        <dl class="facts"><dt>Cost</dt><dd>15 / 5 / 5</dd><dt>Sails</dt><dd>Sea only</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Transport ship</p>
+        <h3>Karve</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>1</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>2</dd></div><div><dt>Siege</dt><dd>8%</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>Carries up to 10 spaces of land units across the sea.</p>
+        <dl class="facts"><dt>Cost</dt><dd>10 / 3 / 3</dd><dt>Carries</dt><dd>10 spaces</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
 
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
+<!-- 7. Bottom -->
+<section class="band band-iron" aria-label="More factions">
+  <div class="wrap">
+    <nav class="f-nav" aria-label="Other factions">
+      <a class="card" href="faction-raiders.html"><span>Previous faction</span><strong>The Raiders</strong></a>
+      <a class="card next" href="faction-damned.html"><span>Next faction</span><strong>The Damned</strong></a>
+    </nav>
+    <div class="cta">
+      <h2>Lead the HORDE</h2>
+      <p class="lede" style="margin:0">Playtests run through our Discord. Join to take part.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+        <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      </div>
+    </div>
+  </div>
+</section>
 
-            if (accountBtn) accountBtn.addEventListener('click', () => {
-                const open = accountMenu.classList.toggle('show');
-                accountMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
-            });
-            document.addEventListener('click', (e) => {
-                if (accountMenu && !accountMenu.contains(e.target) && e.target !== accountBtn) {
-                    accountMenu.classList.remove('show');
-                    accountMenu.setAttribute('aria-hidden', 'true');
-                }
-            });
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                accountMenu.classList.remove('show');
-                syncAccountUI();
-                window.location.href = './';
-            });
-            syncAccountUI();
-        })();
-    </script>
+</main>
 
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 </body>
-
 </html>

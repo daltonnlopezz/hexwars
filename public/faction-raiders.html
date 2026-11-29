@@ -1,584 +1,248 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Raiders - WARFORGE Faction Guide</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Raiders | WARFORGE: Realms at War</title>
+<meta name="description" content="The Raiders in WARFORGE: Realms at War. Double loot from pillaging trade roads, Hunters that fight harder against the HORDE, and a leader who crosses rivers.">
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
-
-<body>
-    <!-- Top Navigation Bar -->
-    <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="./" aria-label="WARFORGE home">
-                <span class="brand-name">WARFORGE</span>
-            </a>
-            <nav class="topnav-center">
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="lore.html">Lore ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="lore.html">All Lore</a>
-                        <a href="factions.html">Factions</a>
-                    </div>
-                </div>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="tools.html">Game Tools ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="factions.html">Factions</a>
-                        <a href="battle-calculator.html">Battle Calculator</a>
-                        <a href="resources.html">Resource Calculator</a>
-                    </div>
-                </div>
-            </nav>
-            <div class="nav-right">
-                <a class="nav-link" href="updates.html">Dev Diary</a>
-                <a class="nav-link" href="shop.html">Shop</a>
-                <div class="dropdown">
-                    <a class="nav-link dropdown-trigger" href="about.html">About ▾</a>
-                    <div class="dropdown-menu">
-                        <a href="about.html">About WARFORGE</a>
-                        <a href="updates.html">Updates</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <h1>RAIDERS FACTION GUIDE</h1>
-
-    <!-- Faction Overview -->
-    <div class="faction-detail-container raiders">
-        <div class="faction-header raiders">
-            <div class="faction-title raiders">THE RAIDERS</div>
-            <div class="faction-subtitle">Swift, Deadly, and Unpredictable</div>
-        </div>
-
-        <div class="faction-overview">
-            <div class="overview-section">
-                <h3>Faction Description</h3>
-                <p>The Raiders are the masters of the seas and coastal regions, striking from the water with lightning speed and disappearing before their enemies can respond. Born from the harsh coastal lands where survival depends on cunning and speed, the Raiders have perfected the art of hit-and-run warfare. Their ships cut through the waves like blades, while their warriors strike with the ferocity of a storm.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Playstyle</h3>
-                <p><strong>Hit-and-Run Tactics:</strong> The Raiders excel at quick strikes, naval superiority, and mobility. They avoid prolonged engagements, preferring to strike hard and fast before retreating to safety.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Difficulty</h3>
-                <p><strong>Intermediate:</strong> Requires good positioning and timing. Players need to understand when to strike and when to retreat, making them more challenging than defensive factions.</p>
-            </div>
-
-            <div class="overview-section">
-                <h3>Faction Passives & Buffs</h3>
-                <ul class="passive-list">
-                    <li><strong>Sea Mastery:</strong> All units gain +2 Movement when on water hexes</li>
-                    <li><strong>Raid Tactics:</strong> +25% Gold gained from destroying enemy units</li>
-                    <li><strong>Coastal Advantage:</strong> +1 Attack when fighting adjacent to water</li>
-                    <li><strong>Swift Strike:</strong> Units can move after attacking once per turn</li>
-                </ul>
-            </div>
-
-            <div class="overview-section">
-                <h3>Strategy Suggestions</h3>
-                <ul class="strategy-list">
-                    <li><strong>Early Game:</strong> Secure coastal territories and build naval superiority</li>
-                    <li><strong>Mid Game:</strong> Use hit-and-run tactics to weaken enemy positions</li>
-                    <li><strong>Late Game:</strong> Coordinate naval and land strikes for decisive victories</li>
-                    <li><strong>Key Units:</strong> Marauders for naval combat, Hunters for land strikes, Ballista for siege support</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Unit Details -->
-        <div class="units-section">
-            <h2>Raiders Units</h2>
-            
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Raider</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="raider">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Swift Strike:</strong> Can attack and then move in the same turn</p>
-                    <p><strong>Coastal Raider:</strong> +1 Attack when fighting near water</p>
-                </div>
-                <div class="unit-description">
-                    <p>The basic Raider unit embodies the faction's philosophy of speed and aggression. Fast and deadly, they excel at hit-and-run tactics and coastal warfare.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Hunter</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">4</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="hunter">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Ranged Attack:</strong> Can attack from 2 hexes away</p>
-                    <p><strong>Track:</strong> Can see enemy units one hex further</p>
-                    <p><strong>Ambush:</strong> +2 Attack when attacking from forest or hills</p>
-                </div>
-                <div class="unit-description">
-                    <p>Elite scouts and marksmen, Hunters provide the Raiders with ranged capabilities and superior reconnaissance. Their tracking abilities make them essential for planning raids.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Ballista</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">4</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">4</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">1</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="ballista">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Siege Weapon:</strong> Deals double damage to structures</p>
-                    <p><strong>Long Range:</strong> Can attack from 3 hexes away</p>
-                    <p><strong>Mobile Artillery:</strong> Can move and attack in the same turn</p>
-                </div>
-                <div class="unit-description">
-                    <p>The Raiders' siege weapon of choice, the Ballista provides mobile artillery support. Its ability to move and fire makes it perfect for the Raiders' hit-and-run tactics.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Marauder</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">15</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">4</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">4</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="marauder">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Naval Superiority:</strong> +2 Attack when fighting on water</p>
-                    <p><strong>Boarding Action:</strong> Can attack land units from water</p>
-                    <p><strong>Storm Rider:</strong> Immune to weather effects</p>
-                </div>
-                <div class="unit-description">
-                    <p>The Raiders' primary naval unit, Marauders dominate the seas with their speed and combat prowess. Their boarding capabilities make them a threat to both naval and coastal targets.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Bireme</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">10</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">3</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="bireme">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Transport:</strong> Can carry 1 land unit across water</p>
-                    <p><strong>Ramming Speed:</strong> +1 Attack on the first turn of combat</p>
-                    <p><strong>Shallow Draft:</strong> Can move through coastal waters</p>
-                </div>
-                <div class="unit-description">
-                    <p>A lighter, more economical naval vessel, Biremes provide basic transport and naval support. Their shallow draft allows them to operate in coastal waters where larger ships cannot go.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Lord of the Swamp</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">50</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">2</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">5</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">2</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="lord-of-the-swamp">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Swamp Mastery:</strong> +2 Attack and Defense when fighting in swamps</p>
-                    <p><strong>Poison Strike:</strong> Enemies take 1 damage per turn for 3 turns</p>
-                    <p><strong>Marsh Walker:</strong> Can move through swamps without penalty</p>
-                </div>
-                <div class="unit-description">
-                    <p>A legendary leader who has mastered the treacherous swamps, the Lord of the Swamp brings devastating poison attacks and unmatched mobility in wetland terrain.</p>
-                </div>
-            </div>
-
-            <div class="unit-detail-card">
-                <div class="unit-header">
-                    <h3>Lord of the Tides</h3>
-                    <div class="unit-costs">
-                        <span class="cost-item">
-                            <span class="cost-icon">Food</span>
-                            <span class="cost-value">5</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Gold</span>
-                            <span class="cost-value">50</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Iron</span>
-                            <span class="cost-value">4</span>
-                        </span>
-                        <span class="cost-item">
-                            <span class="cost-icon">Other</span>
-                            <span class="cost-value">0</span>
-                        </span>
-                    </div>
-                </div>
-                <div class="unit-content-wrapper">
-                    <div class="unit-stats">
-                        <div class="stat-item">
-                            <span class="stat-label">Attack:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Defense:</span>
-                            <span class="stat-value">4</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Support:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Siege:</span>
-                            <span class="stat-value">0</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">Movement:</span>
-                            <span class="stat-value">3</span>
-                        </div>
-                    </div>
-                    <div class="unit-sprite-container">
-                        <div class="unit-sprite" data-unit="lord-of-the-tides">
-                            <!-- Animated sprite will be inserted here -->
-                        </div>
-                    </div>
-                </div>
-                <div class="unit-abilities">
-                    <h4>Abilities:</h4>
-                    <p><strong>Tide Mastery:</strong> +2 Attack and Defense when fighting on water</p>
-                    <p><strong>Call the Storm:</strong> Can create rough seas that slow enemy ships</p>
-                    <p><strong>Water Walker:</strong> Can move across water as if it were land</p>
-                </div>
-                <div class="unit-description">
-                    <p>The master of the seas, the Lord of the Tides commands the very waters themselves. His presence on the battlefield can turn the tide of any naval engagement.</p>
-                </div>
-            </div>
-        </div>
+<body style="--c:var(--raiders)">
+<!-- layout:header active=factions -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html" aria-current="page">Factions</a>
+      <a href="updates.html">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html" aria-current="page">Factions</a>
+    <a href="updates.html">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
 
-    <script>
-        // Add any interactive functionality here if needed
+<main id="main">
+
+<!-- 1. Banner -->
+<section class="f-banner no-img">
+
+  <div class="wrap">
+    <p class="crumbs"><a href="factions.html">Factions</a> / Raiders</p>
+    <span class="crest-mark" aria-hidden="true"><span>R</span></span>
+    <p class="kicker">Lawful faction</p>
+    <h1>The Raiders</h1>
+    <p class="tagline">Swift, Deadly, and Unpredictable</p>
+  </div>
+</section>
+
+<!-- 2. The call to arms -->
+<section class="band" aria-label="The call to arms">
+  <div class="wrap">
+    <article class="letter">
+      <p>Brothers and sisters of the storm, the sea gods have spoken, and our warlord has been chosen. The time has come for you to rise above all, chosen by the very gods who command the waves. You stand here, surrounded by the fiercest warriors this world has ever known, ready to lead the Great Invasion!</p>
+      <p>The Raiders are a faction forged for those who command the battlefield with unmatched speed and relentless cunning. Only the sharpest minds and the boldest warriors are fit to lead this ferocious tide. As masters of the sea, the Raiders leverage their enhanced mobility to outmaneuver enemies and execute deadly hit-and-run tactics. The Hunter, our most feared unit, will be your spear, renown for hunting Orcs as ancient tradition. They have exceptional attack and defense capabilities against all but are buffed 15% when facing the HORDE.</p>
+      <p style="margin:0">On land, their leader allows armies to cross rivers effortlessly, while their sea-based leader increases the attack damage of all participating ships, including allied ones. If you're looking to dominate through agility and strategic positioning, the Raiders will carry you to victory across the waves. The sea is calling—let us answer with cold steel!</p>
+    </article>
+  </div>
+</section>
+
+<!-- 3. At a glance -->
+<section class="band band-iron" aria-labelledby="glance-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="glance-h">At a glance</h2></div>
+    <dl class="glance">
+      <div class="card"><dt>Playstyle</dt><dd>Raids, pillage and rivers</dd></div>
+      <div class="card"><dt>Difficulty</dt><dd>Intermediate</dd></div>
+      <div class="card"><dt>Wins by</dt><dd>Reputation, castles or conquest</dd></div>
+    </dl>
+    <div class="wins">
+      <div class="card">
+        <h3>How the Raiders win</h3>
+        <ol>
+          <li><strong>Reputation.</strong> Reach the reputation target first. The target depends on the number of players and the length of the game, and it goes up for every castle the HORDE or the Damned hold.</li>
+          <li><strong>Castle domination.</strong> Hold a set share of the castles, when the host turns this victory on.</li>
+          <li><strong>Last faction standing.</strong> Every rival has no units and no buildings left.</li>
+          <li><strong>Round limit.</strong> When the last round ends (30 by default), the most castles wins, then the most reputation, then the most land.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Raider reputation goals</h3>
+        <p class="muted">Reputation comes from achievements in war, diplomacy and stewardship, from your Secret Deeds, and from goals only the Raiders have:</p>
+        <ul><li>Pillage three Vanguard trade networks <span class="pts">+5</span></li><li>Defeat the HORDE in seven battles <span class="pts">+3</span></li><li>Raze a castle <span class="pts">+5</span></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Faction mechanics -->
+<section class="band" aria-labelledby="mech-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="mech-h">Faction mechanics</h2>
+      <p>What sets the Raiders apart, as it works in the game today, and what's coming.</p>
+    </div>
+    <div class="mechanics">
+      <article class="card mech">
+        <h3>Hunters against the HORDE</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>Hunters get +15% in battles against the HORDE, whether attacking, defending or supporting.</p>
+      </article>
+      <article class="card mech">
+        <h3>Double pillage</h3>
+        <span class="tag tag-live">In the game</span>
+        <p>When the Raiders pillage a tile on a rival's trade network, they get double that network's output.</p>
+      </article>
+      <article class="card mech mech-soon">
+        <h3>Hunters stop the Knight charge</h3>
+        <span class="tag tag-soon">Coming</span>
+        <p>Hunters in the losing army will be able to block the Vanguard Knight charge.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Leaders -->
+<section class="band band-iron" aria-labelledby="leaders-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="leaders-h">Leaders</h2>
+      <p>Choose one of two leaders at setup. Your leader starts in play and can't be recruited or replaced.</p>
+    </div>
+    <div class="leaders">
+      <article class="card leader">
+        <h3>Lord of the Swamp</h3>
         
-        // Account menu functionality
-        (function(){
-            const accountBtn = document.getElementById('accountBtn');
-            const accountMenu = document.getElementById('accountMenu');
-            const accountLabel = document.getElementById('accountLabel');
-            const accountAction = document.getElementById('accountAction');
-            const logoutBtn = document.getElementById('logoutBtn');
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p class="muted">Fights in the basic unit slot, so he can claim land and build.</p>
+        <h4>Water Walkers <span class="tag tag-live">In the game</span></h4>
+        <ul><li>Rivers normally stop land units crossing that edge.</li><li>An all-land army that includes the Lord of the Swamp crosses rivers freely. The army must move with him.</li><li>More for this leader arrives with the Heroes update.</li></ul>
+      </article>
+      <article class="card leader">
+        <h3>Lord of the Tides</h3>
+        
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>3</dd></div></dl>
+        <p class="muted">A sea leader. He starts on a sea tile next to your castle and moves as a ship, so he can't be picked on a map without water.</p>
+        <h4>Ability <span class="tag tag-soon">Coming</span></h4>
+        <p>The Lord of the Tides' ability arrives with the Heroes update.</p>
+      </article>
+    </div>
+  </div>
+</section>
 
-            function isLoggedIn() {
-                try { return !!JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch { return false; }
-            }
+<!-- 6. Units -->
+<section class="band" aria-labelledby="units-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="units-h">Units</h2></div>
+    <p class="legend">Attack counts when attacking, defense when defending, and support when helping a battle on a touching tile. Siege is cut from a building's defense (castle 60, outpost 30, harbor 30). The siege of every attacking unit adds up, to a maximum of 100%. Costs are food / gold / iron.</p>
+    <div class="units">
+      <article class="card unit">
+        <p class="type">Basic unit</p>
+        <h3>Raider</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>Quick on its feet. Only basic units can claim land and construct buildings.</p>
+        <dl class="facts"><dt>Cost</dt><dd>5 / 2 / 2</dd><dt>Space aboard</dt><dd>1</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Special unit</p>
+        <h3>Hunter</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>1</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>Gets +15% in battles against the HORDE.</p>
+        <dl class="facts"><dt>Cost</dt><dd>5 / 4 / 3</dd><dt>Space aboard</dt><dd>1</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Siege unit</p>
+        <h3>Ballista</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>1</dd></div><div><dt>Siege</dt><dd>8%</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>Cuts 8% off a building's defense when it attacks, and it moves 2, where most siege units move 1.</p>
+        <dl class="facts"><dt>Cost</dt><dd>2 / 4 / 4</dd><dt>Space aboard</dt><dd>2</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Warship</p>
+        <h3>Marauder</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>3</dd></div></dl>
+        <p>The Raiders' fighting ship. It carries no troops.</p>
+        <dl class="facts"><dt>Cost</dt><dd>15 / 4 / 4</dd><dt>Sails</dt><dd>Sea only</dd></dl>
+      </article>
+      <article class="card unit">
+        <p class="type">Transport ship</p>
+        <h3>Bireme</h3>
+        <dl class="stats"><div><dt>Atk</dt><dd>1</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>2</dd></div><div><dt>Siege</dt><dd>8%</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <p>Carries up to 10 spaces of land units across the sea.</p>
+        <dl class="facts"><dt>Cost</dt><dd>10 / 3 / 3</dd><dt>Carries</dt><dd>10 spaces</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
 
-            function syncAccountUI() {
-                if (!accountLabel || !accountAction || !logoutBtn) return;
-                if (isLoggedIn()) {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'block';
-                    logoutBtn.style.display = 'block';
-                } else {
-                    accountLabel.textContent = 'Account';
-                    accountAction.style.display = 'none';
-                    logoutBtn.style.display = 'none';
-                }
-            }
+<!-- 7. Bottom -->
+<section class="band band-iron" aria-label="More factions">
+  <div class="wrap">
+    <nav class="f-nav" aria-label="Other factions">
+      <a class="card" href="faction-ironborne.html"><span>Previous faction</span><strong>The Ironborne</strong></a>
+      <a class="card next" href="faction-horde.html"><span>Next faction</span><strong>The HORDE</strong></a>
+    </nav>
+    <div class="cta">
+      <h2>Lead the Raiders</h2>
+      <p class="lede" style="margin:0">Playtests run through our Discord. Join to take part.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+        <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      </div>
+    </div>
+  </div>
+</section>
 
-            if (accountBtn) accountBtn.addEventListener('click', () => {
-                const open = accountMenu.classList.toggle('show');
-                accountMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
-            });
-            document.addEventListener('click', (e) => {
-                if (accountMenu && !accountMenu.contains(e.target) && e.target !== accountBtn) {
-                    accountMenu.classList.remove('show');
-                    accountMenu.setAttribute('aria-hidden', 'true');
-                }
-            });
-            if (logoutBtn) logoutBtn.addEventListener('click', () => {
-                localStorage.removeItem('currentUser');
-                accountMenu.classList.remove('show');
-                syncAccountUI();
-                window.location.href = './';
-            });
-            syncAccountUI();
-        })();
-    </script>
+</main>
 
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
 </body>
-
 </html>
