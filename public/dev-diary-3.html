@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WARFORGE Dev Diary #3: How You Win</title>
+<meta name="description" content="The third WARFORGE dev diary: two roads to victory, reputation you can see, warnings before a rival wins, battles you can read, and a full end-of-game summary.">
+<!-- meta -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f0e0d">
+<link rel="canonical" href="https://warforge.onrender.com/dev-diary-3.html">
+<meta property="og:site_name" content="WARFORGE: Realms at War">
+<meta property="og:type" content="article">
+<meta property="og:title" content="WARFORGE Dev Diary #3: How You Win">
+<meta property="og:description" content="The third WARFORGE dev diary: two roads to victory, reputation you can see, warnings before a rival wins, battles you can read, and a full end-of-game summary.">
+<meta property="og:url" content="https://warforge.onrender.com/dev-diary-3.html">
+<meta property="og:image" content="https://warforge.onrender.com/static/images/og/dev-diary-3.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A HORDE army fighting the Ironborne in WARFORGE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HeirsoftheWolf">
+<meta name="twitter:title" content="WARFORGE Dev Diary #3: How You Win">
+<meta name="twitter:description" content="The third WARFORGE dev diary: two roads to victory, reputation you can see, warnings before a rival wins, battles you can read, and a full end-of-game summary.">
+<meta name="twitter:image" content="https://warforge.onrender.com/static/images/og/dev-diary-3.jpg">
+<meta name="twitter:image:alt" content="A HORDE army fighting the Ironborne in WARFORGE">
+<!-- /meta -->
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<!-- layout:header active=diary -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html">Factions</a>
+      <a href="updates.html" aria-current="page">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html">Factions</a>
+    <a href="updates.html" aria-current="page">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
+
+<main id="main">
+
+<section class="page-head diary-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="updates.html">Dev Diary</a> / #3</p>
+    <p class="meta">Dev Diary #3 &middot; November 2026</p>
+    <h1>How You Win</h1>
+  </div>
+</section>
+
+<section class="band">
+  <article class="wrap prose">
+      <p>Welcome back. This one is about the question every strategy game has to answer clearly: how do I win, and how close is everyone else?</p>
+      <p>Until now, WARFORGE games could drag on with no clear leader, and it wasn't always obvious who was ahead or why. This update fixes that.</p>
+      <h2>Two ways to win</h2>
+      <p>There are two roads to victory:</p>
+      <ul>
+        <li><strong>Reputation.</strong> Earn enough of it and you win, and taking out the chaos factions' castles brings that win closer. It's the lawful factions' road: the Vanguard, the Empire, the Ironborne and the Raiders.</li>
+        <li><strong>Domination.</strong> Hold enough castles or eliminate your opponents and you win outright. Anyone can take this road, and it's the only one the HORDE and the Damned have.</li>
+      </ul>
+      <p>If a game reaches its last round, the winner is whoever holds the most castles, then the most reputation, then the most land.</p>
+      <h2>Reputation you can see</h2>
+      <p>Reputation now comes in five kinds: <strong>Martial, Diplomacy, Stewardship, Intrigue and Lore.</strong> You earn it by doing what your faction does well: winning battles, keeping alliances, building up your lands, trading, and pulling off your faction's own feats.</p>
+      <p>A bar at the top of the screen shows your total against the victory target, with a marker for every rival so you can see at a glance who's catching up. Open it for the details: each kind of reputation, the goals you're closest to, and a log of everything you've earned.</p>
+      <figure><img src="static/images/dev-diary/3/01-reputation.jpg" srcset="static/images/dev-diary/3/01-reputation-800.jpg 800w, static/images/dev-diary/3/01-reputation-1280.jpg 1280w, static/images/dev-diary/3/01-reputation.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="The Raiders' reputation panel open mid-game, with rival markers on the bar" loading="lazy"><figcaption>The reputation panel: each kind of reputation and the goals you're closest to</figcaption></figure>
+      <h2>The chaos factions move the goalposts</h2>
+      <p>The HORDE and the Damned don't earn reputation. They win by conquest. Every castle they hold raises the reputation target for everyone else, so leaving them alone makes the lawful road longer for all of you. Breaking a chaos castle is worth reputation in its own right.</p>
+      <p>The HORDE also has the <strong>war frenzy.</strong> When it strikes, HORDE armies glow red and hit harder for a few rounds, and a countdown shows how long it has left. Plan around it, or get out of the way.</p>
+      <figure><video controls muted playsinline preload="metadata" width="1280" height="720" poster="static/images/dev-diary/3/frenzy-battle-poster.jpg"><source src="static/images/dev-diary/3/frenzy-battle.mp4" type="video/mp4"></video><figcaption>A HORDE war frenzy and its battle, then a reputation award</figcaption></figure>
+      <h2>Warnings before it's too late</h2>
+      <p>When any faction gets close to winning, by castles or by reputation, a warning tells everyone. Click it and the camera takes you to the threat. No more finding out someone won on the turn they won.</p>
+      <figure><img src="static/images/dev-diary/3/02-near-victory-warning.jpg" srcset="static/images/dev-diary/3/02-near-victory-warning-800.jpg 800w, static/images/dev-diary/3/02-near-victory-warning-1280.jpg 1280w, static/images/dev-diary/3/02-near-victory-warning.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="A warning that the HORDE is one castle from domination" loading="lazy"><figcaption>The HORDE is one castle from domination, and everyone is told</figcaption></figure>
+      <h2>Battles you can read</h2>
+      <p>Battles got a full pass:</p>
+      <ul>
+        <li><strong>The battle prompt</strong> shows who's attacking on one side and who's defending on the other, with an arrow on the map and a forecast of who should win.</li>
+        <li><strong>The table under the prompt</strong> lists each side's units by type with their counts and stats.</li>
+        <li><strong>Support choices name the side.</strong> When a battle breaks out next to your army, you'll see &ldquo;Support the HORDE (attacking)&rdquo; or &ldquo;Support Ironborne (defending)&rdquo; and which of your armies would join, not a vague attacker or defender button.</li>
+        <li><strong>Battle reports.</strong> After every battle you're entitled to see, there's a report: who fought, who helped, the forces on each side, what each side lost, and who held the field. Every report goes into a ledger in the War Room for the whole game.</li>
+      </ul>
+      <figure><img src="static/images/dev-diary/3/03-battle-prompt.jpg" srcset="static/images/dev-diary/3/03-battle-prompt-800.jpg 800w, static/images/dev-diary/3/03-battle-prompt-1280.jpg 1280w, static/images/dev-diary/3/03-battle-prompt.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="The battle prompt with both sides' units and the forecast" loading="lazy"><figcaption>The battle prompt: both sides, their units and the forecast</figcaption></figure>
+      <figure><img src="static/images/dev-diary/3/04-battle-ledger.jpg" srcset="static/images/dev-diary/3/04-battle-ledger-800.jpg 800w, static/images/dev-diary/3/04-battle-ledger-1280.jpg 1280w, static/images/dev-diary/3/04-battle-ledger.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="The battle ledger with a report open" loading="lazy"><figcaption>The battle ledger, with a report open</figcaption></figure>
+      <h2>Choices with consequences</h2>
+      <p>Capturing a castle or outpost now asks whether to <strong>keep or raze</strong> it, and the prompt says what you captured. Anyone other than the HORDE who captures a Breeding Den can only raze it.</p>
+      <h2>The end of the game</h2>
+      <p>When the game ends, there's a proper summary: who won and how, the runner-up, where you finished, everyone's reputation by kind, castles held over the rounds, and the battles that decided it. Each faction's summary uses its own colours and lettering, and a win by the HORDE or the Damned gets its own screen, with conquest totals like Thralls raised and land corrupted.</p>
+      <p>There's a <strong>Rematch</strong> button for when you want to go again straight away with the same setup.</p>
+      <figure><img src="static/images/dev-diary/3/05-lawful-summary.jpg" srcset="static/images/dev-diary/3/05-lawful-summary-800.jpg 800w, static/images/dev-diary/3/05-lawful-summary-1280.jpg 1280w, static/images/dev-diary/3/05-lawful-summary.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="The end-of-game summary for a Raiders reputation victory" loading="lazy"><figcaption>A Raiders reputation victory</figcaption></figure>
+      <figure><img src="static/images/dev-diary/3/06-horde-summary.jpg" srcset="static/images/dev-diary/3/06-horde-summary-800.jpg 800w, static/images/dev-diary/3/06-horde-summary-1280.jpg 1280w, static/images/dev-diary/3/06-horde-summary.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="The HORDE's own end-of-game summary, with conquest totals" loading="lazy"><figcaption>The HORDE's own summary, after a win at the round limit</figcaption></figure>
+      <h2>Smaller things that add up</h2>
+      <ul>
+        <li><strong>Tips</strong> for your first games, which you can turn off or reset in the options.</li>
+        <li><strong>&ldquo;While you waited&rdquo;</strong> sums up what happened during other players' turns, with battles and arrivals first. Click a line to jump there.</li>
+        <li><strong>Sounds</strong> for gaining and losing reputation, a rival nearing victory, castles changing hands and a frenzy starting.</li>
+        <li><strong>Turn your army.</strong> Hold Shift and scroll to turn the selected army to face where you want.</li>
+        <li><strong>Leaner panels</strong> that sit at the screen edges and leave the board clear.</li>
+        <li><strong>The table view is now called the War Room.</strong></li>
+      </ul>
+      <h2>Behind the scenes</h2>
+      <p>Every update is tested the same way: the game plays complete games between computer players, with every faction, and every game has to finish, play only legal moves and replay exactly from its save. The goal for this update was that most games end with a winner rather than running out of rounds.</p>
+      <p>Computer players also got a little smarter about alliances. They no longer form one that would leave nobody left to beat, which used to have them making and breaking the same alliance round after round.</p>
+      <h2>About the art you're seeing</h2>
+      <p>The game currently uses free 3D asset packs from KayKit, Quaternius and Kenney, credited in the game. A few reference images made with AI during prototyping are still placeholders; every one of them will be replaced by work from real artists before release.</p>
+      <h2>We're looking for artists</h2>
+      <p>We're commissioning artists now and will keep doing so as new factions arrive. We're looking for:</p>
+      <ul>
+        <li>Concept artists (characters, creatures and factions)</li>
+        <li>3D character artists (modelling and sculpting)</li>
+        <li>Riggers and animators</li>
+        <li>3D environment and prop artists (buildings, terrain, props)</li>
+        <li>UI artists (icons, crests, menus)</li>
+        <li>Illustrators for key art and the store page</li>
+      </ul>
+      <p>Send a DM with your portfolio if you're interested.</p>
+      <h2>What's next</h2>
+      <ul>
+        <li><strong>Online play with friends</strong> through Steam. It's built, and we're testing it now.</li>
+        <li><strong>A cleaner interface.</strong> Actions appear where they apply instead of in an Orders menu, a round end-turn button, and menus that match the game.</li>
+        <li><strong>Smarter battle choices.</strong> See who would win if you back each side, and what a choice will cost you before you confirm it.</li>
+        <li><strong>A public playtest is coming.</strong> Join the <a href="https://discord.gg/VMuTMactck">Discord</a> to be the first to hear how to take part.</li>
+      </ul>
+      <p>Thanks for reading. Questions, ideas and feedback are all welcome on <a href="https://discord.gg/VMuTMactck">Discord</a>.</p>
+
+    <nav class="diary-end" aria-label="More dev diaries">
+      <div class="f-nav">
+        <a class="card" href="dev-diary-2.html"><span>Previous diary</span><strong>The War Room Comes Alive</strong></a>
+        <span></span>
+      </div>
+      <p class="all"><a href="updates.html">All dev diaries</a></p>
+    </nav>
+  </article>
+</section>
+
+<section class="band band-iron" aria-label="Join">
+  <div class="wrap cta">
+    <h2>Follow the war</h2>
+    <p class="lede" style="margin:0">Questions, ideas and feedback are all welcome on Discord.</p>
+    <div class="btn-row">
+      <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+        <p><a href="press.html">Media and press</a></p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /layout:footer -->
+<script src="site.js"></script>
+</body>
+</html>
