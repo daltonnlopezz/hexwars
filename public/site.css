@@ -25,8 +25,8 @@
   --body:"Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;
   --wrap:1200px;
   --header:72px;
-  /* faction colors, from the current site */
-  --vanguard:#4169e1;--empire:#6b8e23;--ironborne:#cd7f32;--raiders:#ff4d4d;--horde:#33cc33;--damned:#cc66ff;
+  /* faction colors: the map colors in the game (owner, Dec 15, 2026) */
+  --vanguard:#72a7ec;--empire:#70bf89;--ironborne:#d8a86c;--raiders:#b36d86;--horde:#e0683a;--damned:#ba93ea;
   color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box;min-width:0}
