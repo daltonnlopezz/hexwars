@@ -106,7 +106,7 @@
       <div class="card">
         <h3>Ironborne reputation goals</h3>
         <p class="muted">Reputation comes from achievements in war, diplomacy and stewardship, from your Secret Deeds, and from goals only the Ironborne have:</p>
-        <ul><li>Defeat the Empire in seven battles <span class="pts">+3</span></li><li>Defeat the HORDE in seven battles <span class="pts">+3</span></li><li>Hold a castle against the Empire <span class="pts">+5</span></li><li>Defeat 30 HORDE units <span class="pts">+3</span></li><li>Defeat 30 Empire units <span class="pts">+3</span></li><li>Defeat a Damned leader <span class="pts">+7</span></li><li>Take a castle at full siege <span class="pts">+5</span></li></ul>
+        <ul><li>Defeat the Empire in seven battles <span class="pts">+3</span></li><li>Defeat the HORDE in seven battles <span class="pts">+3</span></li><li>Hold a castle against the Empire <span class="pts">+5</span></li><li>Defeat 30 HORDE units <span class="pts">+3</span></li><li>Defeat 30 Empire units <span class="pts">+3</span></li><li>Defeat a Damned Hero <span class="pts">+7</span></li><li>Take a castle at full siege <span class="pts">+5</span></li></ul>
       </div>
     </div>
   </div>
@@ -123,12 +123,12 @@
       <article class="card mech">
         <h3>Richer hills</h3>
         <span class="tag tag-live">In the game</span>
-        <p>Ironborne hills pay 4 gold and 4 iron each Kingdom season instead of 3 and 3.</p>
+        <p>Ironborne hills pay 11 gold and 7 iron each Kingdom season. Other factions get 8 and 5.</p>
       </article>
       <article class="card mech">
         <h3>Richer castles</h3>
         <span class="tag tag-live">In the game</span>
-        <p>Every Ironborne castle pays 5 iron each Kingdom season instead of 4.</p>
+        <p>Every Ironborne castle pays 8 iron each Kingdom season. Other factions get 7.</p>
       </article>
       <article class="card mech">
         <h3>Building against mountains</h3>
@@ -144,29 +144,35 @@
   </div>
 </section>
 
-<!-- 5. Leaders -->
-<section class="band band-iron" aria-labelledby="leaders-h">
+<!-- 5. Heroes -->
+<section class="band band-iron" aria-labelledby="heroes-h">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="leaders-h">Leaders</h2>
-      <p>Choose one of two leaders at setup. Your leader starts in play and can't be recruited or replaced.</p>
+      <h2 id="heroes-h">Heroes</h2>
+      <p>Choose one of two Heroes at setup. The other joins for free in round 12, or sooner for 15 Renown. These are tier 1 numbers. Each tier adds +3 attack and +3 defense. <a href="factions.html#heroes">How Heroes and Renown work</a></p>
     </div>
     <div class="leaders">
       <article class="card leader">
-        <h3>Death Knight</h3>
-        
-        <dl class="stats"><div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
-        <p class="muted">Fights in the basic unit slot, so he can claim land and build.</p>
-        <h4>Ability <span class="tag tag-soon">Coming</span></h4>
-        <p>The Death Knight's ability arrives with the Heroes update.</p>
+        <h3>Gorran Thule</h3>
+        <p class="title">"the Unbroken"</p>
+        <dl class="stats"><div><dt>Atk</dt><dd>35</dd></div><div><dt>Def</dt><dd>35</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <h4>Tier 1: Forced March</h4>
+        <p>Guardians in his army get +1 move.</p>
+        <h4>Tier 2: Iron Discipline</h4>
+        <p>Guardians in his army get +15% defense.</p>
+        <h4>Tier 3: Unbroken</h4>
+        <p>Once per game, for one battle, his army's losses are halved, rounded up.</p>
       </article>
       <article class="card leader">
-        <h3>Silverbolt</h3>
-        
-        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>1</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
-        <p class="muted">The Crossbowmen's leader. Like the Crossbowmen, he can't claim land or build.</p>
-        <h4>Ability <span class="tag tag-soon">Coming</span></h4>
-        <p>Silverbolt's ability arrives with the Heroes update.</p>
+        <h3>Daru Silver</h3>
+        <p class="title">"Gravewarden"</p>
+        <dl class="stats"><div><dt>Atk</dt><dd>30</dd></div><div><dt>Def</dt><dd>30</dd></div><div><dt>Sup</dt><dd>25</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <h4>Tier 1: Silver Darts</h4>
+        <p>Crossbowmen in his army get +10% attack against the Damned and +5% against the living.</p>
+        <h4>Tier 2: Sharper Silver Darts</h4>
+        <p>The bonus rises to +13% against the Damned and +8% against the living.</p>
+        <h4>Tier 3: Hallowed Dead</h4>
+        <p>His army's dead never rise and never feed the Damned.</p>
       </article>
     </div>
   </div>
@@ -176,42 +182,42 @@
 <section class="band" aria-labelledby="units-h">
   <div class="wrap">
     <div class="section-head"><h2 id="units-h">Units</h2></div>
-    <p class="legend">Attack counts when attacking, defense when defending, and support when helping a battle on a touching tile. Siege is cut from a building's defense (castle 60, outpost 30, harbor 30). The siege of every attacking unit adds up, to a maximum of 100%. Costs are food / gold / iron.</p>
+    <p class="legend">Attack counts when attacking, defense when defending, and support when helping a battle on a touching tile. Siege is cut from a building's defense (castle 210, outpost 105, harbor 105). The siege of every attacking unit adds up, to a maximum of 100%. Costs are food / gold / iron.</p>
     <div class="units">
       <article class="card unit">
         <p class="type">Basic unit</p>
         <h3>Guardian</h3>
-        <dl class="stats"><div><dt>Atk</dt><dd>3</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <dl class="stats"><div><dt>Atk</dt><dd>10</dd></div><div><dt>Def</dt><dd>13</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
         <p>Slow and hard to break. Only basic units can claim land and construct buildings.</p>
-        <dl class="facts"><dt>Cost</dt><dd>8 / 2 / 4</dd><dt>Space aboard</dt><dd>1</dd></dl>
+        <dl class="facts"><dt>Cost</dt><dd>13 / 12 / 9</dd><dt>Space aboard</dt><dd>1</dd></dl>
       </article>
       <article class="card unit">
         <p class="type">Special unit</p>
         <h3>Crossbowmen</h3>
-        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>2</dd></div><div><dt>Sup</dt><dd>1</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <dl class="stats"><div><dt>Atk</dt><dd>9</dd></div><div><dt>Def</dt><dd>8</dd></div><div><dt>Sup</dt><dd>3</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
         <p>Holds the line and supports battles on touching tiles.</p>
-        <dl class="facts"><dt>Cost</dt><dd>8 / 3 / 2</dd><dt>Space aboard</dt><dd>1</dd></dl>
+        <dl class="facts"><dt>Cost</dt><dd>10 / 9 / 5</dd><dt>Space aboard</dt><dd>1</dd></dl>
       </article>
       <article class="card unit">
         <p class="type">Siege unit</p>
         <h3>Trebuchet</h3>
-        <dl class="stats"><div><dt>Atk</dt><dd>1</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>1</dd></div><div><dt>Siege</dt><dd>20%</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
-        <p>Cuts 20% off a building's defense when it attacks.</p>
-        <dl class="facts"><dt>Cost</dt><dd>2 / 8 / 15</dd><dt>Space aboard</dt><dd>5</dd></dl>
+        <dl class="stats"><div><dt>Atk</dt><dd>12</dd></div><div><dt>Def</dt><dd>8</dd></div><div><dt>Sup</dt><dd>7</dd></div><div><dt>Siege</dt><dd>15%</dd></div><div><dt>Move</dt><dd>1</dd></div></dl>
+        <p>Cuts 15% off a building's defense when it attacks.</p>
+        <dl class="facts"><dt>Cost</dt><dd>10 / 16 / 12</dd><dt>Space aboard</dt><dd>5</dd></dl>
       </article>
       <article class="card unit">
         <p class="type">Warship</p>
         <h3>Ironclad</h3>
-        <dl class="stats"><div><dt>Atk</dt><dd>2</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <dl class="stats"><div><dt>Atk</dt><dd>7</dd></div><div><dt>Def</dt><dd>10</dd></div><div><dt>Sup</dt><dd>0</dd></div><div><dt>Siege</dt><dd>0</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
         <p>The Ironborne's fighting ship. It carries no troops.</p>
-        <dl class="facts"><dt>Cost</dt><dd>15 / 6 / 6</dd><dt>Sails</dt><dd>Sea only</dd></dl>
+        <dl class="facts"><dt>Cost</dt><dd>34 / 16 / 10</dd><dt>Sails</dt><dd>Sea only</dd></dl>
       </article>
       <article class="card unit">
         <p class="type">Transport ship</p>
         <h3>Cruiser</h3>
-        <dl class="stats"><div><dt>Atk</dt><dd>1</dd></div><div><dt>Def</dt><dd>1</dd></div><div><dt>Sup</dt><dd>2</dd></div><div><dt>Siege</dt><dd>8%</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
+        <dl class="stats"><div><dt>Atk</dt><dd>4</dd></div><div><dt>Def</dt><dd>3</dd></div><div><dt>Sup</dt><dd>8</dd></div><div><dt>Siege</dt><dd>8%</dd></div><div><dt>Move</dt><dd>2</dd></div></dl>
         <p>Carries up to 10 spaces of land units across the sea.</p>
-        <dl class="facts"><dt>Cost</dt><dd>10 / 3 / 3</dd><dt>Carries</dt><dd>10 spaces</dd></dl>
+        <dl class="facts"><dt>Cost</dt><dd>22 / 8 / 5</dd><dt>Carries</dt><dd>10 spaces</dd></dl>
       </article>
     </div>
   </div>
