@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WARFORGE Dev Diary #4: Playing With Friends</title>
+<meta name="description" content="The fourth WARFORGE dev diary: online play with friends, orders where you need them, secret alliances, battle forecasts for every choice, and a Steward who plans your season.">
+<!-- meta -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f0e0d">
+<link rel="canonical" href="https://warforge.onrender.com/dev-diary-4.html">
+<meta property="og:site_name" content="WARFORGE: Realms at War">
+<meta property="og:type" content="article">
+<meta property="og:title" content="WARFORGE Dev Diary #4: Playing With Friends">
+<meta property="og:description" content="The fourth WARFORGE dev diary: online play with friends, orders where you need them, secret alliances, battle forecasts for every choice, and a Steward who plans your season.">
+<meta property="og:url" content="https://warforge.onrender.com/dev-diary-4.html">
+<meta property="og:image" content="https://warforge.onrender.com/static/images/og/dev-diary-4.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Knights and an enemy army facing each other on the WARFORGE board">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HeirsoftheWolf">
+<meta name="twitter:title" content="WARFORGE Dev Diary #4: Playing With Friends">
+<meta name="twitter:description" content="The fourth WARFORGE dev diary: online play with friends, orders where you need them, secret alliances, battle forecasts for every choice, and a Steward who plans your season.">
+<meta name="twitter:image" content="https://warforge.onrender.com/static/images/og/dev-diary-4.jpg">
+<meta name="twitter:image:alt" content="Knights and an enemy army facing each other on the WARFORGE board">
+<!-- /meta -->
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<!-- layout:header active=diary -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html">Factions</a>
+      <a href="updates.html" aria-current="page">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html">Factions</a>
+    <a href="updates.html" aria-current="page">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
+
+<main id="main">
+
+<section class="page-head diary-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="updates.html">Dev Diary</a> / #4</p>
+    <p class="meta">Dev Diary #4 &middot; December 2026</p>
+    <h1>Playing With Friends</h1>
+  </div>
+</section>
+
+<section class="band">
+  <article class="wrap prose">
+      <p>Welcome back. This diary covers two updates at once. The first is online play: WARFORGE can now be played with friends over the internet. The second is a long list of changes to how you give orders, so more of your time goes into decisions and less into finding the right button.</p>
+      <h2>Online with friends</h2>
+      <p>WARFORGE started as a board game for up to six people around a table, so online play is built for friends first. One player hosts, invites the others through Steam, and any empty seats can go to computer players.</p>
+      <p>These are long games, and sooner or later somebody has to leave. Here's how that works:</p>
+      <ul>
+        <li><strong>If someone leaves, the game pauses</strong> and everyone still there chooses. Continue, and a computer player takes the empty seat. Save and quit, and you finish the game together another day.</li>
+        <li><strong>If they come back,</strong> they get their seat back at its next decision.</li>
+        <li><strong>If the host leaves,</strong> the game can be handed to another player and carry on.</li>
+        <li><strong>There's a turn timer if you want one,</strong> at 5, 10 or 15 minutes. It's off by default. Nobody should feel rushed in their first game.</li>
+      </ul>
+      <p>Every player only receives what their own faction can see. Your hidden armies and your Secret Deeds aren't sent to your friends' computers for someone to find.</p>
+      <h2>Orders where you need them</h2>
+      <p>The old Orders menu is gone. Select an army and its orders sit in a small bar at the bottom. Click a tile or a castle and you see what you can do there. A round button in the corner ends the step and tells you how many armies you haven't moved yet.</p>
+      <figure><video controls muted playsinline preload="metadata" width="1280" height="720" poster="static/images/dev-diary/4/crownlands-actions-poster.jpg"><source src="static/images/dev-diary/4/crownlands-actions.mp4" type="video/mp4"></video><figcaption>A real game on the Crownlands map, round 3</figcaption></figure>
+      <figure><img src="static/images/dev-diary/4/01-actions.jpg" srcset="static/images/dev-diary/4/01-actions-800.jpg 800w, static/images/dev-diary/4/01-actions-1280.jpg 1280w, static/images/dev-diary/4/01-actions.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="A stack of Knights selected on the board, with its orders in a bar at the bottom and the end-turn button in the corner" loading="lazy"><figcaption>Four Knights selected, with their orders at the bottom and the end-turn button in the corner</figcaption></figure>
+      <h2>Know what you're choosing</h2>
+      <p>When a battle breaks out next to your army, you can support either side or stay out. Now you see the forecast for each choice before you make it: who's favoured if you back the attacker, who's favoured if you back the defender, and the bonuses behind those numbers.</p>
+      <p>The same goes for choices you can't take back. Keep or raze a castle, end an alliance, attack an ally: the game shows what it will cost or earn you before you confirm.</p>
+      <p>You can also <strong>pin a goal.</strong> Pick any reputation goal you're working toward and it stays on screen with its progress until you earn it.</p>
+      <h2>Secret alliances</h2>
+      <p>Alliances are now secret. You know who you're allied with, and nobody else does.</p>
+      <p>What you do get is evidence. You can see that two factions exchanged envoys, but not what they said. You can see who supports whom in battle, who marches through whose land, and who shares a border without ever fighting over it. Your spymaster keeps track of all of it on a map of who stands with whom, with how sure they are and what they saw.</p>
+      <p>Secret alliances lead to accidents, like marching into an ally's hidden army in the fog. When that happens you can now <strong>disengage</strong> and stop where you are, or attack and live with it.</p>
+      <h2>Plan your season with the Steward</h2>
+      <p>In the War Room, your Steward will draw up a plan for the season: defend, balanced or push. Follow it, or write your own orders instead. If your recruits would leave you too poor for the outpost you wanted, the Steward tells you before you spend anything.</p>
+      <figure><img src="static/images/dev-diary/4/02-steward.jpg" srcset="static/images/dev-diary/4/02-steward-800.jpg 800w, static/images/dev-diary/4/02-steward-1280.jpg 1280w, static/images/dev-diary/4/02-steward.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="The Steward beside the player&#x27;s own recruitment orders in the War Room" loading="lazy"><figcaption>Writing your own orders. The Steward has a warning about the outpost</figcaption></figure>
+      <h2>Easier to read, easier to play</h2>
+      <ul>
+        <li><strong>Text size and interface scale,</strong> each with three settings.</li>
+        <li><strong>Faction patterns,</strong> so you can tell the six factions apart without relying on colour.</li>
+        <li><strong>Reduced motion,</strong> and a separate setting for how much the terrain moves.</li>
+      </ul>
+      <figure><img src="static/images/dev-diary/4/03-display.jpg" srcset="static/images/dev-diary/4/03-display-800.jpg 800w, static/images/dev-diary/4/03-display-1280.jpg 1280w, static/images/dev-diary/4/03-display.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="The Display options, with text size, interface scale, faction patterns and reduced motion" loading="lazy"><figcaption>The new Display options</figcaption></figure>
+      <h2>Behind the scenes</h2>
+      <p>The first online test between two real computers lasted about as long as it took to press Start. The lobby worked, the invite worked, and then the second player never got into the game.</p>
+      <p>We fixed that and tried again. This time the joining player's game crashed, and the cause was a good lesson. A new player starts with one helpful setting switched on, one that claims land for you automatically. Our automated tests always ran with it off. So the tests passed every time, and the first real person to join hit the crash straight away.</p>
+      <p>With that setting turned off, the match ran for about 24 minutes, and when one player left, a computer took over the seat as planned. Then rejoining failed, so that went on the list too. The fixes are in, our online tests now run with the same settings a new player has, and we'll be back on two computers before anyone else gets the build.</p>
+      <h2>About the art you're seeing</h2>
+      <p>The characters, buildings and terrain in these shots are placeholders from free 3D asset packs by KayKit, Quaternius and Kenney, credited in the game. The icons are from game-icons.net.</p>
+      <h2>We're looking for artists</h2>
+      <p>We're commissioning artists now and will keep doing so as new factions arrive. We're looking for:</p>
+      <ul>
+        <li>Concept artists (characters, creatures and factions)</li>
+        <li>3D character artists (modelling and sculpting)</li>
+        <li>Riggers and animators</li>
+        <li>3D environment and prop artists (buildings, terrain, props)</li>
+        <li>UI artists (icons, crests, menus)</li>
+        <li>Illustrators for key art and the store page</li>
+      </ul>
+      <p>Send a DM with your portfolio if you're interested.</p>
+      <h2>What's next</h2>
+      <ul>
+        <li><strong>Heroes.</strong> Every faction's leaders become Heroes who grow stronger over the game.</li>
+        <li><strong>The HORDE's clans</strong> and <strong>deals with the Damned.</strong></li>
+        <li><strong>A bigger economy,</strong> with four new buildings.</li>
+      </ul>
+      <p>Thanks for reading. Questions, ideas and feedback are all welcome on <a href="https://discord.gg/VMuTMactck">Discord</a>.</p>
+
+    <nav class="diary-end" aria-label="More dev diaries">
+      <div class="f-nav">
+        <a class="card" href="dev-diary-3.html"><span>Previous diary</span><strong>How You Win</strong></a>
+        <a class="card next" href="dev-diary-5.html"><span>Next diary</span><strong>Heroes, Clans and Doom</strong></a>
+      </div>
+      <p class="all"><a href="updates.html">All dev diaries</a></p>
+    </nav>
+  </article>
+</section>
+
+<section class="band band-iron" aria-label="Join">
+  <div class="wrap cta">
+    <h2>Follow the war</h2>
+    <p class="lede" style="margin:0">Questions, ideas and feedback are all welcome on Discord.</p>
+    <div class="btn-row">
+      <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+        <p><a href="press.html">Media and press</a></p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics (no cookies) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "bd75bae5d5284519b348e6816af62a38"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- /layout:footer -->
+<script src="site.js"></script>
+</body>
+</html>

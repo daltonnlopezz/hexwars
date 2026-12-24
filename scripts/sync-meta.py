@@ -33,6 +33,8 @@ PAGES = {
     "dev-diary-1.html": ("dev-diary-1.jpg", "The WARFORGE title screen", "article"),
     "dev-diary-2.html": ("dev-diary-2.jpg", "The WARFORGE board on the war table", "article"),
     "dev-diary-3.html": ("dev-diary-3.jpg", "A HORDE army fighting the Ironborne in WARFORGE", "article"),
+    "dev-diary-4.html": ("dev-diary-4.jpg", "Knights and an enemy army facing each other on the WARFORGE board", "article"),
+    "dev-diary-5.html": ("dev-diary-5.jpg", "A battle beside a Vanguard castle in WARFORGE", "article"),
     "about.html": ("about.jpg", "The WARFORGE board game on the table", "website"),
     "press.html": ("press.jpg", "The WARFORGE board from above the war table", "website"),
     "tools.html": ("tabletop.jpg", "The WARFORGE board game on the table", "website"),

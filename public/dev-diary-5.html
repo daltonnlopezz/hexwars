@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WARFORGE Dev Diary #5: Heroes, Clans and Doom</title>
+<meta name="description" content="The fifth WARFORGE dev diary: 13 Heroes, the HORDE&#x27;s three clans, deals with the Damned and a new way for them to win, rebuilt unit numbers and four new buildings.">
+<!-- meta -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f0e0d">
+<link rel="canonical" href="https://warforge.onrender.com/dev-diary-5.html">
+<meta property="og:site_name" content="WARFORGE: Realms at War">
+<meta property="og:type" content="article">
+<meta property="og:title" content="WARFORGE Dev Diary #5: Heroes, Clans and Doom">
+<meta property="og:description" content="The fifth WARFORGE dev diary: 13 Heroes, the HORDE&#x27;s three clans, deals with the Damned and a new way for them to win, rebuilt unit numbers and four new buildings.">
+<meta property="og:url" content="https://warforge.onrender.com/dev-diary-5.html">
+<meta property="og:image" content="https://warforge.onrender.com/static/images/og/dev-diary-5.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A battle beside a Vanguard castle in WARFORGE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HeirsoftheWolf">
+<meta name="twitter:title" content="WARFORGE Dev Diary #5: Heroes, Clans and Doom">
+<meta name="twitter:description" content="The fifth WARFORGE dev diary: 13 Heroes, the HORDE&#x27;s three clans, deals with the Damned and a new way for them to win, rebuilt unit numbers and four new buildings.">
+<meta name="twitter:image" content="https://warforge.onrender.com/static/images/og/dev-diary-5.jpg">
+<meta name="twitter:image:alt" content="A battle beside a Vanguard castle in WARFORGE">
+<!-- /meta -->
+<link rel="preload" href="static/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<!-- layout:header active=diary -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">WARFORGE</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="factions.html">Factions</a>
+      <a href="updates.html" aria-current="page">Dev Diary</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-discord" href="https://discord.gg/VMuTMactck">Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main">
+    <a href="factions.html">Factions</a>
+    <a href="updates.html" aria-current="page">Dev Diary</a>
+    <a href="about.html">About</a>
+    <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+  </nav>
+</header>
+<!-- /layout:header -->
+
+<main id="main">
+
+<section class="page-head diary-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="updates.html">Dev Diary</a> / #5</p>
+    <p class="meta">Dev Diary #5 &middot; December 2026</p>
+    <h1>Heroes, Clans and Doom</h1>
+  </div>
+</section>
+
+<section class="band">
+  <article class="wrap prose">
+      <p>Welcome back. This is the biggest gameplay update WARFORGE has had. Leaders are now Heroes, the HORDE has to hold itself together, the Damned have a new way to win, and every unit in the game has new numbers.</p>
+      <h2>Heroes</h2>
+      <p>Until now your leader was a slightly special soldier. Now each one is a Hero, worth several ordinary units in a fight and able to change how your army plays.</p>
+      <p>There are 13 of them. You start the game with one, and every faction except the HORDE earns a second later on. Heroes grow through three tiers:</p>
+      <ul>
+        <li><strong>Tier 1</strong> gives a Hero their signature. Duke, the Old Bear, makes a mixed army of Swordsmen, Knights and Catapults hit harder.</li>
+        <li><strong>Tier 2</strong> adds a second ability. Duke can raise his Swordsmen to Knights in the field.</li>
+        <li><strong>Tier 3</strong> is used once per game, so you'd better pick the right moment. Duke's gives his whole army 30% more attack and defense for one battle.</li>
+      </ul>
+      <p>You pay for all this with <strong>Renown.</strong> The lawful factions earn it alongside their reputation. The HORDE and the Damned earn it the hard way, by killing, by taking castles, and most of all by bringing down a lawful faction's Hero. You can spend it on the next tier, on training, or on calling your second Hero early.</p>
+      <p>A Hero is always the last of their army to fall. When one does, they're out for five rounds, and then they're back.</p>
+      <figure><img src="static/images/dev-diary/5/01-hero.jpg" srcset="static/images/dev-diary/5/01-hero-800.jpg 800w, static/images/dev-diary/5/01-hero-1280.jpg 1280w, static/images/dev-diary/5/01-hero.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="Duke&#x27;s Hero panel at tier 3 beside a battle on the board, with his once-per-game ability marked as used" loading="lazy"><figcaption>Duke at tier 3, with The Old Bear just used</figcaption></figure>
+      <h2>The HORDE: three clans, one leader</h2>
+      <p>The HORDE isn't a nation. It's three clans following the same Hero for as long as that Hero keeps winning.</p>
+      <p>Shaiyan leads the forest clan and its Bearzerkers. Throgg leads the mountain clan and a new siege unit, the Goat-beast, which replaces the old Battering Ram. Veska Many-Mouths is new, and she leads the plains clan and its packs of Yotes.</p>
+      <p><strong>Unity</strong> goes up when the HORDE fights and wins. It drops when they lose, and it drops when they sit still. Let it fall too far, or let a rival clan gather enough support, and that clan's Hero challenges for the lead. The two of them duel. If the challenger wins, the HORDE has a new leader and part of the old clan is purged.</p>
+      <p>Here's the part we enjoy most: the other players can get involved. Send food and gold to a clan that isn't in charge, and you're paying for a civil war. The HORDE player will know it was you.</p>
+      <figure><img src="static/images/dev-diary/5/02-horde-clans.jpg" srcset="static/images/dev-diary/5/02-horde-clans-800.jpg 800w, static/images/dev-diary/5/02-horde-clans.jpg 1056w" sizes="(max-width: 760px) 90vw, 720px" width="1056" height="718" alt="The HORDE clan panel showing unity, each clan&#x27;s support and the result of a duel that Veska won" loading="lazy"><figcaption>Veska keeps the lead: 106 to Shaiyan's 70</figcaption></figure>
+      <h2>The Damned: make a deal</h2>
+      <p>The Damned can't make alliances. They can make offers.</p>
+      <ul>
+        <li><strong>Bargains.</strong> Any living faction can ask the Damned for a favour: raise your fallen, curse a rival's harvest, reveal someone's Secret Deed. Each one leaves a Mark on you, and everyone can see it.</li>
+        <li><strong>Oaths.</strong> Kneel to the Damned and they won't attack you. Your enemies fight worse against you, and your land slowly dies.</li>
+        <li><strong>Whispers.</strong> The Damned can quietly stop a faction from supporting a battle. To everyone else it looks like that faction chose to stay out.</li>
+      </ul>
+      <p>A faction with three Marks still owed is <strong>Doomed.</strong> Once half the living factions are Doomed, the Damned win. So every bargain helps you now and brings the Damned closer to winning.</p>
+      <figure><img src="static/images/dev-diary/5/03-damned-doom.jpg" srcset="static/images/dev-diary/5/03-damned-doom-800.jpg 800w, static/images/dev-diary/5/03-damned-doom-1280.jpg 1280w, static/images/dev-diary/5/03-damned-doom.jpg 1600w" sizes="(max-width: 760px) 90vw, 720px" width="1600" height="900" alt="The Damned&#x27;s Doom panel, listing each living faction&#x27;s Marks" loading="lazy"><figcaption>The Damned's Doom panel, early in a game</figcaption></figure>
+      <h2>New numbers, new buildings</h2>
+      <p>Every unit's strength and cost has been rebuilt from one design sheet, so there's a reason behind each number. The numbers are also bigger, roughly three and a half times what they were, which leaves room for smaller differences between units.</p>
+      <p>There are four new buildings. <strong>Farms, Markets and Forges</strong> pay food, gold and iron, and you can build as many as you can afford. A <strong>Bank</strong> pays gold for every faction still in the game, so its owner loses a little each time one is knocked out.</p>
+      <p>After a battle, the winner also takes <strong>spoils:</strong> a quarter of what the enemy's fallen cost to recruit.</p>
+      <figure><video controls muted playsinline preload="metadata" width="1280" height="720" poster="static/images/dev-diary/5/crownlands-buildings-poster.jpg"><source src="static/images/dev-diary/5/crownlands-buildings.mp4" type="video/mp4"></video><figcaption>A Vanguard Farm beside its castle, round 2</figcaption></figure>
+      <h2>Also in this update</h2>
+      <ul>
+        <li><strong>A faction guide in the game.</strong> Every unit, Hero, ability and way to win, at setup and from the pause menu.</li>
+        <li><strong>Roads with allies.</strong> Propose a road, change the plan together, and each of you builds your own stretch.</li>
+        <li><strong>A stronger Knight charge.</strong> The more Knights survive a Vanguard win, the more of the retreating enemy they run down. Raider Hunters stop it.</li>
+        <li><strong>Computer players choose Secret Deeds</strong> and play toward them. They also propose roads, make bargains and fight clan duels.</li>
+      </ul>
+      <h2>Behind the scenes</h2>
+      <p>With this many rules changing at once, we needed to see whole games, not just single battles. So the computer players played 72 complete games against each other, with two to six factions. That's more than 120,000 orders. All 72 finished.</p>
+      <p>They also showed us what to fix next. In that run the Empire and the Ironborne won more than their fair share, and the HORDE won three games out of 40. Computer players aren't people, so we won't rebalance on their games alone, but we know where to look when the playtest starts.</p>
+      <h2>About the art you're seeing</h2>
+      <p>This is the last diary with this look. Everything here is still placeholder art from free packs by KayKit, Quaternius and Kenney, with icons from game-icons.net. The next update moves the whole game to one matching set, Synty's POLYGON packs, which will stand in until our own artists' work is ready.</p>
+      <h2>We're looking for artists</h2>
+      <p>We're commissioning artists now and will keep doing so as new factions arrive. We're looking for:</p>
+      <ul>
+        <li>Concept artists (characters, creatures and factions)</li>
+        <li>3D character artists (modelling and sculpting)</li>
+        <li>Riggers and animators</li>
+        <li>3D environment and prop artists (buildings, terrain, props)</li>
+        <li>UI artists (icons, crests, menus)</li>
+        <li>Illustrators for key art and the store page</li>
+      </ul>
+      <p>Send a DM with your portfolio if you're interested.</p>
+      <h2>What's next</h2>
+      <ul>
+        <li><strong>A new look for the whole board:</strong> units, Heroes, buildings, terrain and a war room for every faction.</li>
+        <li><strong>A new interface.</strong> Every screen is being redesigned as one set.</li>
+        <li><strong>After that, a playtest.</strong> Join the <a href="https://discord.gg/VMuTMactck">Discord</a> to be the first to hear how to take part.</li>
+      </ul>
+      <p>Thanks for reading. Questions, ideas and feedback are all welcome on <a href="https://discord.gg/VMuTMactck">Discord</a>.</p>
+
+    <nav class="diary-end" aria-label="More dev diaries">
+      <div class="f-nav">
+        <a class="card" href="dev-diary-4.html"><span>Previous diary</span><strong>Playing With Friends</strong></a>
+        <span></span>
+      </div>
+      <p class="all"><a href="updates.html">All dev diaries</a></p>
+    </nav>
+  </article>
+</section>
+
+<section class="band band-iron" aria-label="Join">
+  <div class="wrap cta">
+    <h2>Follow the war</h2>
+    <p class="lede" style="margin:0">Questions, ideas and feedback are all welcome on Discord.</p>
+    <div class="btn-row">
+      <a class="btn" href="https://discord.gg/VMuTMactck">Join the Discord</a>
+      <span class="btn btn-ember is-soon">Wishlist on Steam<small>Steam page January 2027</small></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- layout:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="./">WARFORGE</a>
+        <p>WARFORGE: Realms at War is developed by Heirs of the Wolf.</p>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://discord.gg/VMuTMactck">Discord</a></li>
+          <li><a href="https://www.instagram.com/heirsofthewolf/">Instagram</a></li>
+          <li><a href="https://x.com/HeirsoftheWolf">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The game</h2>
+        <ul>
+          <li><a href="factions.html">Factions</a></li>
+          <li><a href="updates.html">Dev Diary</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tabletop tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Press</h2>
+        <p>For press and business, send us a message on <a href="https://discord.gg/VMuTMactck">Discord</a> or <a href="https://www.instagram.com/heirsofthewolf/">Instagram</a>.</p>
+        <p><a href="press.html">Media and press</a></p>
+      </div>
+    </div>
+    <p class="footer-base">&copy; 2026 Heirs of the Wolf. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics (no cookies) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "bd75bae5d5284519b348e6816af62a38"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- /layout:footer -->
+<script src="site.js"></script>
+</body>
+</html>
